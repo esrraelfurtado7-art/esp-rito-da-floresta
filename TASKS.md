@@ -102,3 +102,7 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [x] Definir sons e ruídos da floresta como sinais de proximidade dos guardiões.
 - [x] Definir territórios próprios para os guardiões, permitindo que saiam deles.
 - [x] Definir que a reação ao jogador depende da personalidade de cada guardião.
+
+- [x] Definir que guardiões permanecem ativos e não dormem.
+- [x] Definir registro de guardiões no diário por observação à distância e por rastros/vestígios.
+- [x] Definir que algumas espécies de guardiões serão exclusivas de determinadas regiões.
