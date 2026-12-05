@@ -53,3 +53,5 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definida transição gradual entre dia e noite, alterando iluminação, cores e ambiente da floresta.
 
 - Definido que a noite terá criaturas e perigos exclusivos, tornando a exploração diferente da exploração diurna.
+
+- Definido que o jogador poderá fugir, se esconder ou enfrentar perigos noturnos com armas e equipamentos.
