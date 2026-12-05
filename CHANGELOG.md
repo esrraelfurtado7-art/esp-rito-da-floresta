@@ -383,3 +383,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Terá uma única versão, sem melhorias.
 - Poderá ser destruído e reconstruído com os materiais necessários.
 - Requisitos de construção e regras de destruição/reconstrução permanecem pendentes.
+
+## 2026-12-05 — Proteção e acesso ao altar construído pelo jogador
+
+- Definida proteção por cercas e barreiras físicas construídas pelo jogador.
+- Definido que criaturas não poderão atacar nem destruir o altar.
+- Definido que apenas o jogador poderá utilizar o altar; NPCs e criaturas não terão acesso aos rituais.
+- Tipos de proteção, materiais, custos e implementação permanecem pendentes.
