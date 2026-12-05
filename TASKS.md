@@ -41,3 +41,5 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [x] Definir abertura da mochila: tecla I no PC e botão na tela no celular.
 
 - [x] Definir ações dos itens na mochila: ver detalhes, usar, dividir e descartar.
+
+- [x] Definir confirmação antes de descartar itens da mochila.
