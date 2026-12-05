@@ -66,3 +66,6 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [x] Definir que a noite terá criaturas e perigos exclusivos, ausentes durante o dia.
 
 - [x] Definir formas de lidar com perigos noturnos: fuga, esconderijo e combate com armas/equipamentos quando preparado.
+
+- [x] Definir consequência da morte: retornar para casa e perder apenas parte dos itens coletados, não o inventário inteiro.
+- [ ] Definir quantidade e critério dos itens perdidos ao morrer.
