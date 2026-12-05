@@ -57,5 +57,5 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Implementar quadro de missões na casa.
 - [ ] Implementar diário mágico para registrar missões e acontecimentos.
 - [ ] Implementar habilidades do diário: detectar recursos raros, revelar áreas ocultas, catalogar criaturas e revelar rastros/pistas antigas.
-- [ ] Implementar fragmentos mágicos espalhados pela floresta como requisito para desbloquear habilidades do diário.
+- [ ] Implementar fragmentos mágicos em locais secretos, como recompensas de criaturas especiais e em ruínas antigas para desbloquear habilidades do diário.
 - [ ] Definir sequência, quantidade de fragmentos e condições específicas de desbloqueio.
