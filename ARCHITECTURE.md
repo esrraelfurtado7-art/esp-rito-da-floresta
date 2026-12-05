@@ -588,3 +588,14 @@ Decisão definida:
 Pendências:
 - Definir durabilidade, velocidade de coleta e rendimento por ferramenta.
 - Implementar coleta manual, fabricação improvisada e uso das ferramentas.
+
+
+## Primeira implementação de coleta e ferramentas
+
+- Recursos de chão são entidades simples com posição, tipo, quantidade e estado ativo.
+- Árvores e depósitos rochosos são fontes de recursos que exigem a ferramenta correspondente.
+- A interação procura o alvo ativo mais próximo dentro do alcance.
+- Inventário e ferramentas usam dados simples em memória nesta primeira etapa.
+- A interface oferece interação contextual, visualização da mochila e fabricação manual de ferramentas improvisadas.
+- Durabilidade inicial provisória: 20 usos por ferramenta; madeira por árvore: 6; pedra por depósito: 4.
+- Esta etapa não implementa ainda peso/capacidade, respawn de recursos, persistência ou sistema geral de construção.
