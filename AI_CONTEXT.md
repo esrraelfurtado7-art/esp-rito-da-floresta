@@ -170,3 +170,11 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Ao acalmar um guardião, ele permite que o jogador use o altar; não foi definido que ele se torne aliado nem que entregue recompensa.
 - Guardiões não terão níveis padronizados de dificuldade. Cada um terá características e desafios próprios.
 - Haverá guardiões que protegem altares e outros que vagam pela floresta.
+
+
+## 16. Perseguição, recompensas e noite (planejamento)
+
+- Guardiões errantes podem perseguir o jogador, mas apenas até uma distância limitada.
+- Guardiões derrotados oferecem recompensas diferentes conforme a criatura; a recompensa poderá variar entre materiais naturais, fragmentos mágicos e itens exclusivos.
+- Todos os guardiões ficam mais perigosos durante a noite.
+- Distância de perseguição, mudanças noturnas e tabelas de recompensa ainda serão definidas individualmente.
