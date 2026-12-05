@@ -634,3 +634,37 @@ Para evitar decisões pequenas interrompendo o planejamento, ficam adotados este
 - Ferramentas usadas na obra poderão ser recolhidas no local; ferramentas danificadas poderão exigir reparo. Não será necessário recolher cada ferramenta para conseguir retomar a obra.
 - A identificação será principalmente visual, pelos materiais e ferramentas espalhados. O botão contextual de interação aparecerá quando o jogador estiver próximo.
 
+## Catálogo inicial de estruturas construíveis (planejamento aprovado)
+
+O catálogo será expandido gradualmente, começando por estruturas funcionais essenciais.
+
+**Estruturas básicas**
+- Bancada de trabalho: fabricar ferramentas e objetos básicos.
+- Baú: armazenar recursos e objetos.
+- Fogueira: iluminação, aquecimento e preparo de alimentos.
+- Casa: abrigo e ponto de retorno após a morte.
+
+**Estruturas de exploração**
+- Cercas e portões.
+- Pontes.
+- Poços.
+- Armazenamentos externos.
+- Altares mágicos.
+- Abrigos menores.
+
+**Estruturas de cultivo**
+- Canteiros.
+- Composteiras.
+- Reservatórios de água.
+- Proteções para plantações.
+- Sistemas de irrigação.
+
+**Estruturas avançadas**
+- Estações especializadas de fabricação.
+- Fornos.
+- Bancadas de alquimia.
+- Estruturas mágicas.
+- Construções especiais desbloqueadas pela história.
+
+O catálogo é uma lista inicial de planejamento, não uma lista de sistemas já implementados. A prioridade é implementar poucas estruturas com funções reais e ampliar o catálogo conforme os sistemas do jogo evoluírem.
+
