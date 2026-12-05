@@ -297,3 +297,9 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir os campos e informações do catálogo botânico no diário mágico.
 - [ ] Implementar descoberta e registro de espécies no diário mágico.
 - [ ] Implementar consulta de nome, imagem, utilidades, propriedades, habitat, raridade e descobertas.
+## Estudo progressivo de plantas
+
+- [ ] Definir requisitos e duração da observação para registrar plantas.
+- [ ] Definir quais informações são reveladas em cada etapa de estudo.
+- [ ] Implementar progresso de estudo individual por espécie no diário.
+- [ ] Implementar pistas de localização com bioma e condições ambientais das espécies descobertas.
