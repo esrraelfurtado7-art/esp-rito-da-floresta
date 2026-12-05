@@ -209,3 +209,10 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [x] Definir espécies perigosas: venenosas, carnívoras, parasitas e capazes de atacar ou prender criaturas.
 - [ ] Detalhar condições ambientais, distribuição regional e comportamentos por espécie.
 - [ ] Implementar distribuição dinâmica e comportamentos das plantas.
+## Complementos planejados — interação e domesticação vegetal
+
+- [x] Definir que qualquer planta pode ser destruída.
+- [x] Definir respostas defensivas variáveis por espécie.
+- [x] Definir domesticação e cultivo de plantas perigosas, inclusive raras, com requisitos específicos.
+- [ ] Detalhar ferramentas, resistências, defesas e requisitos de domesticação.
+- [ ] Implementar destruição, defesa e domesticação de plantas.
