@@ -581,3 +581,10 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - As condições exatas de posicionamento, colisão, espaço livre e requisitos específicos serão definidas por estrutura.
 - Estas decisões são planejamento; o modo de construção geral ainda não foi implementado.
 
+## Controles e validação do modo de construção (planejamento)
+
+- Para posicionar uma estrutura, o jogador tocará no ponto desejado do mapa; a prévia transparente aparecerá nesse local.
+- A rotação será controlada por botões que giram a estrutura gradualmente.
+- Quando o posicionamento não atender aos requisitos da estrutura, a prévia ficará vermelha e a construção não poderá ser confirmada.
+- Estes controles e validações ainda não foram implementados.
+
