@@ -391,3 +391,12 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Durante a exploração, poderá encontrar recursos, criaturas, segredos e objetos raros por conta própria.
 - Gestos, sinais, alcance da percepção emocional, frequência de descobertas, limites e recompensas ainda serão definidos.
 - Estas mecânicas ainda não foram implementadas.
+
+## Plantas companheiras — comunicação e descobertas (planejamento)
+
+- A companheira comunica descobertas por sons, movimentos e sinais visuais.
+- Ela poderá encontrar locais secretos sem o jogador perceber imediatamente; essas descobertas serão registradas no diário mágico.
+- Ao encontrar itens raros, o comportamento dependerá do item: alguns poderão ser trazidos pela companheira, enquanto outros terão apenas a localização indicada ao jogador.
+- Regras de registro no diário, tipos de sinal, critérios para trazer ou marcar itens e implementação ainda serão definidos.
+- Estas decisões são planejamento; comunicação e exploração autônoma ainda não foram implementadas.
+
