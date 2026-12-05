@@ -310,3 +310,9 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir reações das plantas ao horário, clima, jogador e criaturas próximas.
 - [ ] Projetar espécies venenosas, carnívoras, parasitas e plantas que atacam ou prendem criaturas.
 - [ ] Implementar distribuição regional dinâmica e comportamentos vegetais.
+## Interação e domesticação vegetal
+
+- [ ] Definir ferramentas, resistência e consequências da destruição de plantas.
+- [ ] Definir respostas defensivas individuais por espécie.
+- [ ] Definir requisitos e riscos para domesticar plantas perigosas e raras.
+- [ ] Implementar destruição, defesas e domesticação vegetal.
