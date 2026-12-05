@@ -336,3 +336,13 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Definir comunicação de recusa alimentar.
 - [ ] Implementar vínculo e comportamento alimentar relacionado.
 
+## Complementos planejados — progressão do vínculo
+
+- [x] Definir vínculo contínuo, sem níveis fixos.
+- [x] Definir desbloqueios de habilidades, comportamentos, mutações e evolução.
+- [x] Definir habilidade exclusiva e transformação especial no vínculo máximo.
+- [ ] Definir escala, fórmula e marcos de progresso.
+- [ ] Planejar os desbloqueios intermediários.
+- [ ] Criar habilidade exclusiva e transformação especial.
+- [ ] Implementar progressão contínua do vínculo.
+
