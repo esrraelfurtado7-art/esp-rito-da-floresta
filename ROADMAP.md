@@ -412,3 +412,13 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [x] Definir reposicionamento somente por destruição e reconstrução.
 - [x] Definir base com aparência padrão, sem personalização.
 - [ ] Implementar as regras no sistema de construção.
+
+## Complementos — processo de construção do altar
+
+- [x] Definir construção com animação.
+- [x] Definir ferramentas específicas fabricadas pelo jogador.
+- [x] Definir interrupção/retomada com materiais expostos e sujeitos a perda.
+- [ ] Definir ferramentas e receitas.
+- [ ] Definir etapas, duração e animações.
+- [ ] Definir regras de retomada e perda de materiais.
+- [ ] Implementar o processo de construção.
