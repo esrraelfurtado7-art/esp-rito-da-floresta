@@ -19,7 +19,8 @@
 
 ## Próximas tarefas
 
-- [ ] Definir pesos por unidade e capacidade inicial de carga.
+- [x] Definir capacidade inicial de carga: 40 kg.
+- [ ] Definir pesos por unidade dos itens.
 - [ ] Criar cadastro de itens e dados dos recursos.
 - [ ] Preparar carregamento de sprites PNG e spritesheets animadas.
 - [ ] Criar interface de inventário por peso.
