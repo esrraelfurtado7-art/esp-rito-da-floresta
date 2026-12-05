@@ -348,3 +348,11 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - O jogador poderá domesticar e cultivar plantas perigosas, inclusive espécies raras, desde que cumpra os requisitos específicos de cada espécie.
 - Ferramentas, resistência, métodos de defesa, requisitos de domesticação e riscos ainda serão definidos.
 - Estas decisões são planejamento; destruição, defesa e domesticação vegetal ainda não foram implementadas.
+## 34. Domesticação e evolução de plantas (planejamento)
+
+- A domesticação será feita cuidando da planta durante um período, em vez de depender apenas de um item instantâneo.
+- Algumas plantas domesticadas poderão acompanhar o jogador.
+- Plantas domesticadas poderão ter funções de apoio, como ajudar ou proteger o jogador, conforme a espécie.
+- Plantas domesticadas poderão evoluir, desenvolver características novas e sofrer mutações.
+- Duração e etapas da domesticação, espécies que acompanham o jogador, funções de apoio, condições de evolução e regras de mutação ainda serão definidas.
+- Estas mecânicas ainda não foram implementadas.
