@@ -482,3 +482,12 @@ A comunicação entre jogador e companheira deverá combinar gestos, sons e sina
 - Materiais deixados em uma construção interrompida ficam expostos a criaturas e ao clima, podendo ser perdidos.
 - Não haverá estruturas temporárias de proteção para construções inacabadas.
 - Receitas, estações exigidas e regras de dano/perda ainda pendentes. Sistema não implementado.
+
+
+## Durabilidade de ferramentas e estruturas construíveis (planejamento)
+
+- Ferramentas de construção sofrem desgaste durante o uso e podem quebrar.
+- Fórmula de durabilidade, limiares de quebra e reparo ainda pendentes.
+- O sistema de construção deverá comportar diferentes categorias de estruturas, incluindo casas, pontes, cercas e estações de trabalho, além do altar.
+- Receitas, materiais, requisitos espaciais e regras específicas serão definidos por estrutura.
+- Não implementado.
