@@ -320,3 +320,10 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Compatibilidade, métodos de cruzamento, hereditariedade, requisitos, resultados e ritmo de desbloqueio ainda serão definidos.
 - A meta de quantidade é gradual e não significa que todas as espécies estarão presentes no protótipo inicial.
 - Estes sistemas ainda não foram implementados.
+## 30. Descoberta e catálogo de plantas (planejamento)
+
+- O jogador poderá descobrir novas espécies por exploração, compra de sementes com NPCs, missões, cruzamentos e descoberta de locais secretos.
+- Algumas plantas serão exclusivas de biomas ou regiões e dependerão de condições ambientais específicas.
+- O diário mágico terá um catálogo botânico completo, registrando nome, imagem, utilidades, propriedades, habitat, raridade e descobertas.
+- Regras de descoberta, espécies, biomas, propriedades e dados exibidos por espécie ainda serão detalhados.
+- Estas decisões são planejamento; descoberta e catalogação botânica ainda não foram implementadas.
