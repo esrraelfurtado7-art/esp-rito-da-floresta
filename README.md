@@ -47,3 +47,7 @@ Abra `index.html` em um navegador. Durante o desenvolvimento, o projeto será pu
 - Não quebrar funcionalidades existentes para implementar algo novo.
 - Não adicionar dependências sem necessidade real.
 - Registrar decisões e mudanças importantes.
+
+## Clareira dos Vagalumes
+
+A versão visual inclui personagem animado, floresta com sprites e HUD responsivo. Abra `index.html`, use o joystick ou WASD/setas e colete galhos, pedras e grama perto do ponto inicial para fabricar ferramentas. Veja [os atlas de pixel art](assets/README.md) para substituir seus quadros. Não precisa instalar dependências para jogar.

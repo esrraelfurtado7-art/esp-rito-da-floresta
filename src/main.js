@@ -14,8 +14,8 @@
   const messageLabel = document.getElementById("game-message");
 
   // Resolução lógica fixa: o navegador amplia o Canvas sem borrar os pixels.
-  const VIEW_W = 480;
-  const VIEW_H = 270;
+  let VIEW_W = 480;
+  let VIEW_H = 270;
   const TILE = 16;
   const MAP_W = 64;
   const MAP_H = 48;
@@ -27,7 +27,7 @@
     y: WORLD_H / 2,
     speed: 78,
     radius: 5,
-    direction: 1
+    face: "down", moving: false, step: 0, action: 0
   };
 
   const camera = { x: 0, y: 0 };
@@ -35,12 +35,26 @@
   const touchInput = { x: 0, y: 0 };
   let lastTime = 0;
   let joystickPointer = null;
+  let clock = 0;
+  let reduceMotion = false;
+  const calm = window.matchMedia("(prefers-reduced-motion: reduce)");
+  reduceMotion = calm.matches;
+  calm.addEventListener?.("change", event => { reduceMotion = event.matches; });
+  const art = window.ForestArt;
+  const ground = art.terrain(WORLD_W,WORLD_H);
+  const particles = [];
+  const motes = Array.from({length:32}, (_,i) => ({
+    x:art.hash(i,i*5)*WORLD_W, y:art.hash(i*11,i)*WORLD_H, phase:i*.81
+  }));
 
   function resizeCanvas() {
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    canvas.width = Math.round(VIEW_W * dpr);
-    canvas.height = Math.round(VIEW_H * dpr);
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const {width, height} = canvas.getBoundingClientRect();
+    const scale = Math.max(width / 480, height / 460, .01);
+    VIEW_W = Math.max(1, Math.round(width / scale));
+    VIEW_H = Math.max(1, Math.round(height / scale));
+    canvas.width = VIEW_W;
+    canvas.height = VIEW_H;
+    updateCamera();
     ctx.imageSmoothingEnabled = false;
   }
 
@@ -109,106 +123,97 @@
     rocks.push({ x, y, active: true });
   }
 
+  const isVisible = ({x,y}, pad=36) =>
+    x >= camera.x-pad && x <= camera.x+VIEW_W+pad &&
+    y >= camera.y-pad && y <= camera.y+VIEW_H+pad;
+
   function drawWorld() {
-    ctx.fillStyle = "#527b45";
-    ctx.fillRect(0, 0, VIEW_W, VIEW_H);
-
-    const startX = Math.max(0, Math.floor(camera.x / TILE));
-    const startY = Math.max(0, Math.floor(camera.y / TILE));
-    const endX = Math.min(MAP_W, Math.ceil((camera.x + VIEW_W) / TILE) + 1);
-    const endY = Math.min(MAP_H, Math.ceil((camera.y + VIEW_H) / TILE) + 1);
-
-    for (let ty = startY; ty < endY; ty++) {
-      for (let tx = startX; tx < endX; tx++) {
-        const variant = (tx * 13 + ty * 7) % 4;
-        ctx.fillStyle = ["#527b45", "#567f48", "#507742", "#58814a"][variant];
-        ctx.fillRect(tx * TILE - camera.x, ty * TILE - camera.y, TILE, TILE);
-      }
-    }
-
+    const cx = Math.round(camera.x);
+    const cy = Math.round(camera.y);
+    ctx.drawImage(ground,cx,cy,VIEW_W,VIEW_H,0,0,VIEW_W,VIEW_H);
     for (const detail of grassDetails) {
-      if (detail.x < camera.x - 2 || detail.y < camera.y - 2 ||
-          detail.x > camera.x + VIEW_W || detail.y > camera.y + VIEW_H) continue;
-      ctx.fillStyle = ["#719653", "#426c3b", "#83a65b"][detail.shade];
-      ctx.fillRect(Math.floor(detail.x - camera.x), Math.floor(detail.y - camera.y), 2, 2);
-    }
-
-    // Recursos recolhíveis no chão.
-    for (const node of pickups) {
-      if (!node.active) continue;
-      const sx = Math.floor(node.x - camera.x);
-      const sy = Math.floor(node.y - camera.y);
-      if (sx < -8 || sy < -8 || sx > VIEW_W + 8 || sy > VIEW_H + 8) continue;
-      if (node.type === "wood") {
-        ctx.fillStyle = "#8b6840"; ctx.fillRect(sx - 3, sy - 1, 7, 3);
-        ctx.fillStyle = "#c39a5d"; ctx.fillRect(sx - 2, sy - 2, 4, 1);
-      } else if (node.type === "stone") {
-        ctx.fillStyle = "#8b9184"; ctx.fillRect(sx - 3, sy - 2, 6, 5);
-        ctx.fillStyle = "#c1c6b8"; ctx.fillRect(sx - 2, sy - 2, 3, 2);
-      } else if (node.type === "leaves") {
-        ctx.fillStyle = "#a0b75b"; ctx.fillRect(sx - 3, sy - 2, 6, 4);
-        ctx.fillStyle = "#d1d987"; ctx.fillRect(sx - 1, sy - 2, 2, 2);
+      if (!isVisible(detail,16)) continue;
+      const { x,y,shade } = detail;
+      if (shade===2 && art.hash(x,y)>.45) {
+        art.prop(ctx,art.hash(y,x)>.72?"fungi":"fern",x-cx,y-cy,15,15);
       } else {
-        ctx.fillStyle = "#9bb85a"; ctx.fillRect(sx - 2, sy - 3, 2, 6);
-        ctx.fillRect(sx + 1, sy - 2, 2, 5);
+        ctx.fillStyle=["#4b6540","#203926","#647447"][shade];
+        ctx.fillRect(x-cx,y-cy,2,1);
       }
     }
 
-    for (const rock of rocks) {
-      if (!rock.active) continue;
-      const sx = Math.floor(rock.x - camera.x);
-      const sy = Math.floor(rock.y - camera.y);
-      if (sx < -10 || sy < -10 || sx > VIEW_W + 10 || sy > VIEW_H + 10) continue;
-      ctx.fillStyle = "#777f78";
-      ctx.fillRect(sx - 6, sy - 4, 12, 8);
-      ctx.fillStyle = "#aeb7a9";
-      ctx.fillRect(sx - 3, sy - 4, 5, 3);
+    for (const node of pickups) {
+      if (!node.active || !isVisible(node,14)) continue;
+      const x=Math.round(node.x-cx), y=Math.round(node.y-cy);
+      art.shadow(ctx,x,y+2,10,4);
+      if (!art.prop(ctx,node.type,x,y,15,15)) {
+        ctx.fillStyle={wood:"#bc9861",stone:"#aeb7a9",grass:"#92ac5d",leaves:"#d5b063"}[node.type];
+        ctx.fillRect(x-3,y-2,6,4);
+      }
     }
 
-    // Árvores desenhadas antes do personagem: o personagem pode passar visualmente à frente.
-    for (const tree of trees) {
-      const sx = Math.floor(tree.x - camera.x);
-      const sy = Math.floor(tree.y - camera.y);
-      if (sx < -24 || sy < -32 || sx > VIEW_W + 24 || sy > VIEW_H + 24) continue;
-      const greens = ["#294e32", "#315a36", "#24462e"];
-      ctx.fillStyle = "#493b2b";
-      ctx.fillRect(sx - 2, sy + 1, 5, 10);
-      ctx.fillStyle = greens[tree.shade];
-      ctx.fillRect(sx - 8, sy - 8, 16, 12);
-      ctx.fillRect(sx - 5, sy - 13, 10, 8);
-      ctx.fillStyle = "#6e9650";
-      ctx.fillRect(sx - 5, sy - 8, 4, 3);
-      ctx.fillRect(sx + 2, sy - 3, 3, 2);
-      ctx.fillStyle = "rgba(17, 35, 21, .22)";
-      ctx.fillRect(sx - 8, sy + 9, 16, 3);
+    if (currentTarget) {
+      const {node,kind}=currentTarget;
+      const x=Math.round(node.x-cx), y=Math.round(node.y-cy);
+      const w=kind==="pickup"?8:12;
+      ctx.strokeStyle="#e9d78e";
+      ctx.globalAlpha=reduceMotion ? .8 : .68+Math.sin(clock*4)*.18;
+      ctx.beginPath();ctx.ellipse(x,y+1,w,w*.45,0,0,Math.PI*2);ctx.stroke();
+      ctx.globalAlpha=1;
+    }
+
+    const depth=[{kind:"player",node:player}];
+    for (const node of trees) if(isVisible(node,62)) depth.push({kind:"tree",node});
+    for (const node of rocks) if(node.active && isVisible(node)) depth.push({kind:"rock",node});
+    depth.sort((a,b)=>a.node.y-b.node.y);
+    for (const {kind,node} of depth) {
+      const x=Math.round(node.x-cx),y=Math.round(node.y-cy);
+      if (kind==="player") {
+        if (!art.character(ctx,x,y,player.face,player.moving,player.step,player.action,reduceMotion?0:clock)) {
+          art.shadow(ctx,x,y+1,12,4);
+          ctx.fillStyle="#d6e3a2";ctx.fillRect(x-4,y-12,8,12);
+          ctx.fillStyle="#7fa655";ctx.fillRect(x-7,y-15,14,6);
+        }
+      } else if(kind==="tree") {
+        const variant=node.shade===2?"pine":"oak";
+        const size=variant==="pine"?51:49+node.shade*6;
+        art.shadow(ctx,x,y+2,27,7);
+        if (!art.prop(ctx,variant,x,y,size,size)) {
+          ctx.fillStyle="#453b2d";ctx.fillRect(x-2,y-12,5,14);
+          ctx.fillStyle="#284f32";ctx.fillRect(x-10,y-29,20,20);
+        }
+      } else {
+        art.shadow(ctx,x,y+2,24,6);
+        if (!art.prop(ctx,"rock",x,y,29,29)) {
+          ctx.fillStyle="#798477";ctx.fillRect(x-8,y-8,16,10);
+        }
+      }
+    }
+
+    if (!reduceMotion) {
+      for (const mote of motes) {
+        const x=Math.round(mote.x-cx+Math.sin(clock*.8+mote.phase)*12);
+        const y=Math.round(mote.y-cy+Math.cos(clock*.65+mote.phase)*8);
+        if(x<0||y<0||x>=VIEW_W||y>=VIEW_H) continue;
+        const glow=(1+Math.sin(clock*1.7+mote.phase))/2;
+        ctx.fillStyle=glow>.75?"#cad98c":"#6a8855";
+        ctx.fillRect(x,y,glow>.75?2:1,1);
+      }
+      for (const p of particles) {
+        ctx.globalAlpha=Math.min(1,p.life*3);
+        ctx.fillStyle=p.color;
+        ctx.fillRect(Math.round(p.x-cx),Math.round(p.y-cy),2,2);
+      }
+      ctx.globalAlpha=1;
     }
   }
 
-  function drawPlayer() {
-    const x = Math.round(player.x - camera.x);
-    const y = Math.round(player.y - camera.y);
-
-    // Sombra
-    ctx.fillStyle = "rgba(20, 39, 23, .35)";
-    ctx.fillRect(x - 6, y + 5, 12, 3);
-
-    // Brilho discreto do espírito
-    ctx.fillStyle = "rgba(207, 239, 166, .12)";
-    ctx.fillRect(x - 9, y - 12, 18, 22);
-
-    // Corpo em pixel art provisório
-    ctx.fillStyle = "#c5dda0";
-    ctx.fillRect(x - 5, y - 8, 10, 12);
-    ctx.fillRect(x - 7, y - 4, 14, 6);
-    ctx.fillRect(x - 4, y + 3, 3, 4);
-    ctx.fillRect(x + 1, y + 3, 3, 4);
-    ctx.fillStyle = "#e6efc9";
-    ctx.fillRect(x - 3, y - 10, 6, 3);
-    ctx.fillStyle = "#263b2b";
-    ctx.fillRect(x - 3, y - 3, 2, 2);
-    ctx.fillRect(x + 2, y - 3, 2, 2);
-    ctx.fillStyle = "#91b879";
-    ctx.fillRect(x - 2, y + 1, 4, 1);
+  function burst(node,color) {
+    if (reduceMotion) return;
+    for (let i=0;i<8;i++) {
+      const angle=i*Math.PI/4;
+      particles.push({x:node.x,y:node.y-5,dx:Math.cos(angle)*25,dy:Math.sin(angle)*25-10,life:.45,color});
+    }
   }
 
   function updateCamera() {
@@ -241,12 +246,24 @@
     player.x = Math.max(player.radius, Math.min(WORLD_W - player.radius, player.x));
     player.y = Math.max(player.radius, Math.min(WORLD_H - player.radius, player.y));
 
-    if (movement.x < -0.1) player.direction = -1;
-    if (movement.x > 0.1) player.direction = 1;
+    clock += delta;
+    player.moving = Math.hypot(movement.x,movement.y) > .1;
+    if (player.moving) {
+      player.step += delta;
+      if (Math.abs(movement.x)>Math.abs(movement.y)) player.face=movement.x<0?"left":"right";
+      else player.face=movement.y<0?"up":"down";
+    } else player.step=0;
+    player.action = Math.max(0,player.action-delta);
+    for (let i=particles.length-1;i>=0;i--) {
+      const p=particles[i];
+      p.life-=delta;
+      if(p.life<=0) particles.splice(i,1);
+      else {p.x+=p.dx*delta;p.y+=p.dy*delta;p.dy+=35*delta;}
+    }
 
     updateCamera();
-    positionLabel.textContent =
-      Math.floor(player.x / TILE) + ", " + Math.floor(player.y / TILE);
+    const position = Math.floor(player.x / TILE) + ", " + Math.floor(player.y / TILE);
+    if (positionLabel.textContent !== position) positionLabel.textContent = position;
     updateNearbyTarget();
     if (messageTimer > 0) {
       messageTimer -= delta;
@@ -269,20 +286,22 @@
   function updateNearbyTarget() {
     let best = null;
     let bestDistance = 30;
-    const candidates = [];
-    for (const node of pickups) if (node.active) candidates.push({ kind: "pickup", node });
-    for (const tree of trees) candidates.push({ kind: "tree", node: tree });
-    for (const rock of rocks) if (rock.active) candidates.push({ kind: "rock", node: rock });
-    for (const candidate of candidates) {
-      const distance = Math.hypot(candidate.node.x - player.x, candidate.node.y - player.y);
-      if (distance < bestDistance) { bestDistance = distance; best = candidate; }
-    }
+    const scan = (list, kind) => {
+      for (const node of list) {
+        if (node.active === false) continue;
+        const dx=node.x-player.x,dy=node.y-player.y;
+        if(Math.abs(dx)>=bestDistance || Math.abs(dy)>=bestDistance) continue;
+        const distance=Math.hypot(dx,dy);
+        if(distance<bestDistance) { bestDistance=distance;best={kind,node}; }
+      }
+    };
+    scan(pickups,"pickup");scan(trees,"tree");scan(rocks,"rock");
     currentTarget = best;
-    actionButton.disabled = !best;
-    if (!best) actionButton.textContent = "Nada por perto";
-    else if (best.kind === "tree") actionButton.textContent = tools.hatchet ? "Cortar árvore" : "Precisa de machadinha";
-    else if (best.kind === "rock") actionButton.textContent = tools.pickaxe ? "Quebrar rocha" : "Precisa de picareta";
-    else actionButton.textContent = "Coletar " + itemNames[best.node.type];
+    if (actionButton.disabled === !!best) actionButton.disabled = !best;
+    const label = !best ? "Nada por perto" : best.kind==="tree"
+      ? (tools.hatchet?"Cortar árvore":"Precisa de machadinha") : best.kind==="rock"
+      ? (tools.pickaxe?"Quebrar rocha":"Precisa de picareta") : "Coletar " + itemNames[best.node.type];
+    if (actionButton.textContent !== label) actionButton.textContent = label;
   }
 
   function interact() {
@@ -292,31 +311,36 @@
       inventory[node.type] += node.amount;
       node.active = false;
       showMessage("+" + node.amount + " " + itemNames[node.type]);
+      burst(node,"#d4ce79");
     } else if (kind === "tree") {
       if (!tools.hatchet) { showMessage("Você precisa fabricar uma machadinha."); return; }
       inventory.wood += 6;
-      damageTool("hatchet");
+      const broken = damageTool("hatchet");
       trees.splice(trees.indexOf(node), 1);
-      showMessage("+6 Madeira");
+      showMessage(broken ? "+6 Madeira · Machadinha quebrou!" : "+6 Madeira");
+      burst(node,"#c0925d");
     } else if (kind === "rock") {
       if (!tools.pickaxe) { showMessage("Você precisa fabricar uma picareta."); return; }
       inventory.stone += 4;
-      damageTool("pickaxe");
+      const broken = damageTool("pickaxe");
       node.active = false;
-      showMessage("+4 Pedra");
+      showMessage(broken ? "+4 Pedra · Picareta quebrou!" : "+4 Pedra");
+      burst(node,"#b3c6bd");
     }
+    player.action = .44;
     updateInventoryUI();
     updateNearbyTarget();
   }
 
   function damageTool(id) {
     const tool = tools[id];
-    if (!tool) return;
+    if (!tool) return false;
     tool.durability -= 1;
     if (tool.durability <= 0) {
       tools[id] = null;
-      showMessage((id === "hatchet" ? "Machadinha" : "Picareta") + " quebrou!");
+      return true;
     }
+    return false;
   }
 
   function craftTool(id) {
@@ -339,7 +363,6 @@
 
   function render() {
     drawWorld();
-    drawPlayer();
   }
 
   function frame(timestamp) {
@@ -394,10 +417,11 @@
   });
 
   joystick.addEventListener("pointercancel", resetJoystick);
+  joystick.addEventListener("lostpointercapture", (event) => { if (event.pointerId === joystickPointer) resetJoystick(); });
 
   window.addEventListener("keydown", (event) => {
     const key = event.key.length === 1 ? event.key.toLowerCase() : event.key;
-    if (key === "e") interact();
+    if (key === "e" && !event.repeat) interact();
     if (key === "i") inventoryPanel.hidden = !inventoryPanel.hidden;
     if (key === "c") craftPanel.hidden = !craftPanel.hidden;
     if (["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", " "].includes(key)) {
