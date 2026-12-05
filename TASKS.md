@@ -60,3 +60,5 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir a duração exata do intervalo de reaparecimento.
 
 - [x] Definir duração de um dia no jogo: 12 minutos reais.
+
+- [x] Definir transição gradual de dia/noite com mudanças de iluminação, cores e ambiente visual.
