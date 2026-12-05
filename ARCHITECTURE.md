@@ -314,3 +314,6 @@ O registro de uma planta no diário mágico exige interação e observação, n�
 ## Raridade e comportamento vegetal (planejamento)
 
 A distribuição de plantas raras deverá responder às mudanças ambientais: uma espécie pode desaparecer de uma região e continuar existindo em outras. Algumas plantas terão comportamento dinâmico, reagindo ao horário, clima, presença do jogador e criaturas próximas. O catálogo incluirá espécies perigosas, como venenosas, carnívoras, parasitas e plantas capazes de atacar ou prender criaturas. Manter distribuição, comportamento e efeitos específicos configuráveis por espécie. Regras detalhadas ainda serão definidas; sistema não implementado.
+## Interação, defesa e domesticação vegetal (planejamento)
+
+Qualquer planta poderá ser destruída pelo jogador. As respostas defensivas serão configuradas por espécie e poderão incluir fuga, fechamento, ataque ou liberação de substâncias defensivas. O jogador também poderá domesticar e cultivar plantas perigosas, inclusive raras, mediante requisitos específicos de cada espécie. A arquitetura deverá manter interações, defesas e requisitos de domesticação configuráveis por espécie, sem presumir que todas as plantas compartilham os mesmos comportamentos. Sistemas ainda não implementados.
