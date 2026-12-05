@@ -37,3 +37,5 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Ações dos itens na mochila definidas: detalhes, usar, dividir e descartar.
 
 - Descarte de itens definido com confirmação antes da remoção.
+
+- Qualidade dos recursos definida como baseada em características reais do mundo; níveis e efeitos ainda serão planejados.
