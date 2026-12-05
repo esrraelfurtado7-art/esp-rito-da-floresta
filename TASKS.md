@@ -303,3 +303,10 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir quais informações são reveladas em cada etapa de estudo.
 - [ ] Implementar progresso de estudo individual por espécie no diário.
 - [ ] Implementar pistas de localização com bioma e condições ambientais das espécies descobertas.
+## Raridade e comportamento vegetal
+
+- [ ] Definir condições ambientais que causam desaparecimento regional de plantas raras.
+- [ ] Definir como espécies vegetais persistem ou se estabelecem em outras regiões.
+- [ ] Definir reações das plantas ao horário, clima, jogador e criaturas próximas.
+- [ ] Projetar espécies venenosas, carnívoras, parasitas e plantas que atacam ou prendem criaturas.
+- [ ] Implementar distribuição regional dinâmica e comportamentos vegetais.
