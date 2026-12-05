@@ -113,3 +113,7 @@ A noite terá impacto na exploração: criaturas e perigos específicos surgirã
 O jogador poderá lidar com os perigos noturnos de duas formas: fugir e se esconder, ou enfrentar criaturas usando armas e equipamentos quando estiver preparado.
 
 Ao morrer, o jogador retorna para casa e perde apenas parte dos itens coletados que estava carregando; não perde todo o inventário. A perda será calculada como uma porcentagem da quantidade de cada recurso carregado. Essa porcentagem será variável conforme a dificuldade ou o perigo responsável pela morte. Os valores e critérios exatos ainda serão definidos.
+
+## Armazenamento em casa
+
+O jogador terá baús em sua casa para guardar recursos fora do inventário carregado. Cada baú terá capacidade limitada. Será possível construir ou obter baús adicionais para ampliar o espaço total de armazenamento. A capacidade exata de cada baú e os custos de construção ainda serão definidos.
