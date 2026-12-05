@@ -212,3 +212,15 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Haverá disputas por presas e território.
 - Também existirão espécies com relações cooperativas, incluindo proteção e ajuda mútua.
 - Estas regras são planejamento; percepção, rastros e simulação ecológica ainda não foram implementados.
+
+
+## 21. Reprodução, cadáveres e dinâmica populacional (planejamento)
+
+- Cada espécie terá seu próprio ciclo de reprodução, com regras e condições específicas.
+- Criaturas mortas deixarão corpos no cenário por um período; esses corpos poderão ser aproveitados por predadores e pelo jogador para obter materiais.
+- A população das espécies mudará naturalmente conforme nascimentos, mortes, migração e disponibilidade de alimento.
+- Criaturas poderão migrar entre regiões quando as condições locais mudarem.
+- A escassez de alimento poderá reduzir populações e provocar deslocamentos.
+- Algumas espécies poderão desaparecer de determinadas regiões se as condições ecológicas se tornarem desfavoráveis.
+- Regras, tempos, limites populacionais e consequências específicas ainda serão definidos.
+- Estes sistemas são planejamento e ainda não foram implementados.
