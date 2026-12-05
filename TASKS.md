@@ -513,3 +513,10 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir dimensões permitidas e custos para cada tamanho.
 - [ ] Definir ferramentas, etapas e materiais da base de construção.
 - [ ] Implementar preparação da área e escolha do tamanho do altar.
+
+## Regras adicionais do altar
+
+- [x] Definir que o tamanho altera somente a aparência.
+- [x] Definir que o altar não pode ser movido; reposicionamento exige destruir e reconstruir.
+- [x] Definir aparência padrão da base, sem personalização.
+- [ ] Implementar essas regras junto ao sistema de construção do altar.
