@@ -698,3 +698,14 @@ Decisão definida:
 Pendências:
 - Definir durabilidade, velocidade de coleta e rendimento por ferramenta.
 - Implementar coleta manual, fabricação improvisada e uso das ferramentas.
+
+
+## Implementação inicial — coleta e ferramentas
+
+- Coleta manual de pequenos recursos no chão: madeira/galhos, pedras, folhas e grama.
+- Árvores exigem machadinha improvisada e fornecem 6 madeiras por corte.
+- Depósitos rochosos exigem picareta improvisada e fornecem 4 pedras por extração.
+- Receitas: machadinha = 3 madeiras + 2 pedras + 2 gramas; picareta = 3 madeiras + 3 pedras + 2 gramas.
+- Ferramentas improvisadas começam com 20 usos e quebram ao esgotar a durabilidade.
+- Interação: tecla E ou botão contextual no celular; mochila por I/botão; fabricação por C/botão.
+- Estado atual da implementação: coleta, ferramentas e interface básica adicionadas ao protótipo. Inventário ainda não tem capacidade por peso nem salvamento persistente.
