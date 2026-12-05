@@ -94,3 +94,7 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [x] Definir que acalmar um guardião permite usar o altar protegido.
 - [x] Definir que guardiões terão características próprias, sem níveis padronizados de dificuldade.
 - [x] Definir a existência de guardiões que protegem altares e outros que vagam pela floresta.
+
+- [x] Definir perseguição limitada para guardiões errantes.
+- [x] Definir recompensas específicas por guardião, incluindo materiais naturais, fragmentos mágicos e itens exclusivos.
+- [x] Definir que todos os guardiões ficam mais perigosos durante a noite.
