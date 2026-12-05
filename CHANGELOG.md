@@ -29,3 +29,5 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Registradas regras para continuidade do trabalho entre diferentes IAs.
 
 - Inventário definido com acúmulo de itens sem limite individual por tipo; o peso total será o limitador.
+
+- Interface do inventário definida como uma mochila visual com itens organizados dentro dela.
