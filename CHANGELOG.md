@@ -132,3 +132,12 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Parâmetros e relações específicas ainda serão detalhados.
 - Nenhum desses sistemas foi implementado nesta etapa.
 
+## 2026-12-05 — Reprodução e dinâmica populacional
+
+- Definido que cada espécie terá seu próprio ciclo de reprodução.
+- Definido que corpos de criaturas mortas permanecerão no cenário e poderão ser aproveitados por predadores e pelo jogador para obter materiais.
+- Definida população dinâmica, afetada por nascimentos, mortes, migração e disponibilidade de alimento.
+- Definida a possibilidade de espécies desaparecerem de regiões específicas quando as condições ecológicas forem desfavoráveis.
+- Parâmetros e regras individuais ainda serão detalhados.
+- Nenhum desses sistemas foi implementado nesta etapa.
+
