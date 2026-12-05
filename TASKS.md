@@ -348,3 +348,10 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir emoções, gatilhos e reações ao jogador e ao ambiente.
 - [ ] Planejar animações e sons para comunicar emoções.
 - [ ] Implementar personalidade individual e expressão emocional.
+## Comunicação e exploração autônoma da companheira
+
+- [ ] Definir gestos, sons e sinais mágicos disponíveis para comunicação.
+- [ ] Definir como a companheira percebe emoções e quais reações pode ter.
+- [ ] Definir como procura recursos, criaturas, segredos e objetos raros.
+- [ ] Definir limites, frequência e balanceamento das descobertas.
+- [ ] Implementar comunicação e exploração autônoma da companheira.
