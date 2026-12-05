@@ -580,3 +580,11 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir critérios de validade por tipo de estrutura.
 - [ ] Implementar controles de toque, rotação e feedback visual de posição inválida.
 
+## Confirmação e cancelamento da construção — decisões definidas
+
+- [x] Definir rotação em incrementos de 90 graus por toque.
+- [x] Definir cancelamento por botão próprio.
+- [x] Definir confirmação por botão explícito "Construir".
+- [ ] Implementar botões de rotação de 90 graus, cancelar e confirmar.
+- [ ] Garantir que "Construir" fique bloqueado quando a prévia for inválida.
+
