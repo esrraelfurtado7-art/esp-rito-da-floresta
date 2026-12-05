@@ -134,3 +134,11 @@ O código deverá tratar dados ausentes ou inválidos sem travar o jogo. Não ar
 - Cada guardião deve ter comportamento configurável: agressivo ou neutro.
 - As formas planejadas de superar um encontro são combate, furtividade ou acalmar o guardião. As condições específicas para cada alternativa ainda serão definidas.
 - O custo de recursos naturais de um ritual será determinado pelo fragmento utilizado. Manter os custos em dados configuráveis por tipo de fragmento, sem fixar valores antes da definição do usuário.
+
+
+## Regras adicionais dos guardiões
+
+- Acalmar guardiões será definido individualmente por tipo/instância, permitindo métodos diferentes em vez de uma única mecânica universal.
+- Guardiões derrotados são removidos permanentemente e não reaparecem.
+- A furtividade deve considerar ruído: ações barulhentas podem revelar a posição do jogador ao guardião.
+- Parâmetros de audição, fontes de ruído e métodos para acalmar cada guardião ainda não foram especificados.
