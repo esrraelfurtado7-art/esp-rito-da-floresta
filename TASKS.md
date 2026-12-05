@@ -53,3 +53,5 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 
 - [x] Definir que a qualidade não altera a quantidade obtida por coleta.
 - [ ] Definir propriedades específicas afetadas pela qualidade.
+
+- [x] Definir geração de recursos superiores em regiões especiais e também como ocorrências raras espalhadas pelo mapa comum.
