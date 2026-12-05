@@ -143,3 +143,7 @@ As moedas do jogo podem ser obtidas por venda de recursos, conclusão de missõe
 ## Sistema de missões
 
 A estrutura terá uma linha de missões principais ligada à narrativa e tarefas secundárias renováveis para atividades e recompensas. Os critérios de renovação e a frequência ainda precisam ser especificados.
+
+## Recebimento e acompanhamento de missões
+
+NPCs podem oferecer missões; o quadro na casa apresenta tarefas disponíveis; e o diário mágico registra missões aceitas, objetivos e acontecimentos para consulta. Detalhes de interface e regras de atualização serão definidos durante o projeto do sistema.
