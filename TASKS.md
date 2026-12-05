@@ -395,3 +395,13 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir efeitos de evolução e mutações sobre resistência.
 - [ ] Implementar saúde, ferimentos temporários e resistência.
 
+## Alimentação das plantas companheiras
+
+- [x] Definir alimentação autônoma e oferecida pelo jogador.
+- [x] Definir base alimentar compartilhada entre espécies.
+- [x] Definir influência da alimentação na evolução e em atributos específicos.
+- [ ] Definir catálogo de alimentos e efeitos.
+- [ ] Definir frequência, necessidades e limites de alimentação.
+- [ ] Definir atributos afetados e regras de evolução.
+- [ ] Implementar alimentação autônoma e alimentação pelo jogador.
+
