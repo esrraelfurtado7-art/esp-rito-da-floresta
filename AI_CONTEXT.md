@@ -432,3 +432,11 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Alimentos disponíveis, frequência, efeitos por alimento, atributos afetados e regras de evolução ainda serão definidos.
 - Estas decisões são planejamento; alimentação das companheiras ainda não foi implementada.
 
+## Fome e descoberta de alimentos das companheiras (planejamento)
+
+- A companheira poderá comer mesmo sem estar com fome, sem uma restrição rígida que impeça a alimentação.
+- Se ficar muito tempo sem se alimentar, poderá adoecer e, caso a falta de alimento continue, morrer.
+- O diário mágico será o meio de descobrir quais alimentos são melhores para cada companheira e seus efeitos.
+- Limites de consumo, duração até adoecer, progressão da doença, recuperação e efeitos específicos dos alimentos ainda serão definidos.
+- Estas decisões são planejamento; fome, alimentação e doenças das companheiras ainda não foram implementadas.
+
