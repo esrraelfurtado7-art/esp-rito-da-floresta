@@ -20,13 +20,13 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 
 ## Fase 2 — Sobrevivência básica
 
-- [ ] Definir catálogo de itens: madeira, pedra, folhas e grama, incluindo cinco níveis de qualidade (comum, incomum, raro, antigo e lendário).
-- [ ] Criar sistema de inventário por peso.
-- [ ] Definir pesos e capacidade máxima inicial.
-- [ ] Criar recursos correspondentes no mapa, incluindo regiões especiais e ocorrências raras no mapa comum.
+- [ ] Definir catálogo de itens: madeira, pedra, folhas e grama, incluindo cinco níveis de qualidade.
+- [ ] Criar sistema de inventário por peso, com capacidade inicial de 40 kg.
+- [ ] Definir pesos e propriedades por tipo/qualidade.
+- [ ] Criar recursos no mapa, incluindo regiões especiais e ocorrências raras no mapa comum.
 - [ ] Implementar reaparecimento de recursos especiais após vários dias no jogo.
-- [ ] Implementar interação e coleta respeitando capacidade.
-- [ ] Criar interface de inventário.
+- [ ] Implementar interação e coleta respeitando o efeito de sobrepeso na velocidade.
+- [ ] Criar interface de mochila/inventário.
 - [ ] Implementar salvamento e carregamento local.
 
 ## Fase 3 — Arte e expansão
@@ -37,45 +37,25 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Planejar crafting, cordas, equipamentos e mochilas.
 - [ ] Planejar XP, níveis e habilidades.
 
-## Fora do escopo inicial
+## Fase 4 — Mundo vivo e progressão
 
-- Combate.
-- Multiplayer.
-- Mundo enorme ou geração procedural complexa.
-- Sistemas de missões obrigatórias.
-
-- [ ] Implementar ciclo de dia e noite com dia de 12 minutos reais.
-
-- [ ] Implementar transição visual gradual de dia/noite, com mudanças de iluminação, cores e ambiente.
-
-- [ ] Planejar e implementar criaturas e perigos exclusivos do período noturno.
-
-- [ ] Planejar sistemas de furtividade/esconderijo, fuga e combate com equipamentos para ameaças noturnas.
-
-- [x] Definir regra de perda ao morrer: aplicar uma porcentagem à quantidade de cada recurso carregado e retornar para casa.
-- [x] Definir que a porcentagem perdida varia conforme a dificuldade ou o perigo que causou a morte.
-- [ ] Definir os percentuais e critérios exatos de perda e implementar a regra.
-
-- [ ] Implementar baús domésticos com capacidade limitada e possibilidade de construir baús adicionais.
-- [ ] Definir capacidade por baú e custos de construção.
-
-- [ ] Implementar compra de baús adicionais com moedas do jogo.
-- [ ] Definir preço dos baús e fontes de moedas.
-
+- [ ] Implementar ciclo de dia/noite com dia de 12 minutos reais.
+- [ ] Implementar transição visual gradual de dia/noite.
+- [ ] Criar criaturas e perigos exclusivos do período noturno.
+- [ ] Planejar e implementar fuga, esconderijo e combate com equipamentos para ameaças noturnas.
+- [ ] Implementar retorno para casa e perda parcial variável de recursos ao morrer.
+- [ ] Implementar baús domésticos com capacidade limitada.
+- [ ] Implementar compra de baús adicionais com moedas.
 - [ ] Implementar carteira/moedas do jogador.
-- [ ] Implementar venda de recursos.
-- [ ] Implementar recompensas de missões e tarefas.
-- [ ] Implementar moedas encontradas durante a exploração.
+- [ ] Implementar venda de recursos, recompensas de missões e moedas encontradas na exploração.
 
-- [ ] Implementar estrutura de missões principais e progressão narrativa.
-- [ ] Implementar tarefas secundárias renováveis.
-- [ ] Definir intervalo e condições de renovação das tarefas.
+## Fase 5 — Missões e diário mágico
 
-- [ ] Implementar interação de NPCs que oferecem missões.
+- [ ] Criar estrutura de missões principais ligadas à narrativa.
+- [ ] Criar tarefas secundárias renováveis e definir suas regras.
+- [ ] Implementar NPCs que oferecem missões.
 - [ ] Implementar quadro de missões na casa.
-- [ ] Implementar diário mágico para registrar e acompanhar missões e acontecimentos.
-
-- [ ] Projetar habilidades do diário mágico e condições de desbloqueio ligadas à história.
-
-- [ ] Implementar habilidades progressivas do diário: detecção de recursos raros, revelação de mapa oculto, catálogo de criaturas e rastros/pistas antigas.
-- [ ] Definir sequência e condições de desbloqueio das habilidades do diário.
+- [ ] Implementar diário mágico para registrar missões e acontecimentos.
+- [ ] Implementar habilidades do diário: detectar recursos raros, revelar áreas ocultas, catalogar criaturas e revelar rastros/pistas antigas.
+- [ ] Implementar fragmentos mágicos espalhados pela floresta como requisito para desbloquear habilidades do diário.
+- [ ] Definir sequência, quantidade de fragmentos e condições específicas de desbloqueio.
