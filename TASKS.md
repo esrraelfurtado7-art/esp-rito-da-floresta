@@ -436,3 +436,13 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir como a companheira comunica recusa alimentar.
 - [ ] Implementar vínculo e recusa de alimentos.
 
+## Progressão do vínculo das plantas companheiras
+
+- [x] Definir vínculo contínuo, sem níveis fixos.
+- [x] Definir desbloqueios de habilidades, comportamentos, mutações e evolução conforme o vínculo.
+- [x] Definir habilidade exclusiva e transformação especial no vínculo máximo.
+- [ ] Definir escala e cálculo do vínculo.
+- [ ] Definir marcos e requisitos de desbloqueio.
+- [ ] Criar habilidade exclusiva e transformação de vínculo máximo.
+- [ ] Implementar progressão contínua e seus desbloqueios.
+
