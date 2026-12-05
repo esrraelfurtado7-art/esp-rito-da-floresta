@@ -257,3 +257,13 @@ O código deverá tratar dados ausentes ou inválidos sem travar o jogo. Não ar
 - Plantas adultas poderão produzir recursos ao longo do tempo, mas sua sobrevivência dependerá de cuidados e das condições ambientais.
 - Modelar necessidades, produção, saúde e morte por espécie, com parâmetros configuráveis; não assumir uma regra idêntica para todas as plantas.
 - Recipientes, poços, custos, frequência de rega, sistemas desbloqueáveis e parâmetros de produção/mortalidade ainda serão definidos. Nada disso está implementado.
+
+
+## Estágios, fertilização e reprodução vegetal (planejamento)
+
+- Representar o ciclo de vida das plantas com estágios configuráveis: semente, broto, jovem, adulta e velha.
+- Permitir melhorar as condições de cultivo com matéria orgânica e fertilizantes especiais.
+- Fertilizantes especiais poderão ser encontrados no mundo ou fabricados pelo jogador; suas receitas e efeitos serão definidos por tipo.
+- A reprodução deverá ser configurada por espécie vegetal, permitindo métodos diferentes em vez de presumir que todas as plantas adultas geram sementes.
+- Manter estágios, requisitos, fertilizantes e métodos reprodutivos em dados por espécie/tipo para facilitar expansão.
+- Durações, transições, efeitos, receitas e regras de reprodução ainda serão definidos. Nada disso está implementado.
