@@ -329,3 +329,6 @@ Cada espécie companheira deverá possuir funções características, com possib
 ## Vínculo mágico com plantas companheiras (planejamento)
 
 O relacionamento entre jogador e companheira deverá ser representado por níveis de vínculo, influenciados pela convivência e pelos cuidados. Esses níveis poderão liberar habilidades e comportamentos exclusivos. A morte da companheira não precisa encerrar definitivamente a possibilidade de recuperar o vínculo: deverá existir uma mecânica especial baseada em ritual ou fragmento mágico. A implementação deverá manter vínculo, desbloqueios e recuperação como sistemas configuráveis. Regras detalhadas ainda pendentes.
+## Personalidade e emoções das plantas companheiras (planejamento)
+
+O comportamento deverá combinar tendências definidas pela espécie com traços individuais próprios. A personalidade não será totalmente fixa: experiências, convivência, mutações e eventos mágicos poderão alterá-la. Estados emocionais serão comunicados por animações, sons e reações contextuais ao ambiente e ao jogador. A arquitetura deverá separar traços persistentes, estados emocionais temporários e regras comportamentais por espécie. Detalhes e implementação pendentes.
