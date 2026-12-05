@@ -187,8 +187,28 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [x] Definir obtenção de sementes por exploração, compra de NPCs e reprodução a partir de plantas cultivadas.
 - [x] Definir que o jogador poderá cultivar em qualquer local cujo solo seja adequado.
 - [x] Definir crescimento condicionado por água, nutrientes, clima, estação e características da espécie.
+- [x] Definir coleta de água em fontes naturais e por poços com recipientes.
+- [x] Definir irrigação manual inicial e sistemas desbloqueáveis.
+- [x] Definir produção de recursos por plantas adultas, com necessidade de cuidados e possibilidade de morte.
 - [ ] Definir espécies cultiváveis e seus requisitos individuais.
 - [ ] Definir como plantas cultivadas produzem ou disponibilizam novas sementes.
 - [ ] Definir estágios, duração e condições de crescimento por espécie.
 - [ ] Definir parâmetros de água, nutrientes, clima e estações.
 - [ ] Implementar sementes, plantio e crescimento de plantas.
+
+
+## Água, irrigação e ciclo das plantas
+
+- [x] Definir coleta de água em rios, lagos e fontes naturais.
+- [x] Definir poços construídos e coleta de água em recipientes como outra fonte.
+- [x] Definir irrigação manual individual como sistema inicial.
+- [x] Definir sistemas de irrigação desbloqueáveis posteriormente.
+- [x] Definir que plantas adultas produzem recursos, exigem cuidados e podem morrer com o tempo.
+- [ ] Definir recipientes, capacidades e regras de transporte de água.
+- [ ] Definir construção e funcionamento de poços.
+- [ ] Definir frequência e quantidade de água exigida por espécie.
+- [ ] Definir como sistemas de irrigação serão desbloqueados e construídos.
+- [ ] Definir cuidados, produção, saúde e causas de morte das plantas.
+- [ ] Implementar coleta, armazenamento e uso de água.
+- [ ] Implementar irrigação manual e sistemas de irrigação posteriores.
+- [ ] Implementar produção e ciclo de vida das plantas cultivadas.
