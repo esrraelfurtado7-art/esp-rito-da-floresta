@@ -424,3 +424,11 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Tipos de ferimento, limitações, recuperação, alimentos especiais e parâmetros de resistência ainda serão definidos.
 - Estas decisões são planejamento; saúde e resistência das companheiras ainda não foram implementadas.
 
+## Alimentação das plantas companheiras (planejamento)
+
+- A alimentação poderá ocorrer das duas formas: a companheira poderá encontrar alimento no ambiente automaticamente e o jogador também poderá oferecer comida.
+- Todas as espécies poderão consumir os mesmos alimentos; não haverá dietas exclusivas por espécie.
+- A alimentação poderá influenciar a evolução, melhorando atributos específicos.
+- Alimentos disponíveis, frequência, efeitos por alimento, atributos afetados e regras de evolução ainda serão definidos.
+- Estas decisões são planejamento; alimentação das companheiras ainda não foi implementada.
+
