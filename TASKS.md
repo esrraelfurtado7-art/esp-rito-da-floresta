@@ -36,8 +36,10 @@
 - [x] Definir diário mágico como objeto com habilidades desbloqueáveis.
 - [x] Definir quatro habilidades do diário: detectar recursos raros, revelar mapa oculto, catalogar criaturas e revelar rastros/pistas antigas.
 - [x] Definir que as habilidades do diário serão desbloqueadas por fragmentos mágicos encontrados na floresta.
-- [x] Definir três origens para fragmentos: locais secretos, criaturas especiais e ruínas antigas.
-- [x] Definir fragmentos de tipos diferentes, com alguns tipos podendo contribuir para mais de uma habilidade.
+- [x] Definir quatro tipos de fragmentos: Vida, Memória, Visão e Essência.
+- [x] Definir que alguns tipos de fragmentos poderão contribuir para mais de uma habilidade.
+- [x] Definir obtenção de fragmentos por exploração, locais secretos, criaturas especiais, ruínas antigas e recompensas de missões.
+- [x] Definir que fragmentos precisam passar por um ritual de absorção antes de serem usados.
 
 ## Próximas tarefas
 
@@ -57,7 +59,8 @@
 - [ ] Definir frequência e regras de renovação das tarefas secundárias.
 - [ ] Planejar objetivos, recompensas e progressão das missões principais.
 - [ ] Especificar regras de oferta, aceitação e atualização das missões no diário.
-- [ ] Definir os tipos de fragmentos e suas afinidades com as habilidades do diário.
+- [ ] Definir afinidades entre os quatro tipos de fragmentos e as habilidades do diário.
+- [ ] Definir como funcionará o ritual de absorção: etapas, custos e locais possíveis.
 - [ ] Definir quantidade necessária e requisitos de desbloqueio para cada habilidade do diário.
 
 ## Em andamento
