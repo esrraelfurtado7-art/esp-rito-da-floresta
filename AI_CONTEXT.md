@@ -416,3 +416,11 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Tipos de ferimento, receitas/tratamentos, custos mágicos, situações de aprisionamento e detalhes de interação ainda serão definidos.
 - Estas decisões são planejamento; rastreamento e resgate ainda não foram implementados.
 
+## Ferimentos e resistência das plantas companheiras (planejamento)
+
+- Ferimentos não deixarão sequelas: a companheira poderá se recuperar completamente.
+- Enquanto estiver ferida, continuará se movimentando, mas com limitações.
+- A resistência física poderá ser melhorada por evolução, alimentação especial e mutações.
+- Tipos de ferimento, limitações, recuperação, alimentos especiais e parâmetros de resistência ainda serão definidos.
+- Estas decisões são planejamento; saúde e resistência das companheiras ainda não foram implementadas.
+
