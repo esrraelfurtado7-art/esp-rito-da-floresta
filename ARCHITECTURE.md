@@ -227,3 +227,13 @@ O código deverá tratar dados ausentes ou inválidos sem travar o jogo. Não ar
 - A decomposição deverá gerar retorno de nutrientes ao solo e permitir efeitos ecológicos sobre a vegetação local.
 - Separar dados de espécies, estágios de decomposição, materiais residuais e efeitos no solo em configurações editáveis.
 - Tempos, espécies, funções e intensidade dos efeitos ainda precisam ser definidos. Nenhum desses sistemas está implementado.
+
+
+## Decompositores visíveis, solo e cultivo (planejamento)
+
+- Modelar decompositores em diferentes escalas: entidades visíveis no mundo e processos não visíveis diretamente, como organismos microscópicos ou subterrâneos.
+- O estado do solo deverá influenciar crescimento, densidade e aparência da vegetação.
+- Cada espécie vegetal poderá declarar requisitos de solo para germinação e crescimento.
+- Permitir que o jogador remova e transporte matéria orgânica e a aplique ao solo para alterar suas condições e apoiar o cultivo.
+- Manter nutrientes, propriedades do solo, requisitos vegetais e matéria orgânica como dados configuráveis.
+- Definir tipos de matéria, limites de transporte e parâmetros de fertilidade antes da implementação. Nenhum desses sistemas está implementado.
