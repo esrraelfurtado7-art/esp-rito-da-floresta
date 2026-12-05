@@ -9,6 +9,7 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido o diário como objeto mágico do mundo, com habilidades que evoluem conforme a história.
 - Definidas quatro habilidades: detectar recursos raros próximos, revelar áreas escondidas do mapa, catalogar criaturas e mostrar rastros/pistas antigas.
 - Definido que as habilidades do diário serão desbloqueadas ao encontrar fragmentos mágicos espalhados pela floresta.
+- Fragmentos poderão ser encontrados em locais secretos, deixados por criaturas especiais e descobertos em ruínas antigas.
 - Ordem, quantidade de fragmentos e requisitos específicos ainda pendentes.
 - Essas decisões são de planejamento; nenhum sistema de missões ou diário foi implementado.
 
