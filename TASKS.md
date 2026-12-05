@@ -571,3 +571,12 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Implementar prévia transparente, rotação livre e confirmação/cancelamento.
 - [ ] Implementar validação de posicionamento conforme os requisitos de cada estrutura.
 
+## Controles e validação do modo de construção — decisões definidas
+
+- [x] Definir posicionamento tocando no ponto desejado do mapa.
+- [x] Definir rotação por botões que giram a estrutura gradualmente.
+- [x] Definir prévia vermelha e bloqueio da confirmação quando o posicionamento for inválido.
+- [ ] Definir velocidade e incremento dos botões de rotação.
+- [ ] Definir critérios de validade por tipo de estrutura.
+- [ ] Implementar controles de toque, rotação e feedback visual de posição inválida.
+
