@@ -539,3 +539,13 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir ferramentas, estações e receitas necessárias.
 - [ ] Definir como clima e criaturas afetam materiais expostos.
 - [ ] Implementar fabricação das ferramentas e exposição dos materiais.
+
+
+## Complementos — durabilidade de ferramentas e construção de estruturas
+
+- [x] Definir desgaste de ferramentas durante o uso e possibilidade de quebra.
+- [x] Definir expansão da construção para casas, pontes, cercas e estações de trabalho.
+- [ ] Definir durabilidade, condições de quebra e regras de reparo.
+- [ ] Definir materiais, receitas e requisitos por categoria de estrutura.
+- [ ] Implementar durabilidade e quebra de ferramentas.
+- [ ] Implementar sistema geral de construção de estruturas.
