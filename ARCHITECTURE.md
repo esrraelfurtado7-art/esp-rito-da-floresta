@@ -142,3 +142,11 @@ O código deverá tratar dados ausentes ou inválidos sem travar o jogo. Não ar
 - Guardiões derrotados são removidos permanentemente e não reaparecem.
 - A furtividade deve considerar ruído: ações barulhentas podem revelar a posição do jogador ao guardião.
 - Parâmetros de audição, fontes de ruído e métodos para acalmar cada guardião ainda não foram especificados.
+
+
+## Variedade de guardiões
+
+- Não usar uma escala universal de níveis de dificuldade para guardiões; definir atributos, comportamento e desafios individualmente.
+- Acalmar um guardião libera o acesso ao altar protegido por ele.
+- Acalmar não implica automaticamente recrutamento, aliança ou recompensa.
+- O mundo poderá conter guardiões vinculados a altares e guardiões que vagam pela floresta.
