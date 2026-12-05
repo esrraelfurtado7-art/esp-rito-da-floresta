@@ -495,3 +495,14 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - [ ] Definir quais mudanças de personalidade podem ocorrer após a recuperação.
 - [ ] Implementar altar construível e ritual de recuperação.
 - Estas regras são planejamento; não estão implementadas.
+
+
+## Complementos planejados — altar construído pelo jogador
+
+- [x] Definir construção do altar em qualquer local com espaço adequado.
+- [x] Definir altar sem níveis ou melhorias.
+- [x] Definir que o altar pode ser destruído e reconstruído com os materiais necessários.
+- [ ] Definir espaço, terreno e materiais necessários para construção.
+- [ ] Definir causas e regras de destruição e custo de reconstrução.
+- [ ] Implementar construção, destruição e reconstrução do altar.
+- Estas regras são planejamento; não estão implementadas.
