@@ -252,3 +252,9 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que plantas perigosas, inclusive raras, poderão ser domesticadas e cultivadas mediante requisitos específicos.
 - Ferramentas, resistências, defesas e requisitos ainda serão detalhados.
 - Sistemas ainda não implementados.
+## 2026-12-05 — Domesticação e evolução vegetal
+
+- Definido que a domesticação exige cuidar da planta durante determinado período.
+- Definido que algumas plantas domesticadas poderão acompanhar o jogador e ajudar ou protegê-lo.
+- Definido que plantas domesticadas poderão evoluir, desenvolver características novas e sofrer mutações.
+- Regras específicas por espécie ainda serão planejadas; mecânicas não implementadas.
