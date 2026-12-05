@@ -409,3 +409,12 @@ A comunicação entre jogador e companheira deverá combinar gestos, sons e sina
 - A nova forma deverá conceder poderes e comportamentos exclusivos.
 - Requisitos, apresentação visual, poderes e regras específicas por espécie ainda pendentes.
 
+
+
+## Morte, legado e recuperação da companheira (planejamento)
+
+- A morte da companheira não apaga definitivamente sua transformação especial nem sua história: ambos poderão ser recuperados junto com ela por meio de um ritual.
+- Após a morte, o jogador poderá encontrar e domesticar outra companheira normalmente; a possibilidade de uma nova companheira não depende de recuperar a anterior.
+- A companheira morta poderá deixar sementes ou materiais próprios de sua espécie.
+- Ainda precisam ser especificados os requisitos/custos/local do ritual e os itens deixados por cada espécie.
+- Não implementado.
