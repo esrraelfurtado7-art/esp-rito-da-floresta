@@ -264,3 +264,12 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - O crescimento das plantas dependerá de água, nutrientes, clima, estação e características específicas de cada espécie vegetal.
 - As condições exatas, espécies cultiváveis, obtenção de sementes, tempos de crescimento e parâmetros ambientais ainda serão definidos.
 - Estas são decisões de planejamento; plantio, sementes e crescimento de plantas ainda não foram implementados.
+
+
+## 26. Água, irrigação e plantas adultas (planejamento)
+
+- O jogador poderá obter água buscando em rios, lagos e fontes naturais, além de construir poços e coletar água em recipientes.
+- A irrigação começará manualmente, planta por planta; sistemas de irrigação poderão ser desbloqueados posteriormente.
+- Plantas adultas poderão produzir recursos, mas precisarão de cuidados e poderão morrer com o tempo se suas necessidades não forem atendidas.
+- Frequência de rega, tipos de recipientes, construção de poços, desbloqueios de irrigação, cuidados, produção e causas/tempos de morte ainda serão definidos.
+- Estas são decisões de planejamento; água, irrigação e cultivo ainda não foram implementados.
