@@ -467,3 +467,11 @@ A comunicação entre jogador e companheira deverá combinar gestos, sons e sina
 - Altar construído não pode ser movido; para reposicioná-lo, deve ser destruído e reconstruído em outro local.
 - A base utiliza aparência padrão, sem opções de personalização.
 - Não implementar efeitos de gameplay vinculados ao tamanho. Sistema ainda não implementado.
+
+## Processo de construção do altar (planejamento)
+
+- Construção apresentada por animação, não instantânea.
+- Exige ferramentas específicas fabricadas pelo jogador.
+- Pode ser interrompida e retomada; materiais já colocados ficam expostos e sujeitos a perda.
+- Detalhes de ferramentas, etapas, duração, retomada e condições de perda permanecem pendentes.
+- Sistema ainda não implementado.
