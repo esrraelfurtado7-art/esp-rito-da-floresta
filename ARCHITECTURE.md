@@ -195,3 +195,14 @@ O código deverá tratar dados ausentes ou inválidos sem travar o jogo. Não ar
 - O sistema também deverá suportar relações cooperativas, como ajuda mútua e proteção entre indivíduos ou espécies.
 - Relações e comportamentos devem ser configuráveis, evitando regras fixas iguais para todas as criaturas.
 - Duração exata dos rastros, parâmetros de percepção e relações específicas ainda serão definidos. Esses recursos não estão implementados.
+
+
+## Reprodução, corpos e dinâmica populacional
+
+- Cada espécie deverá possuir parâmetros próprios de reprodução, em vez de um ciclo universal.
+- Corpos de criaturas mortas poderão permanecer no mundo por tempo configurável e servir como fonte de alimento para predadores ou materiais coletáveis pelo jogador.
+- O sistema populacional deverá atualizar quantidades por espécie e região considerando nascimentos, mortes, migração e disponibilidade de alimento.
+- A migração deverá permitir deslocamento entre regiões em resposta às condições locais, especialmente escassez de alimento.
+- Populações regionais poderão diminuir até desaparecer localmente; evitar tratar isso como extinção global automática.
+- Planejar limites, frequências de atualização e simulação simplificada para manter o desempenho em celulares.
+- Os parâmetros de reprodução, permanência dos corpos, migração e limites populacionais ainda serão definidos. Nada disso está implementado.
