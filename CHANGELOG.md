@@ -352,3 +352,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definidos uma habilidade exclusiva e uma transformação especial ao atingir o vínculo máximo.
 - Fórmula, marcos e conteúdos ainda pendentes.
 
+## 2026-12-05 — Transformação especial das companheiras
+
+- Definida transformação visual variável conforme a espécie.
+- Definido que a transformação será permanente e irreversível.
+- Definidos poderes e comportamentos exclusivos após a transformação.
+- Detalhes e implementação ainda pendentes.
+
