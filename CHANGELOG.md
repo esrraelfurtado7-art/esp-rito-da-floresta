@@ -63,3 +63,5 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que a porcentagem perdida ao morrer será variável conforme a dificuldade ou o perigo responsável pela morte; valores e critérios exatos ainda serão definidos.
 
 - Definido armazenamento doméstico por baús com capacidade limitada; baús adicionais poderão ser construídos para ampliar o espaço. Capacidade e custos ainda serão definidos.
+
+- Definido que baús adicionais serão comprados prontos com moedas do jogo, sem sistema de fabricação de baús.
