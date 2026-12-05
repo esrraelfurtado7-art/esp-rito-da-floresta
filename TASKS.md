@@ -41,6 +41,9 @@
 - [x] Definir obtenção de fragmentos por exploração, locais secretos, criaturas especiais, ruínas antigas e recompensas de missões.
 - [x] Definir que fragmentos ficam guardados no inventário até serem usados.
 - [x] Definir que a absorção ocorre por meio de rituais em altares espalhados pela floresta.
+- [x] Definir que os altares terão aparências diferentes conforme a região.
+- [x] Definir que os altares podem ser reutilizados após um período de recarga.
+- [x] Definir que os altares precisam ser descobertos por exploração, pistas ou pelo diário mágico.
 - [x] Definir que o ritual consome o fragmento e também exige recursos naturais.
 
 ## Próximas tarefas
@@ -63,6 +66,7 @@
 - [ ] Especificar regras de oferta, aceitação e atualização das missões no diário.
 - [ ] Definir afinidades entre os quatro tipos de fragmentos e as habilidades do diário.
 - [ ] Definir quais recursos naturais serão exigidos em cada ritual e suas quantidades.
+- [ ] Definir duração do período de recarga dos altares.
 - [ ] Definir as etapas e condições para concluir um ritual de absorção.
 - [ ] Definir quantidade necessária e requisitos de desbloqueio para cada habilidade do diário.
 
