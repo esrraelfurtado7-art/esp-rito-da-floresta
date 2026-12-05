@@ -88,3 +88,7 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Criar sinais sonoros/ambientais de proximidade dos guardiões.
 - [ ] Implementar territórios para guardiões com possibilidade de deslocamento para fora deles.
 - [ ] Configurar reações individuais dos guardiões ao detectar o jogador.
+
+- [ ] Implementar guardiões sem rotina de sono.
+- [ ] Permitir catalogar criaturas por observação à distância e por rastros/vestígios.
+- [ ] Distribuir espécies exclusivas em regiões específicas da floresta.
