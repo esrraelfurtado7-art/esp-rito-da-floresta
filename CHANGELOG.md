@@ -310,3 +310,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definida libertação por interação direta quando a companheira estiver presa.
 - Regras detalhadas e implementação ainda pendentes.
 
+## 2026-12-05 — Saúde e resistência das plantas companheiras
+
+- Definida recuperação completa, sem sequelas permanentes.
+- Definido que a companheira continua se movimentando com limitações enquanto ferida.
+- Definida melhoria de resistência por evolução, alimentação especial e mutações.
+- Parâmetros e implementação ainda pendentes.
+
