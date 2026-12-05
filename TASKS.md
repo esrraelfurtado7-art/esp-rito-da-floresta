@@ -446,3 +446,13 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Criar habilidade exclusiva e transformação de vínculo máximo.
 - [ ] Implementar progressão contínua e seus desbloqueios.
 
+## Transformação especial das plantas companheiras
+
+- [x] Definir transformação visual variável conforme a espécie.
+- [x] Definir transformação permanente e irreversível.
+- [x] Definir poderes e comportamentos exclusivos após a transformação.
+- [ ] Projetar aparência transformada de cada espécie.
+- [ ] Definir poderes e comportamentos exclusivos por espécie.
+- [ ] Definir condições e requisitos de desbloqueio.
+- [ ] Implementar transformações permanentes.
+
