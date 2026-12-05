@@ -602,3 +602,11 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Ao confirmar a construção, os materiais necessários serão consumidos automaticamente da mochila do jogador.
 - Estas regras ainda não foram implementadas.
 
+## Feedback e fluxo de construção — decisões (planejamento)
+
+- Se faltarem materiais, a interface mostrará quais recursos estão faltando e as quantidades necessárias.
+- Depois de concluir uma construção, para construir outra estrutura o jogador deverá selecionar a estrutura novamente; não haverá repetição automática mantendo a seleção.
+- A construção será realizada por etapas manuais executadas pelo jogador, em vez de ser instantânea ou apenas aguardar um temporizador.
+- As etapas específicas e os materiais consumidos em cada etapa ainda serão definidos.
+- Estas regras ainda não foram implementadas.
+
