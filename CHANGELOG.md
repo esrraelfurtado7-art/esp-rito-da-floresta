@@ -84,3 +84,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - O jogador poderá derrotar, evitar furtivamente ou acalmar os guardiões.
 - O custo de recursos naturais de cada ritual será determinado pelo fragmento utilizado.
 - Condições para acalmar guardiões e valores dos custos ainda pendentes.
+
+## 2026-12-05 — Regras adicionais dos guardiões
+
+- Cada guardião terá uma forma própria de ser acalmado.
+- Guardiões derrotados não reaparecem.
+- Durante a furtividade, barulho pode fazer o guardião perceber o jogador.
+- Métodos individuais de acalmar, regras de audição e fontes de ruído ainda serão detalhados.
