@@ -495,3 +495,12 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [x] Definir uso exclusivo do altar pelo jogador.
 - [ ] Definir tipos, materiais, custos e requisitos das proteções físicas.
 - [ ] Implementar construção das proteções e regras de acesso ao altar.
+
+## Requisitos de construção do altar
+
+- [x] Definir exigência de uma área maior e preparada pelo jogador.
+- [x] Definir construção possível em qualquer tipo de terreno, desde que a área seja preparada e adequada.
+- [x] Definir receita com combinação de materiais básicos e raros.
+- [ ] Definir dimensões e etapas de preparação da área.
+- [ ] Definir materiais e quantidades da receita.
+- [ ] Implementar preparação da área e construção do altar.
