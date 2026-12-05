@@ -476,3 +476,12 @@ Próximos passos:
 - Definir incremento/velocidade de rotação e critérios de validade por estrutura.
 - Implementar os controles por toque e a validação visual.
 
+### Confirmação e cancelamento da construção
+
+Decisões definidas:
+- Cada toque de rotação gira 90 graus.
+- Cancelamento por botão próprio.
+- Confirmação por botão "Construir", bloqueado em posições inválidas.
+
+Próximo passo: implementar esses controles junto à prévia e à validação do posicionamento.
+
