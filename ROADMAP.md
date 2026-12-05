@@ -84,3 +84,7 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Implementar perseguição limitada para guardiões errantes.
 - [ ] Configurar recompensas específicas para cada guardião.
 - [ ] Aumentar o perigo dos guardiões durante a noite.
+
+- [ ] Criar sinais sonoros/ambientais de proximidade dos guardiões.
+- [ ] Implementar territórios para guardiões com possibilidade de deslocamento para fora deles.
+- [ ] Configurar reações individuais dos guardiões ao detectar o jogador.
