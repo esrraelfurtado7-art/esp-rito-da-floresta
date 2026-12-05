@@ -317,3 +317,13 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Definir informações alimentares registradas no diário.
 - [ ] Implementar fome, consequências e catálogo alimentar.
 
+## Complementos planejados — preferências e alimentos especiais
+
+- [x] Definir preferências alimentares por espécie e por indivíduo.
+- [x] Definir sinais de fome por animações, sons e aproximação.
+- [x] Definir receitas com ingredientes raros e efeitos especiais.
+- [ ] Definir preferências e variações individuais.
+- [ ] Planejar sinais visuais e sonoros de fome.
+- [ ] Criar receitas, ingredientes raros e efeitos.
+- [ ] Implementar preferências e preparo de alimentos especiais.
+
