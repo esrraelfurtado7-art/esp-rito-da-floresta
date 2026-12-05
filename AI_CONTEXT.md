@@ -514,3 +514,11 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Apenas o jogador poderá utilizar o altar; NPCs e criaturas não poderão realizar rituais nele.
 - Tipos de barreiras, materiais, custos e requisitos de construção ainda serão definidos.
 - Estas regras são planejamento; proteção e uso do altar ainda não foram implementados.
+
+## Requisitos de construção do altar (planejamento)
+
+- O altar exigirá uma área maior, que deverá ser preparada pelo jogador antes da construção.
+- Poderá ser construído em qualquer tipo de terreno; o terreno não será restrito a categorias específicas, desde que a área possa ser preparada e tenha espaço suficiente.
+- A construção exigirá uma combinação de materiais básicos e raros.
+- Dimensões da área, etapas de preparação e lista/quantidade de materiais ainda serão definidas.
+- Estas regras são planejamento; construção do altar ainda não foi implementada.
