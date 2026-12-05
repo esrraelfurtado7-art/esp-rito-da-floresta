@@ -45,3 +45,5 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que a qualidade não altera a quantidade obtida por coleta; influencia peso e propriedades do recurso.
 
 - Definido que recursos superiores aparecerão em regiões especiais e também poderão surgir espalhados pelo mapa comum.
+
+- Definido que recursos especiais reaparecem após vários dias dentro do jogo; intervalo exato ainda será definido.
