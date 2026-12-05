@@ -149,6 +149,13 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 
 ## Complementos planejados — solo e cultivo
 
+- [x] Definir obtenção de sementes por exploração, compra de NPCs e plantas cultivadas.
+- [x] Definir cultivo em qualquer local cujo solo seja adequado.
+- [x] Definir crescimento condicionado por água, nutrientes, clima, estação e espécie.
+- [ ] Definir espécies cultiváveis e requisitos individuais.
+- [ ] Definir produção/obtenção de sementes a partir de plantas cultivadas.
+- [ ] Definir estágios, duração e parâmetros ambientais do crescimento.
+
 - [ ] Definir categorias e propriedades da matéria orgânica.
 - [ ] Definir fertilidade do solo e condições exigidas por cada espécie vegetal.
 - [ ] Definir regras de remoção, transporte e aplicação de matéria orgânica.
