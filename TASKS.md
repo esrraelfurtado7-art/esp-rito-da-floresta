@@ -477,3 +477,13 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir custos e itens únicos exigidos por espécie.
 - [ ] Definir regras de mudança de personalidade após a recuperação.
 - [ ] Implementar construção do altar e ritual de recuperação.
+
+
+## Complementos planejados — altar construído pelo jogador
+
+- [x] Definir construção em qualquer local com espaço adequado.
+- [x] Definir altar de versão única, sem melhorias.
+- [x] Definir possibilidade de destruição e reconstrução com materiais.
+- [ ] Definir requisitos de espaço, terreno e materiais.
+- [ ] Definir causas de destruição e materiais de reconstrução.
+- [ ] Implementar construção, destruição e reconstrução do altar.
