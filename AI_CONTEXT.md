@@ -273,3 +273,12 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Plantas adultas poderão produzir recursos, mas precisarão de cuidados e poderão morrer com o tempo se suas necessidades não forem atendidas.
 - Frequência de rega, tipos de recipientes, construção de poços, desbloqueios de irrigação, cuidados, produção e causas/tempos de morte ainda serão definidos.
 - Estas são decisões de planejamento; água, irrigação e cultivo ainda não foram implementados.
+
+
+## 27. Estágios, fertilização e reprodução vegetal (planejamento)
+
+- As plantas terão estágios de vida: semente, broto, jovem, adulta e velha.
+- O jogador poderá melhorar o cultivo com matéria orgânica e fertilizantes especiais, que poderão ser encontrados ou fabricados.
+- Cada espécie vegetal terá seu próprio método de reprodução; não haverá uma regra universal de produção de sementes.
+- Os estágios, efeitos e receitas dos fertilizantes, e os métodos reprodutivos de cada espécie ainda serão definidos.
+- Estas são decisões de planejamento; estágios, fertilização e reprodução vegetal ainda não foram implementados.
