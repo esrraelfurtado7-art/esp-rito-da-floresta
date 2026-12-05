@@ -204,6 +204,9 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [x] Definir irrigação manual individual como sistema inicial.
 - [x] Definir sistemas de irrigação desbloqueáveis posteriormente.
 - [x] Definir que plantas adultas produzem recursos, exigem cuidados e podem morrer com o tempo.
+- [x] Definir estágios de vida das plantas: semente, broto, jovem, adulta e velha.
+- [x] Definir fertilização com matéria orgânica e fertilizantes especiais encontrados ou fabricados.
+- [x] Definir reprodução vegetal específica por espécie.
 - [ ] Definir recipientes, capacidades e regras de transporte de água.
 - [ ] Definir construção e funcionamento de poços.
 - [ ] Definir frequência e quantidade de água exigida por espécie.
@@ -212,3 +215,16 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Implementar coleta, armazenamento e uso de água.
 - [ ] Implementar irrigação manual e sistemas de irrigação posteriores.
 - [ ] Implementar produção e ciclo de vida das plantas cultivadas.
+
+
+## Estágios, fertilização e reprodução vegetal
+
+- [x] Definir estágios de vida: semente, broto, jovem, adulta e velha.
+- [x] Definir uso de matéria orgânica e fertilizantes especiais encontrados ou fabricados.
+- [x] Definir reprodução própria para cada espécie vegetal.
+- [ ] Definir duração e condições de transição entre estágios.
+- [ ] Definir tipos, obtenção, receitas e efeitos de fertilizantes especiais.
+- [ ] Definir métodos de reprodução para cada espécie vegetal.
+- [ ] Implementar estágios e ciclo de vida das plantas.
+- [ ] Implementar matéria orgânica e fertilizantes no cultivo.
+- [ ] Implementar reprodução vegetal específica por espécie.
