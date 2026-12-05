@@ -194,3 +194,11 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [x] Definir catálogo botânico completo no diário mágico.
 - [ ] Definir espécies, habitats, propriedades e regras de descoberta.
 - [ ] Implementar registro e consulta de plantas no diário mágico.
+## Complementos planejados — estudo botânico
+
+- [x] Definir registro de plantas por interação e observação.
+- [x] Definir revelação gradual das informações conforme o estudo.
+- [x] Definir pistas de localização com bioma e condições necessárias.
+- [ ] Definir requisitos, duração e etapas do estudo por espécie.
+- [ ] Implementar progresso de estudo e informações progressivas no diário.
+- [ ] Implementar pistas de localização para espécies descobertas.
