@@ -76,3 +76,7 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Criar métodos individuais para acalmar cada tipo de guardião.
 - [ ] Implementar detecção de ruído pelos guardiões durante a furtividade.
 - [ ] Garantir que guardiões derrotados não reapareçam.
+
+- [ ] Configurar guardiões individualmente, sem escala universal de níveis.
+- [ ] Implementar liberação de altar após acalmar seu guardião.
+- [ ] Distribuir guardiões de altar e guardiões errantes pelo mundo.
