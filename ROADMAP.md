@@ -102,3 +102,13 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Implementar catalogação por observação e análise de rastros.
 - [ ] Implementar rastros que indiquem informações, direção e distância aproximada.
 - [ ] Implementar simulação ecológica eficiente para celulares.
+
+
+## Complementos planejados — relações ecológicas
+
+- [ ] Configurar reações à observação conforme espécie e personalidade.
+- [ ] Definir duração dos rastros e influência do ambiente/clima em seu desaparecimento.
+- [ ] Definir relações de predação, competição e cooperação entre espécies.
+- [ ] Implementar reações de criaturas ao jogador que as observa.
+- [ ] Implementar degradação de rastros conforme tempo e condições ambientais.
+- [ ] Implementar caça, disputas territoriais e relações cooperativas entre criaturas.
