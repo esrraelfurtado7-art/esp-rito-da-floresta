@@ -410,3 +410,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que o tamanho escolhido altera somente a aparência, sem efeitos nos rituais.
 - Definido que o altar não pode ser movido; para mudar de local, deve ser destruído e reconstruído.
 - Definida aparência padrão da base, sem personalização.
+
+## 2026-12-05 — Processo de construção do altar
+
+- Definida construção com animação.
+- Definida exigência de ferramentas específicas fabricadas pelo jogador.
+- Definida possibilidade de interromper e retomar a construção, com materiais expostos sujeitos a perda.
+- Detalhes operacionais permanecem pendentes.
