@@ -134,3 +134,14 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Implementar decomposição influenciada por espécie, ambiente e outros animais.
 - [ ] Implementar coleta manual de materiais dos corpos.
 - [ ] Implementar simulação híbrida com foco em desempenho mobile.
+
+
+## Complementos planejados — decompositores e ciclo de nutrientes
+
+- [ ] Definir espécies de decompositores e suas funções ecológicas.
+- [ ] Definir materiais residuais por espécie de criatura.
+- [ ] Definir estágios e duração da decomposição.
+- [ ] Definir efeitos dos nutrientes sobre solo e vegetação.
+- [ ] Implementar decompositores e decomposição de corpos.
+- [ ] Implementar restos e materiais coletáveis após a decomposição.
+- [ ] Implementar retorno de nutrientes ao solo e efeitos na vegetação.
