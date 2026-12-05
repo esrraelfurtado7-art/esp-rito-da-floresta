@@ -67,3 +67,5 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que baús adicionais serão comprados prontos com moedas do jogo, sem sistema de fabricação de baús.
 
 - Definidas três fontes de moedas: vender recursos, concluir missões/tarefas e encontrar moedas explorando a floresta.
+
+- Definido sistema misto de missões: campanha principal narrativa e tarefas secundárias renováveis periodicamente.
