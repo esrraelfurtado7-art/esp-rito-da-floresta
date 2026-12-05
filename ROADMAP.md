@@ -485,3 +485,14 @@ Decisões definidas:
 
 Próximo passo: implementar esses controles junto à prévia e à validação do posicionamento.
 
+### Reposicionamento e materiais da construção
+
+Decisões definidas:
+- Reposicionar a prévia com novo toque no mapa.
+- Mostrar somente o contorno da estrutura.
+- Consumir automaticamente os materiais da mochila ao confirmar a construção.
+
+Próximos passos:
+- Definir feedback de falta de materiais.
+- Implementar reposicionamento, contorno, validação de materiais e consumo na confirmação.
+
