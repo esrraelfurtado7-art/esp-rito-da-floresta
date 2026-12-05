@@ -500,3 +500,12 @@ A comunicação entre jogador e companheira deverá combinar gestos, sons e sina
 - Construções não terão durabilidade, degradação ou manutenção; permanecem no mundo até serem destruídas pelo jogador.
 - Receitas e regras individuais de reparo/reconstrução ainda pendentes.
 - Não implementado.
+
+## Sistema geral de construção (planejamento)
+
+O sistema de construção deverá permitir que o jogador selecione uma estrutura e posicione uma prévia transparente no mundo antes de confirmar a construção. A prévia deverá acompanhar o posicionamento escolhido e permitir rotação livre, sem limitar o jogador a quatro orientações.
+
+A validação do posicionamento será orientada pelos requisitos de cada estrutura. Restrições de proximidade, espaço livre e compatibilidade com outras estruturas poderão variar conforme o tipo de construção; evitar uma regra global de distância mínima. Os critérios específicos serão definidos junto às receitas e requisitos de cada estrutura.
+
+Este desenho ainda é conceitual e não representa funcionalidades implementadas.
+
