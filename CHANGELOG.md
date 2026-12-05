@@ -270,3 +270,9 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que reações ao perigo dependerão da espécie e da personalidade individual.
 - Definido limite de uma planta companheira ativa por jogador.
 - Detalhes de habilidades, personalidades e troca ainda serão planejados; sistema não implementado.
+## 2026-12-05 — Vínculo mágico com plantas companheiras
+
+- Definido vínculo com níveis, desenvolvido por convivência e cuidados.
+- Definido que o vínculo pode desbloquear habilidades e comportamentos exclusivos.
+- Definida possibilidade de recuperar o vínculo após a morte da companheira por ritual ou fragmento mágico.
+- Regras e implementação ainda pendentes.
