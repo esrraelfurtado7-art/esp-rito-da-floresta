@@ -117,3 +117,14 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Implementar catálogo de criaturas no diário mágico.
 - [ ] Implementar sistema de rastros com direção e distância aproximada.
 - [ ] Implementar comportamentos ecológicos das criaturas com foco em desempenho mobile.
+
+
+- [x] Definir que a reação à observação depende da espécie e da personalidade da criatura.
+- [x] Definir que rastros desaparecem com o tempo conforme a criatura e o ambiente, podendo ser afetados por chuva.
+- [x] Definir predação, caça, disputas por presas/território e relações cooperativas entre espécies.
+- [ ] Definir parâmetros de percepção e reações por espécie/personalidade.
+- [ ] Definir duração e degradação dos rastros conforme ambiente e clima.
+- [ ] Definir quais espécies são predadoras, presas ou cooperativas e como essas relações funcionam.
+- [ ] Implementar reações individuais à observação.
+- [ ] Implementar desaparecimento de rastros influenciado pelo ambiente.
+- [ ] Implementar predação, disputas e relações cooperativas entre criaturas.
