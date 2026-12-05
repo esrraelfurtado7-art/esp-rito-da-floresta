@@ -320,3 +320,6 @@ Qualquer planta poderá ser destruída pelo jogador. As respostas defensivas ser
 ## Domesticação, companheirismo e evolução vegetal (planejamento)
 
 A domesticação deverá considerar cuidados contínuos durante um período. O comportamento posterior será configurável por espécie: algumas plantas poderão permanecer no local, enquanto outras poderão acompanhar o jogador e oferecer ajuda ou proteção. Plantas domesticadas também poderão evoluir, adquirir características novas e sofrer mutações. A implementação deverá suportar requisitos, comportamentos e caminhos de evolução específicos por espécie, sem tratar todas as plantas como iguais. Regras detalhadas e implementação pendentes.
+## Mutações e plantas companheiras autônomas (planejamento)
+
+As mutações deverão ser determinadas por fatores ambientais, incluindo clima e condições do solo. Plantas companheiras terão comportamento autônomo, sem sistema de comandos diretos do jogador. Sua sobrevivência deverá considerar ameaças externas, doenças, cuidados recebidos e envelhecimento. Regras e parâmetros serão configuráveis por espécie; critérios concretos e implementação permanecem pendentes.
