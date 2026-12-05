@@ -452,3 +452,16 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Definir receitas e materiais de reparo/reconstrução.
 - [ ] Implementar reparo e reconstrução de ferramentas.
 - [ ] Implementar permanência das estruturas no mundo.
+
+## Sistema geral de construção
+
+Planejamento definido:
+- Modo de construção com prévia transparente antes da confirmação.
+- Rotação livre das estruturas.
+- Restrições de proximidade e posicionamento específicas por tipo de estrutura.
+
+Próximos passos:
+- Definir critérios de espaço, colisão e posicionamento para cada estrutura.
+- Projetar os controles de construção para celular e PC.
+- Implementar o modo de construção e validar os posicionamentos conforme os requisitos individuais.
+
