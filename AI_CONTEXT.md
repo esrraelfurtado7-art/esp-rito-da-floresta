@@ -619,3 +619,11 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Ainda falta definir como o jogador retoma uma obra, como ela aparece no mundo e o que acontece se o jogador destruir uma obra inacabada.
 - Estas regras ainda não foram implementadas.
 
+## Continuação — retomada e remoção de construções inacabadas
+
+- Para retomar uma construção inacabada, o jogador deverá se aproximar e usar o botão de interação que aparece nas proximidades.
+- Construções inacabadas serão representadas no cenário por materiais e ferramentas espalhados no local.
+- O jogador poderá destruir uma construção inacabada e recuperar parte dos materiais.
+- A quantidade recuperada e as regras de perda ainda serão definidas.
+- Estas decisões são de planejamento; não implementar como funcionalidades existentes.
+
