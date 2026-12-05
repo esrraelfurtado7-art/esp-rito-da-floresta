@@ -356,3 +356,10 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Plantas domesticadas poderão evoluir, desenvolver características novas e sofrer mutações.
 - Duração e etapas da domesticação, espécies que acompanham o jogador, funções de apoio, condições de evolução e regras de mutação ainda serão definidas.
 - Estas mecânicas ainda não foram implementadas.
+## 35. Mutações, mortalidade e controle de plantas companheiras (planejamento)
+
+- Mutações vegetais serão influenciadas pelo ambiente, clima e condições do solo.
+- Plantas companheiras poderão morrer por ataques e perigos externos, doenças, falta de cuidados ou envelhecimento.
+- Plantas companheiras agirão por conta própria; o jogador não dará comandos diretos.
+- Critérios de mutação, necessidades de cuidado, longevidade, doenças e comportamentos autônomos ainda serão definidos por espécie.
+- Estas mecânicas ainda não foram implementadas.
