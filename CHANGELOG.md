@@ -35,3 +35,5 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Abertura da mochila definida: tecla I no PC e botão na tela no celular.
 
 - Ações dos itens na mochila definidas: detalhes, usar, dividir e descartar.
+
+- Descarte de itens definido com confirmação antes da remoção.
