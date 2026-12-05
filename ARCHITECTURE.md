@@ -531,3 +531,10 @@ A validação de uma construção deverá informar os materiais ausentes e suas 
 
 Cada etapa será concluída por meio de um botão de ação. O jogador poderá interromper uma obra e retomá-la posteriormente, mantendo as etapas já concluídas. A receita completa será debitada da mochila no início da construção, não etapa por etapa. O sistema precisará persistir o estado da obra inacabada e distinguir obras iniciadas de locais apenas marcados por uma prévia. A forma de retomar a obra e as regras para destruir uma construção incompleta ainda precisam ser definidas. Não implementado.
 
+## Fluxo de retomada e remoção de obras (planejamento)
+
+- Uma obra interrompida mantém seu progresso e poderá ser retomada por interação contextual: ao se aproximar, o jogador verá um botão para continuar.
+- A representação visual de uma obra inacabada será composta por materiais e ferramentas espalhados no local, em vez de uma estrutura fantasma ou uma construção parcialmente montada.
+- O jogador poderá destruir uma obra inacabada e recuperar parte dos materiais. A fração recuperada, os materiais elegíveis e as perdas ainda precisam ser especificados.
+- Essas regras descrevem o comportamento desejado; não significam que o sistema esteja implementado.
+
