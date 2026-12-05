@@ -466,3 +466,14 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir requisitos, custos e local do ritual de recuperação.
 - [ ] Definir sementes/materiais deixados por espécie e suas quantidades.
 - [ ] Implementar morte, legado e recuperação da companheira.
+
+
+## Complementos planejados — ritual de recuperação da companheira
+
+- [x] Definir altar construído pelo jogador como local do ritual.
+- [x] Definir custo com fragmentos, recursos naturais e item único da espécie.
+- [x] Definir preservação das memórias e possíveis mudanças de personalidade.
+- [ ] Definir materiais e requisitos de construção do altar.
+- [ ] Definir custos e itens únicos exigidos por espécie.
+- [ ] Definir regras de mudança de personalidade após a recuperação.
+- [ ] Implementar construção do altar e ritual de recuperação.
