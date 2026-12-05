@@ -332,3 +332,6 @@ O relacionamento entre jogador e companheira deverá ser representado por nívei
 ## Personalidade e emoções das plantas companheiras (planejamento)
 
 O comportamento deverá combinar tendências definidas pela espécie com traços individuais próprios. A personalidade não será totalmente fixa: experiências, convivência, mutações e eventos mágicos poderão alterá-la. Estados emocionais serão comunicados por animações, sons e reações contextuais ao ambiente e ao jogador. A arquitetura deverá separar traços persistentes, estados emocionais temporários e regras comportamentais por espécie. Detalhes e implementação pendentes.
+## Comunicação e percepção da companheira (planejamento)
+
+A comunicação entre jogador e companheira deverá combinar gestos, sons e sinais mágicos. A companheira poderá perceber o estado emocional do jogador e reagir de forma coerente com sua espécie e personalidade. Durante a exploração, poderá procurar e encontrar recursos, criaturas, segredos e objetos raros de forma autônoma. A implementação deverá considerar limites, frequência, contexto e balanceamento das descobertas, além de meios claros de comunicação. Detalhes e implementação pendentes.
