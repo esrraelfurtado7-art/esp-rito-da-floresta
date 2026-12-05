@@ -483,3 +483,15 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - [ ] Definir quais sementes ou materiais cada espécie deixa.
 - [ ] Implementar morte, legado e recuperação mágica da companheira.
 - Estas regras são planejamento; nenhum desses sistemas foi implementado.
+
+
+## Complementos planejados — ritual de recuperação da companheira
+
+- [x] Definir que a recuperação poderá ocorrer em um altar construído pelo jogador.
+- [x] Definir custo com fragmentos mágicos, recursos naturais e um item único ligado à espécie.
+- [x] Definir retorno com memória preservada e possibilidade de mudanças na personalidade.
+- [ ] Definir requisitos de construção do altar e regras para sua utilização.
+- [ ] Definir fragmentos, recursos e item único exigidos por espécie.
+- [ ] Definir quais mudanças de personalidade podem ocorrer após a recuperação.
+- [ ] Implementar altar construível e ritual de recuperação.
+- Estas regras são planejamento; não estão implementadas.
