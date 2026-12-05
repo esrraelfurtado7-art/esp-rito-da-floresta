@@ -481,3 +481,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido consumo de todos os materiais no início da construção.
 - Forma de retomada e destruição de obras incompletas ainda pendente; implementação não iniciada.
 
+## Planejamento — retomada e destruição de construções inacabadas
+
+- Definido que obras interrompidas serão retomadas por um botão de interação exibido quando o jogador estiver próximo.
+- Definido que obras inacabadas serão representadas por materiais e ferramentas espalhados no local.
+- Definido que o jogador poderá destruir obras inacabadas e recuperar parte dos materiais; a quantidade recuperada ainda será especificada.
+- Registro de planejamento. Nenhuma funcionalidade foi implementada nesta atualização.
+
