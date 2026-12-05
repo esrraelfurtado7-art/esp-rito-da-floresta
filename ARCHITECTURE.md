@@ -402,3 +402,10 @@ A comunicação entre jogador e companheira deverá combinar gestos, sons e sina
 - O valor máximo do vínculo deverá liberar uma habilidade exclusiva e uma transformação especial.
 - Fórmula, marcos, conteúdo dos desbloqueios e efeitos ainda pendentes.
 
+## Transformação especial das plantas companheiras (planejamento)
+
+- Cada espécie poderá ter uma transformação visual própria, com intensidade variável entre mudanças sutis e alterações completas.
+- A transformação será um estado permanente após o desbloqueio, sem alternância ou reversão.
+- A nova forma deverá conceder poderes e comportamentos exclusivos.
+- Requisitos, apresentação visual, poderes e regras específicas por espécie ainda pendentes.
+
