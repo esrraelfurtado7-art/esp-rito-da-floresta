@@ -644,3 +644,12 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Implementar estruturas básicas com funções reais.
 - [ ] Expandir o catálogo conforme os sistemas de exploração, cultivo, fabricação e magia forem implementados.
 
+## Receitas iniciais das estruturas básicas
+
+- [x] Definir receitas-base provisórias para bancada, baú, fogueira e casa.
+- [x] Definir a função principal de cada uma das quatro estruturas prioritárias.
+- [x] Identificar e evitar dependência circular na fabricação da bancada.
+- [ ] Balancear quantidades e pesos dos materiais durante os testes.
+- [ ] Definir ferramentas básicas disponíveis antes da construção da bancada.
+- [ ] Implementar receitas e fabricação das estruturas.
+- [ ] Implementar as funções de armazenamento, fogueira, abrigo e fabricação.
