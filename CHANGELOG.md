@@ -359,3 +359,11 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definidos poderes e comportamentos exclusivos após a transformação.
 - Detalhes e implementação ainda pendentes.
 
+
+
+## Planejamento — morte e legado da companheira
+
+- Transformação especial e história poderão ser recuperadas junto com a companheira por ritual.
+- O jogador poderá obter outra companheira normalmente após a morte da anterior.
+- A companheira poderá deixar sementes ou materiais de sua própria espécie.
+- Requisitos e custos do ritual, além dos itens deixados por espécie, permanecem pendentes.
