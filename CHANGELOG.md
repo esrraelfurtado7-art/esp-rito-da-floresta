@@ -524,3 +524,12 @@ Decisão definida:
 Pendências:
 - Definir durabilidade, velocidade de coleta e rendimento por ferramenta.
 - Implementar coleta manual, fabricação improvisada e uso das ferramentas.
+
+
+## Coleta e ferramentas básicas — protótipo
+
+- Adicionados recursos recolhíveis no chão e fontes de madeira/pedra que exigem ferramentas.
+- Adicionadas receitas e fabricação manual de machadinha e picareta improvisadas.
+- Adicionada durabilidade de 20 usos por ferramenta, com quebra.
+- Adicionados controles de interação, mochila e fabricação para celular e teclado.
+- Implementação inicial em memória; peso, salvamento e respawn ficam para etapas posteriores.
