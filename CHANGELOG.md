@@ -1,3 +1,10 @@
+
+## 2026-12-05 — Interação e guardiões dos altares
+
+- Ao interagir com um altar, o jogador verá quais fragmentos podem ser usados nele.
+- Alguns altares terão criaturas guardiãs; outros não terão guardião.
+- O jogador poderá interromper um ritual, mas perderá os recursos já oferecidos.
+- O momento exato do consumo dos itens e a regra específica para o fragmento ainda precisam ser detalhados.
 # Changelog
 
 Mudanças relevantes do projeto, da mais antiga para a mais recente.
