@@ -145,3 +145,14 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Implementar decompositores e decomposição de corpos.
 - [ ] Implementar restos e materiais coletáveis após a decomposição.
 - [ ] Implementar retorno de nutrientes ao solo e efeitos na vegetação.
+
+
+## Complementos planejados — solo e cultivo
+
+- [ ] Definir categorias e propriedades da matéria orgânica.
+- [ ] Definir fertilidade do solo e condições exigidas por cada espécie vegetal.
+- [ ] Definir regras de remoção, transporte e aplicação de matéria orgânica.
+- [ ] Implementar decompositores visíveis e processos microscópicos/subterrâneos.
+- [ ] Implementar estados do solo que influenciam vegetação.
+- [ ] Implementar coleta e transporte de matéria orgânica.
+- [ ] Implementar melhoria do solo e cultivo de plantas com requisitos específicos.
