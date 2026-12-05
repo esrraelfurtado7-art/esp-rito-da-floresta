@@ -81,3 +81,7 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 
 - [x] Definir fontes de moedas: venda de recursos, missões/tarefas e achados durante a exploração.
 - [ ] Projetar sistema de moedas, valores de venda, recompensas de missões e frequência de achados.
+
+- [x] Definir missões principais ligadas à história e tarefas secundárias renováveis.
+- [ ] Definir frequência e regras de renovação das tarefas secundárias.
+- [ ] Planejar objetivos, recompensas e progressão das missões principais.
