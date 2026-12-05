@@ -118,4 +118,4 @@ O código deverá tratar dados ausentes ou inválidos sem travar o jogo. Não ar
 - O diário é um objeto do mundo e também uma interface para consultar missões e acontecimentos.
 - Suas habilidades serão desbloqueadas ao encontrar fragmentos mágicos espalhados pela floresta.
 - Habilidades previstas: detectar recursos raros próximos, revelar áreas ocultas do mapa, catalogar criaturas e revelar rastros/pistas antigas.
-- Os fragmentos poderão aparecer em locais secretos, ser deixados por criaturas especiais ou ser encontrados em ruínas antigas. A arquitetura deverá permitir desbloquear habilidades individualmente por fragmentos, sem presumir ordem ou quantidade ainda não definidas.
+- Os fragmentos poderão aparecer em locais secretos, ser deixados por criaturas especiais ou ser encontrados em ruínas antigas. Os fragmentos terão tipos diferentes, e alguns tipos poderão contribuir para desbloquear mais de uma habilidade. A arquitetura deverá cadastrar tipos de fragmento e suas afinidades com habilidades de forma configurável, sem codificar uma relação fixa antes de ela ser definida. Quantidades necessárias e requisitos específicos continuam pendentes.
