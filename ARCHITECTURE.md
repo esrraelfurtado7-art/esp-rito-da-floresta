@@ -117,3 +117,5 @@ A qualidade não altera a quantidade de unidades obtidas em uma coleta. Ela infl
 A geração dos recursos de qualidade superior seguirá dois caminhos: regiões especiais da floresta terão maior concentração desses recursos, e exemplares especiais também poderão aparecer espalhados pelo mapa comum.
 
 Recursos especiais reaparecem somente após vários dias dentro do jogo. A duração exata do intervalo de reaparecimento ainda será definida.
+
+Um dia completo dentro do jogo terá duração de 12 minutos reais. Esse ciclo será usado como referência para dia/noite e para temporizadores de reaparecimento de recursos.
