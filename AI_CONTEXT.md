@@ -185,3 +185,10 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - O jogador perceberá a proximidade dos guardiões por sons e ruídos da floresta.
 - Guardiões terão territórios próprios, mas poderão sair deles.
 - A reação ao perceber o jogador depende da personalidade de cada criatura; não haverá uma reação universal.
+
+
+## 18. Rotina, estudo e distribuição regional dos guardiões (planejamento)
+
+- Guardiões não dormem; permanecem ativos.
+- O diário mágico poderá registrar informações sobre guardiões de duas formas: observando-os à distância e encontrando rastros ou vestígios deixados por eles.
+- Algumas espécies de guardiões serão exclusivas de determinadas regiões da floresta.
