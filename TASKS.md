@@ -18,11 +18,11 @@
 - [x] Criar src/main.js para iniciar o protótipo.
 - [x] Criar a primeira cena Canvas com mapa de floresta provisório.
 - [x] Implementar movimentação básica por joystick e teclado.
-- [ ] Testar no navegador do celular.
+- [x] Testar no navegador do celular: usuário confirmou que abriu e rodou.
 
 ## Em andamento
 
-Protótipo inicial implementado. Falta testar no navegador do celular e ajustar conforme o resultado.
+Protótipo inicial implementado e aberto com sucesso no navegador do celular, conforme confirmação do usuário.
 
 ## Observações
 
