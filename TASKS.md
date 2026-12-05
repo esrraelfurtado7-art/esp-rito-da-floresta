@@ -560,3 +560,14 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir materiais e receitas de reparo/reconstrução.
 - [ ] Implementar reparo e reconstrução de ferramentas.
 - [ ] Implementar construções sem degradação automática.
+
+## Sistema geral de construção — decisões definidas
+
+- [x] Definir posicionamento por modo de construção com prévia transparente antes da confirmação.
+- [x] Definir rotação livre das estruturas antes de construir.
+- [x] Definir que restrições de proximidade dependem do tipo de estrutura e de seus requisitos.
+- [ ] Definir regras de posicionamento, colisão, espaço livre e validação por estrutura.
+- [ ] Projetar interface e controles do modo de construção para celular e PC.
+- [ ] Implementar prévia transparente, rotação livre e confirmação/cancelamento.
+- [ ] Implementar validação de posicionamento conforme os requisitos de cada estrutura.
+
