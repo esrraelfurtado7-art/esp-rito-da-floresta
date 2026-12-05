@@ -427,3 +427,12 @@ A comunicação entre jogador e companheira deverá combinar gestos, sons e sina
 - A companheira recuperada preservará suas memórias, mas poderá desenvolver mudanças em sua personalidade.
 - Requisitos de construção/uso do altar, custos específicos por espécie e regras de mudança de personalidade ainda serão definidos.
 - Não implementado.
+
+
+## Altar construído pelo jogador (planejamento)
+
+- O jogador poderá construir o altar em qualquer local que tenha espaço adequado.
+- O altar terá uma única versão, sem níveis ou melhorias.
+- O altar poderá ser destruído; o jogador poderá reconstruí-lo reunindo os materiais necessários.
+- Requisitos de terreno/espaço, materiais, causas de destruição e custos de reconstrução ainda serão definidos.
+- Não implementado.
