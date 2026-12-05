@@ -417,3 +417,9 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definida exigência de ferramentas específicas fabricadas pelo jogador.
 - Definida possibilidade de interromper e retomar a construção, com materiais expostos sujeitos a perda.
 - Detalhes operacionais permanecem pendentes.
+
+## 2026-12-05 — Ferramentas e proteção da construção do altar
+
+- Definido que ferramentas específicas serão fabricadas em diferentes estações, conforme o tipo.
+- Definido que materiais expostos podem ser perdidos por criaturas e pelo clima.
+- Definido que construções interrompidas não poderão ser protegidas por coberturas, cercas ou outras estruturas temporárias.
