@@ -531,3 +531,10 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Materiais raros para a construção poderão ser obtidos explorando a floresta, encontrando criaturas especiais, completando missões e descobrindo locais secretos.
 - Dimensões permitidas, custos por tamanho, etapas e materiais da base ainda serão definidos.
 - Estas regras são planejamento; preparação e construção ainda não foram implementadas.
+
+## Regras adicionais do altar construído pelo jogador (planejamento)
+
+- O tamanho escolhido para o altar altera apenas sua aparência; não muda quantidade nem poder dos rituais.
+- Depois de construído, o altar não poderá ser movido. Para mudar sua localização, o jogador deverá destruí-lo e construir outro.
+- A base terá uma aparência padrão, sem personalização de estilo ou combinação de materiais.
+- Estas regras ainda são planejamento e não foram implementadas.
