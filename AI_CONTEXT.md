@@ -440,3 +440,11 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Limites de consumo, duração até adoecer, progressão da doença, recuperação e efeitos específicos dos alimentos ainda serão definidos.
 - Estas decisões são planejamento; fome, alimentação e doenças das companheiras ainda não foram implementadas.
 
+## Preferências e preparo de alimentos das companheiras (planejamento)
+
+- Cada espécie terá preferências alimentares próprias, e cada indivíduo também poderá desenvolver gostos particulares.
+- A fome será comunicada por animações, sons e aproximação da companheira ao jogador.
+- O jogador poderá preparar alimentos especiais usando receitas, ingredientes raros e combinações com efeitos especiais.
+- Preferências específicas, sinais de fome, receitas, ingredientes e efeitos ainda serão definidos.
+- Estas decisões são planejamento; preferências individuais e preparo de alimentos ainda não foram implementados.
+
