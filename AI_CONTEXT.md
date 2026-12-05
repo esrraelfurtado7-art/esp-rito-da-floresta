@@ -546,3 +546,11 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - A construção poderá ser interrompida e retomada, mas os materiais já entregues/colocados ficarão expostos e poderão ser perdidos.
 - Ferramentas exigidas, etapas, duração da animação, condições de retomada e regras de perda dos materiais ainda serão definidos.
 - Estas regras são planejamento e ainda não foram implementadas.
+
+## Ferramentas e proteção durante a construção do altar (planejamento)
+
+- Ferramentas específicas para construir o altar serão fabricadas em diferentes estações de trabalho, conforme o tipo de ferramenta.
+- Materiais expostos em uma construção interrompida poderão ser perdidos tanto por ação de criaturas quanto por danos causados pelo clima.
+- O jogador não poderá proteger uma construção inacabada com cobertura temporária, cercas ou outras estruturas. Enquanto estiver interrompida, ficará exposta.
+- Quais ferramentas exigem cada estação, receitas, danos climáticos e regras de perda ainda serão definidos.
+- Estas regras são planejamento e ainda não foram implementadas.
