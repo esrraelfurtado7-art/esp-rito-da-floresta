@@ -165,3 +165,15 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Implementar decompositores e decomposição.
 - [ ] Implementar restos coletáveis após decomposição.
 - [ ] Implementar efeitos do ciclo de nutrientes sobre a vegetação.
+
+
+- [x] Definir decompositores visíveis e decompositores microscópicos/subterrâneos.
+- [x] Definir que nutrientes alteram crescimento, densidade e aparência da vegetação.
+- [x] Definir plantas com exigências específicas de condições do solo.
+- [x] Definir que o jogador poderá remover e transportar matéria orgânica para melhorar o solo e cultivar.
+- [ ] Definir categorias de matéria orgânica e suas propriedades.
+- [ ] Definir parâmetros de fertilidade e condições exigidas pelas plantas.
+- [ ] Definir regras e limites para remoção, transporte e aplicação de matéria orgânica.
+- [ ] Implementar estados de solo e efeitos sobre vegetação.
+- [ ] Implementar coleta e transporte de matéria orgânica.
+- [ ] Implementar aplicação de matéria orgânica e cultivo de plantas.
