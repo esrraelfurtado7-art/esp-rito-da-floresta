@@ -346,3 +346,13 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Criar habilidade exclusiva e transformação especial.
 - [ ] Implementar progressão contínua do vínculo.
 
+## Complementos planejados — transformação especial
+
+- [x] Definir mudanças visuais variáveis por espécie.
+- [x] Definir transformação permanente e irreversível.
+- [x] Definir poderes e comportamentos exclusivos.
+- [ ] Projetar formas transformadas por espécie.
+- [ ] Definir poderes e comportamentos exclusivos.
+- [ ] Definir requisitos para desbloquear a transformação.
+- [ ] Implementar transformações especiais.
+
