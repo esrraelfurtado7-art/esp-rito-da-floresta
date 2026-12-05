@@ -588,3 +588,10 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Quando o posicionamento não atender aos requisitos da estrutura, a prévia ficará vermelha e a construção não poderá ser confirmada.
 - Estes controles e validações ainda não foram implementados.
 
+## Confirmação e cancelamento da construção (planejamento)
+
+- Cada toque no botão de rotação girará a estrutura em **90 graus**.
+- O jogador poderá cancelar o modo de construção por um botão próprio de cancelar.
+- A construção será confirmada por um botão explícito com o texto "Construir".
+- Estas decisões ainda não foram implementadas.
+
