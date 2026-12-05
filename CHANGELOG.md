@@ -453,3 +453,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido feedback visual vermelho e bloqueio da construção quando o local não atender aos requisitos.
 - Decisões registradas como planejamento; implementação ainda pendente.
 
+## 2026-12-05 — Confirmação e cancelamento da construção
+
+- Definida rotação em incrementos de 90 graus por toque.
+- Definido botão próprio para cancelar o modo de construção.
+- Definida confirmação por botão explícito "Construir".
+- Decisões registradas como planejamento; implementação ainda pendente.
+
