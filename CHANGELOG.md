@@ -177,3 +177,11 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Espécies, requisitos, tempos e parâmetros de cultivo ainda serão detalhados.
 - Nenhum sistema de sementes ou cultivo foi implementado nesta etapa.
 
+## 2026-12-05 — Água, irrigação e plantas adultas
+
+- Definido que água poderá ser coletada em rios, lagos e fontes naturais, ou obtida por poços construídos e recipientes.
+- Definida irrigação manual planta por planta como forma inicial, com sistemas de irrigação desbloqueáveis posteriormente.
+- Definido que plantas adultas poderão produzir recursos, mas precisarão de cuidados e poderão morrer com o tempo.
+- Parâmetros de água, poços, irrigação, cuidados e produção ainda serão detalhados.
+- Nenhum desses sistemas foi implementado nesta etapa.
+
