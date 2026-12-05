@@ -88,3 +88,6 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 
 - [x] Definir três meios de interação com missões: NPCs, quadro de missões na casa e diário mágico.
 - [ ] Especificar regras de oferta, aceitação e atualização das missões no diário.
+
+- [x] Definir o diário como objeto mágico com habilidades desbloqueadas pela progressão da história.
+- [ ] Definir habilidades do diário, efeitos e condições de desbloqueio.
