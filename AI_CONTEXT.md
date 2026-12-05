@@ -522,3 +522,12 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - A construção exigirá uma combinação de materiais básicos e raros.
 - Dimensões da área, etapas de preparação e lista/quantidade de materiais ainda serão definidas.
 - Estas regras são planejamento; construção do altar ainda não foi implementada.
+
+## Preparação da área e tamanho do altar (planejamento)
+
+- Antes de construir, o jogador deverá limpar a área, nivelar o terreno e instalar uma base de construção.
+- O tamanho da área/altar não será único e fixo: o jogador poderá escolher o tamanho.
+- A escolha de tamanho deverá respeitar espaço disponível e requisitos de construção, ainda a definir.
+- Materiais raros para a construção poderão ser obtidos explorando a floresta, encontrando criaturas especiais, completando missões e descobrindo locais secretos.
+- Dimensões permitidas, custos por tamanho, etapas e materiais da base ainda serão definidos.
+- Estas regras são planejamento; preparação e construção ainda não foram implementadas.
