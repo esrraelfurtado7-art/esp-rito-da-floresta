@@ -385,3 +385,13 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir situações de aprisionamento e interação de libertação.
 - [ ] Implementar rastreamento, tratamento e resgate.
 
+## Saúde e resistência das plantas companheiras
+
+- [x] Definir recuperação completa sem sequelas permanentes.
+- [x] Definir movimento com limitações enquanto estiver ferida.
+- [x] Definir melhoria de resistência por evolução, alimentação especial e mutações.
+- [ ] Detalhar ferimentos, limitações temporárias e recuperação.
+- [ ] Definir alimentos especiais e atributos de resistência.
+- [ ] Definir efeitos de evolução e mutações sobre resistência.
+- [ ] Implementar saúde, ferimentos temporários e resistência.
+
