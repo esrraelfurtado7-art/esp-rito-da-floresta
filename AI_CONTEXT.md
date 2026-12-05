@@ -234,3 +234,14 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - A simulação distante deverá atualizar resultados ecológicos relevantes, como população, reprodução, mortes, migração, alimentação e decomposição, sem manter cada criatura distante em atualização individual por frame.
 - Tempos de decomposição, materiais específicos e limites de simulação ainda serão definidos.
 - Estas são decisões de planejamento; corpos, coleta de cadáveres e simulação ecológica ainda não foram implementados.
+
+
+## 23. Decompositores e ciclo de nutrientes (planejamento)
+
+- A quantidade de materiais obtida de um corpo será determinada pela espécie da criatura.
+- A quantidade não dependerá da forma da morte nem do estado de conservação do corpo.
+- O ecossistema terá um sistema amplo de decompositores, com diferentes espécies e funções ecológicas.
+- Ao final da decomposição, o corpo deixará restos, ossos e materiais que ainda poderão ser coletados.
+- A decomposição devolverá nutrientes ao solo, podendo influenciar a vegetação da região.
+- Espécies de decompositores, funções, materiais, tempos e efeitos sobre a vegetação ainda serão definidos.
+- Estas regras são planejamento; decompositores, decomposição e ciclo de nutrientes ainda não foram implementados.
