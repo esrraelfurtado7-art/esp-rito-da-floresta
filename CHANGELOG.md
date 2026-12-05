@@ -375,3 +375,11 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - O ritual exigirá fragmentos mágicos, recursos naturais e um item único ligado à espécie.
 - A companheira retornará com as memórias preservadas, mas poderá apresentar mudanças na personalidade.
 - Custos, requisitos e efeitos específicos ainda serão detalhados.
+
+
+## Planejamento — altar construído pelo jogador
+
+- O altar poderá ser construído em qualquer local com espaço adequado.
+- Terá uma única versão, sem melhorias.
+- Poderá ser destruído e reconstruído com os materiais necessários.
+- Requisitos de construção e regras de destruição/reconstrução permanecem pendentes.
