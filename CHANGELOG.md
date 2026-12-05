@@ -488,3 +488,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que o jogador poderá destruir obras inacabadas e recuperar parte dos materiais; a quantidade recuperada ainda será especificada.
 - Registro de planejamento. Nenhuma funcionalidade foi implementada nesta atualização.
 
+## Padrões provisórios para obras interrompidas
+
+- Adotada recuperação de materiais proporcional ao progresso da obra, deixando a fórmula para o balanceamento.
+- Ferramentas poderão ser recuperadas no local e reparadas se estiverem danificadas.
+- A obra será identificada visualmente pelos materiais e ferramentas espalhados; a interação contextual aparece por proximidade.
+- São padrões iniciais ajustáveis durante os testes, registrados para evitar perguntas sobre detalhes de baixo impacto.
+
