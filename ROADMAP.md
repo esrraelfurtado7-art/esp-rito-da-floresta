@@ -51,3 +51,5 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Planejar e implementar criaturas e perigos exclusivos do período noturno.
 
 - [ ] Planejar sistemas de furtividade/esconderijo, fuga e combate com equipamentos para ameaças noturnas.
+
+- [ ] Definir e implementar a regra de perda parcial de itens ao morrer e o retorno para casa.
