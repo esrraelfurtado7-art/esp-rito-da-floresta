@@ -360,3 +360,10 @@ A comunicação entre jogador e companheira deverá combinar gestos, sons e sina
 - Estados de saúde, rastreamento, aprisionamento e recuperação devem ser representados separadamente para facilitar expansão.
 - Regras clínicas fictícias, itens, custos e implementação ainda pendentes.
 
+## Saúde e resistência das plantas companheiras (planejamento)
+
+- Ferimentos deverão aplicar limitações temporárias de movimento ou comportamento, sem sequelas permanentes.
+- A recuperação deverá restaurar integralmente as condições anteriores da companheira.
+- A resistência física será um conjunto de atributos influenciado por evolução, alimentação especial e mutações.
+- Efeitos, duração, atributos e implementação ainda pendentes.
+
