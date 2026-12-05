@@ -244,3 +244,10 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [x] Definir recuperação do vínculo por ritual ou fragmento mágico após a morte.
 - [ ] Detalhar níveis, desbloqueios, rituais e custos.
 - [ ] Implementar vínculo e recuperação mágica.
+## Complementos planejados — personalidade e emoções
+
+- [x] Definir tendências por espécie e personalidade individual.
+- [x] Definir mudanças de personalidade por experiências, convivência, mutações e eventos mágicos.
+- [x] Definir expressão emocional por animações, sons e reações contextuais.
+- [ ] Detalhar traços, emoções, gatilhos e mudanças.
+- [ ] Implementar personalidade e expressão emocional.
