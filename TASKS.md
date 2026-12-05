@@ -520,3 +520,13 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [x] Definir que o altar não pode ser movido; reposicionamento exige destruir e reconstruir.
 - [x] Definir aparência padrão da base, sem personalização.
 - [ ] Implementar essas regras junto ao sistema de construção do altar.
+
+## Processo de construção do altar
+
+- [x] Definir construção com animação.
+- [x] Definir exigência de ferramentas específicas fabricadas pelo jogador.
+- [x] Definir possibilidade de interromper e retomar, com materiais expostos sujeitos a perda.
+- [ ] Definir ferramentas necessárias e receitas de fabricação.
+- [ ] Definir etapas, duração e animações da construção.
+- [ ] Definir condições de retomada e regras de perda dos materiais expostos.
+- [ ] Implementar o processo de construção.
