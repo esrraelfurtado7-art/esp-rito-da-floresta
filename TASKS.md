@@ -171,9 +171,24 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [x] Definir que nutrientes alteram crescimento, densidade e aparência da vegetação.
 - [x] Definir plantas com exigências específicas de condições do solo.
 - [x] Definir que o jogador poderá remover e transportar matéria orgânica para melhorar o solo e cultivar.
+- [x] Definir obtenção de sementes por exploração, compra de NPCs e plantas cultivadas.
+- [x] Definir cultivo em qualquer local com solo adequado.
+- [x] Definir crescimento condicionado por água, nutrientes, clima, estação e espécie.
 - [ ] Definir categorias de matéria orgânica e suas propriedades.
 - [ ] Definir parâmetros de fertilidade e condições exigidas pelas plantas.
 - [ ] Definir regras e limites para remoção, transporte e aplicação de matéria orgânica.
 - [ ] Implementar estados de solo e efeitos sobre vegetação.
 - [ ] Implementar coleta e transporte de matéria orgânica.
 - [ ] Implementar aplicação de matéria orgânica e cultivo de plantas.
+
+
+## Cultivo de plantas
+
+- [x] Definir obtenção de sementes por exploração, compra de NPCs e reprodução a partir de plantas cultivadas.
+- [x] Definir que o jogador poderá cultivar em qualquer local cujo solo seja adequado.
+- [x] Definir crescimento condicionado por água, nutrientes, clima, estação e características da espécie.
+- [ ] Definir espécies cultiváveis e seus requisitos individuais.
+- [ ] Definir como plantas cultivadas produzem ou disponibilizam novas sementes.
+- [ ] Definir estágios, duração e condições de crescimento por espécie.
+- [ ] Definir parâmetros de água, nutrientes, clima e estações.
+- [ ] Implementar sementes, plantio e crescimento de plantas.
