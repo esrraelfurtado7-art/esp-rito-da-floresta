@@ -495,3 +495,9 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - A obra será identificada visualmente pelos materiais e ferramentas espalhados; a interação contextual aparece por proximidade.
 - São padrões iniciais ajustáveis durante os testes, registrados para evitar perguntas sobre detalhes de baixo impacto.
 
+## Planejamento — catálogo inicial de estruturas
+
+- Aprovado catálogo inicial organizado em estruturas básicas, de exploração, cultivo e avançadas.
+- Definida a prioridade de implementar poucas estruturas funcionais primeiro e expandir gradualmente.
+- Registro de planejamento; nenhuma estrutura nova foi implementada nesta atualização.
+
