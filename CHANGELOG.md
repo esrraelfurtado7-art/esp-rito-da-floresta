@@ -345,3 +345,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definida redução gradual do vínculo em caso de negligência.
 - Regras detalhadas e implementação ainda pendentes.
 
+## 2026-12-05 — Progressão do vínculo das companheiras
+
+- Definido vínculo contínuo, sem níveis fixos.
+- Definidos desbloqueios de habilidades, comportamentos especiais, mutações e evolução conforme o vínculo.
+- Definidos uma habilidade exclusiva e uma transformação especial ao atingir o vínculo máximo.
+- Fórmula, marcos e conteúdos ainda pendentes.
+
