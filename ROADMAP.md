@@ -496,3 +496,15 @@ Próximos passos:
 - Definir feedback de falta de materiais.
 - Implementar reposicionamento, contorno, validação de materiais e consumo na confirmação.
 
+### Feedback e etapas da construção
+
+Decisões definidas:
+- Informar materiais faltantes e respectivas quantidades.
+- Exigir nova seleção da estrutura para cada construção.
+- Executar construções por etapas manuais.
+
+Próximos passos:
+- Definir as etapas de construção e os custos de cada uma.
+- Definir quando os materiais são consumidos.
+- Planejar e implementar a interface e o fluxo por etapas.
+
