@@ -71,3 +71,5 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido sistema misto de missões: campanha principal narrativa e tarefas secundárias renováveis periodicamente.
 
 - Definido que missões poderão vir de NPCs, do quadro na casa e do diário mágico, que registra missões e acontecimentos.
+
+- Definido que o diário mágico terá habilidades que serão desbloqueadas conforme a história avança.
