@@ -9,7 +9,7 @@ Manter uma base pequena, fácil de editar pelo celular e que possa crescer sem m
 - HTML: estrutura da página e área do jogo.
 - CSS: layout, adaptação a telas e interface.
 - JavaScript: lógica, renderização e sistemas.
-- Canvas 2D: renderização do mundo e dos sprites, quando a implementação começar.
+- Canvas 2D: renderização do mundo e dos sprites.
 - localStorage: primeiro mecanismo de salvamento local.
 
 ## Estrutura planejada
@@ -35,6 +35,7 @@ Manter uma base pequena, fácil de editar pelo celular e que possa crescer sem m
 │   └── ui/
 └── assets/
     ├── sprites/
+    ├── items/
     ├── tiles/
     └── audio/
 ```
@@ -51,12 +52,32 @@ Essa é uma estrutura planejada, não uma declaração de que todos esses arquiv
 6. Isolar o salvamento em um módulo próprio quando o sistema for implementado.
 7. Não criar abstrações complexas antes de existir necessidade real.
 
-## Ciclo principal planejado
+## Itens e inventário
+
+O inventário será baseado em peso:
+- O cadastro de itens define identificador, nome, descrição, categoria, peso por unidade e referência visual.
+- A quantidade de cada item é armazenada no inventário.
+- O peso total é calculado a partir das quantidades e pesos individuais.
+- A capacidade máxima pertence ao personagem/equipamento, não a cada item.
+- O sistema deve permitir adicionar e remover itens e verificar capacidade antes de aceitar uma coleta.
+- Os pesos individuais e a capacidade inicial ainda não foram definidos.
+
+Itens iniciais planejados: madeira, pedra, folhas de árvores e grama.
+
+## Sprites e animações
+
+- Usar imagens PNG armazenadas em assets/sprites e assets/items.
+- Spritesheets podem conter vários frames organizados em uma grade.
+- O carregador de imagens e o sistema de animação devem ser separados da lógica de inventário.
+- Desenhar pixel art com imageSmoothingEnabled desativado para preservar bordas nítidas.
+- Não assumir tamanho de frame ou quantidade de frames até os assets serem definidos.
+
+## Ciclo principal
 
 1. Capturar entradas do jogador.
 2. Atualizar movimento e estado das entidades.
-3. Atualizar sistemas do mundo.
-4. Renderizar cenário, personagem e interface.
+3. Atualizar sistemas do mundo e interações.
+4. Renderizar cenário, entidades, sprites e interface.
 
 ## Salvamento
 
