@@ -245,3 +245,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definida a existência de plantas venenosas, carnívoras, parasitas e espécies que atacam ou prendem criaturas.
 - Condições, comportamentos e efeitos específicos ainda serão detalhados.
 - Sistemas ainda não implementados.
+## 2026-12-05 — Interação e domesticação vegetal
+
+- Definido que qualquer planta poderá ser destruída pelo jogador.
+- Definidas defesas possíveis conforme a espécie: fugir, fechar-se, atacar ou liberar substâncias defensivas.
+- Definido que plantas perigosas, inclusive raras, poderão ser domesticadas e cultivadas mediante requisitos específicos.
+- Ferramentas, resistências, defesas e requisitos ainda serão detalhados.
+- Sistemas ainda não implementados.
