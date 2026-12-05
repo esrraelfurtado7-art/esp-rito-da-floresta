@@ -216,3 +216,10 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [x] Definir domesticação e cultivo de plantas perigosas, inclusive raras, com requisitos específicos.
 - [ ] Detalhar ferramentas, resistências, defesas e requisitos de domesticação.
 - [ ] Implementar destruição, defesa e domesticação de plantas.
+## Complementos planejados — domesticação e evolução vegetal
+
+- [x] Definir domesticação por cuidados durante um período.
+- [x] Definir plantas companheiras que podem ajudar ou proteger o jogador.
+- [x] Definir evolução, novas características e mutações em plantas domesticadas.
+- [ ] Detalhar requisitos, espécies companheiras, funções e regras de evolução/mutação.
+- [ ] Implementar domesticação, companheirismo e evolução vegetal.
