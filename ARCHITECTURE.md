@@ -277,3 +277,12 @@ O código deverá tratar dados ausentes ou inválidos sem travar o jogo. Não ar
 - Plantas em estado crítico poderão ser recuperadas por tratamento correto; definir limites e condições por espécie/problema.
 - Manter doenças, vulnerabilidades, tratamentos e tolerâncias climáticas como dados configuráveis.
 - Frequências, efeitos, receitas/obtenção dos tratamentos e regras de recuperação ainda serão definidos. Nada disso está implementado.
+
+
+## Preparação do solo, cercas e danos às plantações (planejamento)
+
+- O cultivo deverá oferecer ações de preparação do terreno, incluindo uso de enxada e remoção de ervas daninhas.
+- Diferentes tipos de cercas e proteções poderão ser construídos; cada tipo poderá ter materiais, custos e eficácia próprios.
+- Animais poderão interagir com plantações e causar danos conforme espécie e comportamento: alimentação, pisoteio ou destruição.
+- A proteção deverá considerar o tipo de ameaça e não garantir imunidade universal; eficácia e regras serão configuráveis.
+- Ferramentas, materiais, custos, tipos de cerca, resistência e comportamentos de dano ainda serão definidos. Nada disso está implementado.
