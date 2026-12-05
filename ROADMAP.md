@@ -155,6 +155,10 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Definir espécies cultiváveis e requisitos individuais.
 - [ ] Definir produção/obtenção de sementes a partir de plantas cultivadas.
 - [ ] Definir estágios, duração e parâmetros ambientais do crescimento.
+- [x] Definir fontes de água naturais e poços com recipientes.
+- [x] Definir irrigação manual inicial e sistemas desbloqueáveis posteriormente.
+- [x] Definir produção por plantas adultas, necessidade de cuidados e possibilidade de morte.
+- [ ] Definir parâmetros de água, poços, irrigação, cuidados e produção.
 
 - [ ] Definir categorias e propriedades da matéria orgânica.
 - [ ] Definir fertilidade do solo e condições exigidas por cada espécie vegetal.
