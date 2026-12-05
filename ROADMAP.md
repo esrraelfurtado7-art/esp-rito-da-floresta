@@ -237,3 +237,10 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [x] Definir limite de uma companheira ativa por jogador.
 - [ ] Detalhar habilidades, personalidades e regras de troca.
 - [ ] Implementar sistema de plantas companheiras.
+## Complementos planejados — vínculo com plantas companheiras
+
+- [x] Definir níveis de vínculo por convivência e cuidados.
+- [x] Definir desbloqueio de habilidades e comportamentos exclusivos.
+- [x] Definir recuperação do vínculo por ritual ou fragmento mágico após a morte.
+- [ ] Detalhar níveis, desbloqueios, rituais e custos.
+- [ ] Implementar vínculo e recuperação mágica.
