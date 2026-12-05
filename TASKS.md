@@ -670,3 +670,17 @@ Decisão definida:
 Pendências:
 - Definir durabilidade, velocidade de coleta e rendimento por ferramenta.
 - Implementar coleta manual, fabricação improvisada e uso das ferramentas.
+
+
+## Implementação inicial — coleta e ferramentas
+
+- [x] Adicionar recursos recolhíveis no chão: galhos/madeira, pedras soltas, folhas e grama.
+- [x] Adicionar árvores que fornecem madeira com machadinha.
+- [x] Adicionar depósitos rochosos que fornecem pedra com picareta.
+- [x] Implementar receitas manuais de machadinha e picareta improvisadas.
+- [x] Adicionar durabilidade e quebra das ferramentas.
+- [x] Adicionar interação contextual por teclado e toque.
+- [x] Adicionar painel básico de mochila e fabricação.
+- [ ] Testar coleta, fabricação e uso no navegador Android.
+- [ ] Integrar inventário ao limite de 40 kg e à velocidade por sobrepeso.
+- [ ] Implementar salvamento local do inventário, recursos e ferramentas.
