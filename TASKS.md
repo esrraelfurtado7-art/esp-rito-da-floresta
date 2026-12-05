@@ -68,4 +68,5 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [x] Definir formas de lidar com perigos noturnos: fuga, esconderijo e combate com armas/equipamentos quando preparado.
 
 - [x] Definir consequência da morte: retornar para casa e perder apenas parte dos itens coletados, não o inventário inteiro.
-- [ ] Definir quantidade e critério dos itens perdidos ao morrer.
+- [x] Definir critério da perda ao morrer: aplicar uma porcentagem à quantidade de cada recurso carregado.
+- [ ] Definir a porcentagem exata perdida de cada recurso ao morrer.
