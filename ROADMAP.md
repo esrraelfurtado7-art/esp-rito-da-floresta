@@ -520,3 +520,15 @@ Próximos passos:
 - Definir regras para destruição de obras incompletas.
 - Implementar persistência do progresso e execução por etapas.
 
+## Sistema de construção — retomada e obras inacabadas
+
+Decisões de planejamento:
+- Retomar uma obra ao se aproximar e acionar o botão contextual de interação.
+- Representar obras inacabadas com materiais e ferramentas espalhados no local.
+- Permitir destruir obras inacabadas e recuperar parte dos materiais.
+
+Pendências:
+- Definir distância e interface da interação contextual.
+- Definir regras e quantidade de materiais recuperados.
+- Implementar representação, retomada e destruição de obras inacabadas.
+
