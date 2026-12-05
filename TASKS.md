@@ -39,7 +39,9 @@
 - [x] Definir quatro tipos de fragmentos: Vida, Memória, Visão e Essência.
 - [x] Definir que alguns tipos de fragmentos poderão contribuir para mais de uma habilidade.
 - [x] Definir obtenção de fragmentos por exploração, locais secretos, criaturas especiais, ruínas antigas e recompensas de missões.
-- [x] Definir que fragmentos precisam passar por um ritual de absorção antes de serem usados.
+- [x] Definir que fragmentos ficam guardados no inventário até serem usados.
+- [x] Definir que a absorção ocorre por meio de rituais em altares espalhados pela floresta.
+- [x] Definir que o ritual consome o fragmento e também exige recursos naturais.
 
 ## Próximas tarefas
 
@@ -60,7 +62,8 @@
 - [ ] Planejar objetivos, recompensas e progressão das missões principais.
 - [ ] Especificar regras de oferta, aceitação e atualização das missões no diário.
 - [ ] Definir afinidades entre os quatro tipos de fragmentos e as habilidades do diário.
-- [ ] Definir como funcionará o ritual de absorção: etapas, custos e locais possíveis.
+- [ ] Definir quais recursos naturais serão exigidos em cada ritual e suas quantidades.
+- [ ] Definir as etapas e condições para concluir um ritual de absorção.
 - [ ] Definir quantidade necessária e requisitos de desbloqueio para cada habilidade do diário.
 
 ## Em andamento
