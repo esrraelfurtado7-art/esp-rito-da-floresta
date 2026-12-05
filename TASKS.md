@@ -365,3 +365,13 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir regras de aviso, registro no diário, limites e frequência das descobertas.
 - [ ] Implementar sinais, registro de locais secretos e coleta/indicação de itens pela companheira.
 
+## Plantas companheiras — alcance e riscos da exploração
+
+- [x] Definir alcance médio de exploração e retorno esperado.
+- [x] Definir descobertas em outras regiões por simulação simplificada.
+- [x] Definir possibilidade de se perder, ficar presa, ferida ou precisar de resgate.
+- [ ] Definir alcance, duração e frequência das expedições.
+- [ ] Definir condições ambientais e riscos de incidentes.
+- [ ] Definir como localizar e resgatar uma companheira perdida, presa ou ferida.
+- [ ] Implementar exploração regional simplificada e estados de incidente.
+
