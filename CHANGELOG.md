@@ -185,3 +185,11 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Parâmetros de água, poços, irrigação, cuidados e produção ainda serão detalhados.
 - Nenhum desses sistemas foi implementado nesta etapa.
 
+## 2026-12-05 — Estágios e reprodução das plantas
+
+- Definidos cinco estágios vegetais: semente, broto, jovem, adulta e velha.
+- Definido uso de matéria orgânica e fertilizantes especiais, encontrados ou fabricados.
+- Definido que cada espécie terá seu próprio método de reprodução.
+- Durações, receitas, efeitos e métodos individuais ainda serão detalhados.
+- Nenhum desses sistemas foi implementado nesta etapa.
+
