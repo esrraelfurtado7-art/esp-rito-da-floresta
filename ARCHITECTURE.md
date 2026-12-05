@@ -436,3 +436,11 @@ A comunicação entre jogador e companheira deverá combinar gestos, sons e sina
 - O altar poderá ser destruído; o jogador poderá reconstruí-lo reunindo os materiais necessários.
 - Requisitos de terreno/espaço, materiais, causas de destruição e custos de reconstrução ainda serão definidos.
 - Não implementado.
+
+## Proteção e acesso ao altar construído pelo jogador (planejamento)
+
+- A proteção do altar será feita por estruturas físicas construídas pelo jogador, como cercas e barreiras.
+- Criaturas não terão interação de ataque ou destruição contra o altar.
+- O acesso de uso será exclusivo do jogador; NPCs e criaturas não poderão utilizar o altar.
+- Tipos de proteção, materiais, custos e requisitos ainda pendentes.
+- Não implementado.
