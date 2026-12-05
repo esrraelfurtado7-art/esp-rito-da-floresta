@@ -80,3 +80,7 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Configurar guardiões individualmente, sem escala universal de níveis.
 - [ ] Implementar liberação de altar após acalmar seu guardião.
 - [ ] Distribuir guardiões de altar e guardiões errantes pelo mundo.
+
+- [ ] Implementar perseguição limitada para guardiões errantes.
+- [ ] Configurar recompensas específicas para cada guardião.
+- [ ] Aumentar o perigo dos guardiões durante a noite.
