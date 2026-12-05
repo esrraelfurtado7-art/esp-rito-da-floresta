@@ -295,3 +295,13 @@ O código deverá tratar dados ausentes ou inválidos sem travar o jogo. Não ar
 - A qualidade do cultivo deverá considerar múltiplos fatores: condições do solo, clima, fertilizantes, cuidados e condições especiais.
 - Os efeitos e pesos de cada fator, os resultados possíveis de qualidade e os ciclos de cada espécie ainda serão definidos.
 - Manter as regras por espécie em dados configuráveis. Nada disso está implementado.
+
+
+## Diversidade e melhoramento vegetal (planejamento)
+
+- O catálogo deverá suportar 50 ou mais espécies vegetais, adicionadas gradualmente ao longo do desenvolvimento.
+- Cada espécie poderá ter múltiplas funções: crafting, alimentação, construção, poções, decoração e efeitos especiais.
+- Planejar cruzamento entre espécies compatíveis para gerar novas variedades, inclusive raras.
+- Modelar espécies, compatibilidade e características herdáveis por dados, permitindo ampliar o catálogo sem reescrever a lógica central.
+- Regras de hereditariedade, condições de cruzamento, resultados, raridade e desbloqueios ainda serão definidos.
+- O catálogo amplo será desenvolvido progressivamente; não faz parte do conteúdo inicial do protótipo. Nada disso está implementado.
