@@ -89,3 +89,5 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 Interface do inventário: mochila visual, com os itens organizados dentro dela.
 
 A mochila será aberta pela tecla I no PC e por um botão na tela em dispositivos móveis.
+
+Ao selecionar um item na mochila, a interface exibirá seus detalhes e permitirá usar, dividir a quantidade ou descartar itens.
