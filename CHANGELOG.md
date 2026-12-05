@@ -159,3 +159,13 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que a decomposição devolve nutrientes ao solo e pode influenciar a vegetação regional.
 - Espécies, materiais, tempos e efeitos específicos ainda serão detalhados.
 - Nenhum desses sistemas foi implementado nesta etapa.
+
+
+## 2026-12-05 — Solo, decompositores e interferência do jogador
+
+- Definido que parte dos decompositores será visível e parte microscópica ou subterrânea.
+- Definido que nutrientes do solo poderão alterar crescimento, densidade e aparência da vegetação.
+- Definidas exigências específicas de solo para algumas espécies vegetais.
+- Definido que o jogador poderá remover e transportar matéria orgânica para melhorar o solo e cultivar plantas.
+- Tipos de matéria orgânica, condições do solo e parâmetros de cultivo ainda serão detalhados.
+- Nenhum desses sistemas foi implementado nesta etapa.
