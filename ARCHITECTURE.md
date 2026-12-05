@@ -247,3 +247,13 @@ O código deverá tratar dados ausentes ou inválidos sem travar o jogo. Não ar
 - Representar requisitos e estágios de crescimento como dados configuráveis por espécie, evitando regras fixas espalhadas pelo código.
 - Integrar o cultivo ao sistema de solo e matéria orgânica, sem presumir que qualquer solo aceite qualquer planta.
 - Espécies, parâmetros ambientais, estágios, tempos e regras de obtenção de sementes ainda serão definidos. Nada disso está implementado.
+
+
+## Água, irrigação e ciclo de plantas adultas (planejamento)
+
+- Prever duas fontes de água para o jogador: coleta em rios, lagos e fontes naturais; e água obtida por poços construídos e armazenada em recipientes.
+- A primeira versão de irrigação será manual, com interação individual por planta.
+- Sistemas de irrigação automatizados ou abrangentes poderão ser desbloqueados em etapas posteriores da progressão.
+- Plantas adultas poderão produzir recursos ao longo do tempo, mas sua sobrevivência dependerá de cuidados e das condições ambientais.
+- Modelar necessidades, produção, saúde e morte por espécie, com parâmetros configuráveis; não assumir uma regra idêntica para todas as plantas.
+- Recipientes, poços, custos, frequência de rega, sistemas desbloqueáveis e parâmetros de produção/mortalidade ainda serão definidos. Nada disso está implementado.
