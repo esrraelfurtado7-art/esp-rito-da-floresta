@@ -55,3 +55,6 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [x] Definir regra de perda ao morrer: aplicar uma porcentagem à quantidade de cada recurso carregado e retornar para casa.
 - [x] Definir que a porcentagem perdida varia conforme a dificuldade ou o perigo que causou a morte.
 - [ ] Definir os percentuais e critérios exatos de perda e implementar a regra.
+
+- [ ] Implementar baús domésticos com capacidade limitada e possibilidade de construir baús adicionais.
+- [ ] Definir capacidade por baú e custos de construção.
