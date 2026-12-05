@@ -297,3 +297,13 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Definir efeitos de evolução e mutações.
 - [ ] Implementar saúde, ferimentos temporários e resistência.
 
+## Complementos planejados — alimentação das companheiras
+
+- [x] Definir alimentação autônoma e oferecida pelo jogador.
+- [x] Definir alimentos compartilhados entre espécies.
+- [x] Definir influência da alimentação sobre atributos na evolução.
+- [ ] Criar catálogo de alimentos e efeitos.
+- [ ] Definir frequência e necessidades alimentares.
+- [ ] Definir atributos e regras de evolução afetados.
+- [ ] Implementar o sistema de alimentação.
+
