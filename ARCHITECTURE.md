@@ -491,3 +491,12 @@ A comunicação entre jogador e companheira deverá combinar gestos, sons e sina
 - O sistema de construção deverá comportar diferentes categorias de estruturas, incluindo casas, pontes, cercas e estações de trabalho, além do altar.
 - Receitas, materiais, requisitos espaciais e regras específicas serão definidos por estrutura.
 - Não implementado.
+
+
+## Reparo de ferramentas e permanência das construções (planejamento)
+
+- O reparo será definido por ferramenta: algumas poderão ser reparadas manualmente, outras exigirão uma estação.
+- Ferramentas quebradas ficam inutilizadas e poderão ser reconstruídas com parte dos materiais de fabricação.
+- Construções não terão durabilidade, degradação ou manutenção; permanecem no mundo até serem destruídas pelo jogador.
+- Receitas e regras individuais de reparo/reconstrução ainda pendentes.
+- Não implementado.
