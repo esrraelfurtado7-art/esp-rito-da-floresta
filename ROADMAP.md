@@ -230,3 +230,10 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [x] Definir comportamento autônomo das plantas companheiras.
 - [ ] Detalhar fatores de mutação, necessidades, longevidade e comportamentos por espécie.
 - [ ] Implementar mutações, mortalidade e autonomia vegetal.
+## Complementos planejados — plantas companheiras
+
+- [x] Definir funções próprias por espécie e algumas habilidades compartilhadas.
+- [x] Definir reações ao perigo conforme espécie e personalidade.
+- [x] Definir limite de uma companheira ativa por jogador.
+- [ ] Detalhar habilidades, personalidades e regras de troca.
+- [ ] Implementar sistema de plantas companheiras.
