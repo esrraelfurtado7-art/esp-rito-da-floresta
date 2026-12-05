@@ -171,6 +171,10 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [x] Definir diferentes cercas e proteções construíveis.
 - [x] Definir danos às plantações por animais.
 - [ ] Detalhar ferramentas, materiais, proteções e regras de dano por espécie.
+- [x] Definir colheita automática por interação.
+- [x] Definir ciclos de produção variáveis por espécie.
+- [x] Definir qualidade influenciada por solo, clima, fertilizantes e cuidados.
+- [ ] Detalhar ciclos, regras de colheita e cálculo de qualidade.
 
 - [ ] Definir categorias e propriedades da matéria orgânica.
 - [ ] Definir fertilidade do solo e condições exigidas por cada espécie vegetal.
