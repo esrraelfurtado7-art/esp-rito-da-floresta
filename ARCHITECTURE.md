@@ -98,3 +98,6 @@ O código deverá tratar dados ausentes ou inválidos sem travar o jogo. Não ar
 - Usar Pointer Events quando adequado para unificar toque e mouse.
 - Não depender de recursos exclusivos de um navegador sem fallback.
 - Testar em celular e computador quando possível.
+
+
+Interface do inventário: mochila visual, com os itens organizados dentro dela.
