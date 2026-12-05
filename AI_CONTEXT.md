@@ -400,3 +400,11 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Regras de registro no diário, tipos de sinal, critérios para trazer ou marcar itens e implementação ainda serão definidos.
 - Estas decisões são planejamento; comunicação e exploração autônoma ainda não foram implementadas.
 
+## Plantas companheiras — alcance e riscos da exploração (planejamento)
+
+- A companheira poderá se afastar até uma distância média do jogador e depois retornar.
+- Poderá encontrar coisas enquanto o jogador estiver em outra região, usando exploração/simulação simplificada.
+- Durante explorações, poderá se perder conforme distância e ambiente, ficar presa, ferida ou precisar ser resgatada.
+- Distância, duração, risco, frequência de atualização e regras de resgate ainda serão definidos.
+- Estas decisões são planejamento; exploração autônoma ainda não foi implementada.
+
