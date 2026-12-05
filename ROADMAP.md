@@ -23,7 +23,7 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Definir catálogo de itens: madeira, pedra, folhas e grama, incluindo cinco níveis de qualidade (comum, incomum, raro, antigo e lendário).
 - [ ] Criar sistema de inventário por peso.
 - [ ] Definir pesos e capacidade máxima inicial.
-- [ ] Criar recursos correspondentes no mapa.
+- [ ] Criar recursos correspondentes no mapa, incluindo regiões especiais e ocorrências raras no mapa comum.
 - [ ] Implementar interação e coleta respeitando capacidade.
 - [ ] Criar interface de inventário.
 - [ ] Implementar salvamento e carregamento local.
