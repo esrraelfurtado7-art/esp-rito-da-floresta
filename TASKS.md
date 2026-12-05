@@ -207,6 +207,9 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [x] Definir estágios de vida das plantas: semente, broto, jovem, adulta e velha.
 - [x] Definir fertilização com matéria orgânica e fertilizantes especiais encontrados ou fabricados.
 - [x] Definir reprodução vegetal específica por espécie.
+- [x] Definir doenças, pragas e infecções ambientais nas plantas.
+- [x] Definir impactos climáticos, incluindo eventos extremos.
+- [x] Definir tratamentos específicos e recuperação de plantas em estado crítico.
 - [ ] Definir recipientes, capacidades e regras de transporte de água.
 - [ ] Definir construção e funcionamento de poços.
 - [ ] Definir frequência e quantidade de água exigida por espécie.
@@ -228,3 +231,15 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Implementar estágios e ciclo de vida das plantas.
 - [ ] Implementar matéria orgânica e fertilizantes no cultivo.
 - [ ] Implementar reprodução vegetal específica por espécie.
+
+
+## Saúde das plantas e clima
+
+- [x] Definir doenças naturais, pragas e infecções ambientais.
+- [x] Definir impactos de chuva, seca, frio, calor e eventos climáticos extremos.
+- [x] Definir tratamentos específicos e possibilidade de recuperar plantas em estado crítico.
+- [ ] Definir doenças, pragas e vulnerabilidades por espécie.
+- [ ] Definir efeitos de cada condição climática e evento extremo.
+- [ ] Definir tratamentos, formas de obtenção/fabricação e problemas que resolvem.
+- [ ] Definir limites e condições para recuperar plantas quase mortas.
+- [ ] Implementar saúde vegetal, doenças, pragas, clima e tratamentos.
