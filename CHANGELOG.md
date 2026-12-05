@@ -338,3 +338,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido preparo de alimentos especiais por receitas, ingredientes raros e efeitos especiais.
 - Detalhes e implementação ainda pendentes.
 
+## 2026-12-05 — Vínculo entre jogador e plantas companheiras
+
+- Definido que alimentação, brincadeiras, cuidados e exploração conjunta fortalecem o vínculo.
+- Definida a possibilidade de recusar alimentos conforme preferências.
+- Definida redução gradual do vínculo em caso de negligência.
+- Regras detalhadas e implementação ainda pendentes.
+
