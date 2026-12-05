@@ -21,6 +21,7 @@
 
 - [x] Definir capacidade inicial de carga: 40 kg.
 - [ ] Definir pesos por unidade dos itens.
+- [x] Definir acúmulo de itens sem limite individual por tipo; o peso total limita a carga.
 - [ ] Criar cadastro de itens e dados dos recursos.
 - [ ] Preparar carregamento de sprites PNG e spritesheets animadas.
 - [ ] Criar interface de inventário por peso.
