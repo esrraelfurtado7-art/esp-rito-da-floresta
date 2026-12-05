@@ -572,3 +572,12 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Construções serão permanentes: não terão desgaste nem precisarão de manutenção. Só deixarão de existir se o jogador decidir destruí-las.
 - Receitas de reparo/reconstrução e regras específicas por ferramenta ainda serão definidas.
 - Estas regras são planejamento e ainda não foram implementadas.
+
+## Sistema geral de construção (planejamento)
+
+- O jogador escolherá uma estrutura e entrará em um modo de construção com uma prévia visual transparente da estrutura posicionada no mundo, antes de confirmar.
+- As estruturas poderão ser giradas livremente antes da construção; a rotação não ficará limitada a quatro direções.
+- As regras de proximidade entre estruturas dependerão do tipo de estrutura e de seus requisitos. Não haverá uma distância mínima universal.
+- As condições exatas de posicionamento, colisão, espaço livre e requisitos específicos serão definidas por estrutura.
+- Estas decisões são planejamento; o modo de construção geral ainda não foi implementado.
+
