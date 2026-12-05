@@ -135,3 +135,7 @@ O jogador terá baús em sua casa para guardar recursos fora do inventário carr
 ## Aquisição de baús
 
 Baús adicionais são adquiridos prontos por meio de compra com moedas do jogo; não existe fabricação de baús pelo jogador. Preço e economia ainda pendentes.
+
+## Economia e obtenção de moedas
+
+As moedas do jogo podem ser obtidas por venda de recursos, conclusão de missões/tarefas e descobertas durante a exploração. A economia deverá permitir comprar baús prontos e outros itens futuramente.
