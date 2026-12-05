@@ -527,3 +527,7 @@ Durante o modo de construção, o jogador poderá reposicionar a prévia tocando
 
 A validação de uma construção deverá informar os materiais ausentes e suas quantidades. Após concluir uma estrutura, o modo não continuará automaticamente selecionado para construir outra igual: o jogador deverá selecionar a estrutura novamente. A execução da construção será dividida em etapas manuais realizadas pelo jogador. Ainda será necessário definir quais são essas etapas, como serão apresentadas e em que momento cada material será consumido. Não implementado.
 
+### Execução e interrupção da construção (planejamento)
+
+Cada etapa será concluída por meio de um botão de ação. O jogador poderá interromper uma obra e retomá-la posteriormente, mantendo as etapas já concluídas. A receita completa será debitada da mochila no início da construção, não etapa por etapa. O sistema precisará persistir o estado da obra inacabada e distinguir obras iniciadas de locais apenas marcados por uma prévia. A forma de retomar a obra e as regras para destruir uma construção incompleta ainda precisam ser definidas. Não implementado.
+
