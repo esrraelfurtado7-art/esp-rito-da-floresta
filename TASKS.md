@@ -487,3 +487,11 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir requisitos de espaço, terreno e materiais.
 - [ ] Definir causas de destruição e materiais de reconstrução.
 - [ ] Implementar construção, destruição e reconstrução do altar.
+
+## Proteção e acesso ao altar construído pelo jogador
+
+- [x] Definir proteção por cercas e barreiras físicas construídas pelo jogador.
+- [x] Definir que criaturas não podem atacar ou destruir o altar.
+- [x] Definir uso exclusivo do altar pelo jogador.
+- [ ] Definir tipos, materiais, custos e requisitos das proteções físicas.
+- [ ] Implementar construção das proteções e regras de acesso ao altar.
