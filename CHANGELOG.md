@@ -39,3 +39,5 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Descarte de itens definido com confirmação antes da remoção.
 
 - Qualidade dos recursos definida como baseada em características reais do mundo; cinco níveis definidos: comum, incomum, raro, antigo e lendário; efeitos ainda serão planejados.
+
+- Definido que recursos de qualidade superior poderão pesar menos por unidade; pesos específicos ainda serão planejados.
