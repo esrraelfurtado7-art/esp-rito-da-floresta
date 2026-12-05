@@ -140,3 +140,10 @@ Os fragmentos poderão ser encontrados explorando a floresta, em locais secretos
 ## 14. Estado atual
 
 O protótipo de movimentação e mapa está implementado e o usuário confirmou que abriu e rodou no navegador do celular. Cadastro de itens, coleta, inventário, missões, diário mágico e salvamento ainda não foram implementados.
+
+
+## 12. Regras de interação dos altares (planejamento)
+
+- Ao interagir com um altar, o jogador verá quais fragmentos do inventário são compatíveis e podem ser usados nele.
+- Alguns altares terão criaturas guardiãs; não será uma regra universal para todos os altares.
+- O jogador poderá interromper um ritual iniciado, mas perderá os recursos que já ofereceu ao ritual. O custo exato e o momento em que os itens são consumidos ainda precisam ser especificados.
