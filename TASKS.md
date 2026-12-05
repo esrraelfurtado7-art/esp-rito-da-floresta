@@ -504,3 +504,12 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir dimensões e etapas de preparação da área.
 - [ ] Definir materiais e quantidades da receita.
 - [ ] Implementar preparação da área e construção do altar.
+
+## Preparação da área, tamanho e materiais do altar
+
+- [x] Definir limpeza de obstáculos e vegetação, nivelamento e instalação de uma base.
+- [x] Definir que o jogador escolhe o tamanho da construção.
+- [x] Definir obtenção de materiais raros por exploração, criaturas especiais, missões e locais secretos.
+- [ ] Definir dimensões permitidas e custos para cada tamanho.
+- [ ] Definir ferramentas, etapas e materiais da base de construção.
+- [ ] Implementar preparação da área e escolha do tamanho do altar.
