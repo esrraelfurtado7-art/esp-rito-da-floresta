@@ -45,4 +45,5 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [x] Definir confirmação antes de descartar itens da mochila.
 
 - [x] Definir raridade/qualidade dos recursos com base em características reais, não em cores aleatórias.
-- [ ] Definir níveis de qualidade e seus efeitos nos recursos.
+- [x] Definir cinco níveis de qualidade: comum, incomum, raro, antigo e lendário.
+- [ ] Definir os efeitos de cada nível de qualidade nos recursos.
