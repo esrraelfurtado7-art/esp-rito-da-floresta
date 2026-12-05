@@ -20,7 +20,7 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 
 ## Fase 2 — Sobrevivência básica
 
-- [ ] Definir catálogo de itens: madeira, pedra, folhas e grama.
+- [ ] Definir catálogo de itens: madeira, pedra, folhas e grama, incluindo cinco níveis de qualidade (comum, incomum, raro, antigo e lendário).
 - [ ] Criar sistema de inventário por peso.
 - [ ] Definir pesos e capacidade máxima inicial.
 - [ ] Criar recursos correspondentes no mapa.
