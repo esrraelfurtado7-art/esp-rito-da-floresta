@@ -397,3 +397,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definida construção possível em qualquer tipo de terreno, desde que haja espaço adequado e preparação.
 - Definida receita que combina materiais básicos e raros.
 - Dimensões, etapas e quantidades de materiais ainda pendentes.
+
+## 2026-12-05 — Preparação da área e tamanho do altar
+
+- Definida preparação em três etapas: limpar, nivelar e instalar uma base de construção.
+- Definido que o jogador poderá escolher o tamanho do altar, em vez de usar um tamanho fixo.
+- Definidas quatro fontes de materiais raros: exploração, criaturas especiais, missões e locais secretos.
+- Dimensões, custos e materiais exatos ainda pendentes.
