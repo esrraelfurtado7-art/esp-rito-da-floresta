@@ -268,3 +268,13 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Definir frequência, limites, avisos e regras de registro das descobertas.
 - [ ] Implementar comunicação de descobertas, registro no diário e entrega/indicação de itens.
 
+## Complementos planejados — expedições da planta companheira
+
+- [x] Definir alcance médio de exploração e retorno esperado.
+- [x] Definir descobertas em regiões distantes por simulação simplificada.
+- [x] Definir riscos de perda, aprisionamento, ferimentos e necessidade de resgate.
+- [ ] Definir distância, duração e frequência das expedições.
+- [ ] Definir riscos ambientais e condições para incidentes.
+- [ ] Definir localização, recuperação e resgate da companheira.
+- [ ] Implementar exploração regional simplificada e incidentes de expedição.
+
