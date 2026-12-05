@@ -223,3 +223,10 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [x] Definir evolução, novas características e mutações em plantas domesticadas.
 - [ ] Detalhar requisitos, espécies companheiras, funções e regras de evolução/mutação.
 - [ ] Implementar domesticação, companheirismo e evolução vegetal.
+## Complementos planejados — mutações e plantas companheiras
+
+- [x] Definir mutações influenciadas por ambiente, clima e solo.
+- [x] Definir mortalidade de plantas companheiras por ameaças, doenças, falta de cuidados e envelhecimento.
+- [x] Definir comportamento autônomo das plantas companheiras.
+- [ ] Detalhar fatores de mutação, necessidades, longevidade e comportamentos por espécie.
+- [ ] Implementar mutações, mortalidade e autonomia vegetal.
