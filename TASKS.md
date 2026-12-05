@@ -618,3 +618,14 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Implementar persistência do progresso das etapas concluídas.
 - [ ] Implementar consumo da receita no início e ações por etapa.
 
+## Complementos — retomada e destruição de obras inacabadas
+
+- [x] Definir retomada por botão contextual exibido quando o jogador estiver próximo da obra.
+- [x] Definir representação de obra inacabada com materiais e ferramentas espalhados no local.
+- [x] Definir possibilidade de destruir obra inacabada recuperando parte dos materiais.
+- [ ] Definir distância de interação e apresentação do botão contextual.
+- [ ] Definir quais materiais podem ser recuperados e a quantidade/fração devolvida.
+- [ ] Implementar representação visual de obras interrompidas.
+- [ ] Implementar retomada contextual preservando o progresso.
+- [ ] Implementar destruição de obras inacabadas e devolução parcial de materiais.
+
