@@ -98,7 +98,7 @@ Habilidades planejadas:
 - Registrar criaturas e informações sobre elas.
 - Mostrar rastros e pistas de acontecimentos antigos.
 
-**Decisão de desbloqueio:** as habilidades serão liberadas ao encontrar fragmentos mágicos espalhados pela floresta. Os fragmentos mágicos poderão ser encontrados em locais secretos, deixados por criaturas especiais e descobertos em ruínas antigas. A ordem, quantidade de fragmentos e requisitos específicos ainda serão definidos.
+**Decisão de desbloqueio:** as habilidades serão liberadas ao encontrar fragmentos mágicos espalhados pela floresta. Os fragmentos mágicos poderão ser encontrados em locais secretos, deixados por criaturas especiais e descobertos em ruínas antigas. Os fragmentos terão **tipos diferentes**, e alguns tipos poderão contribuir para desbloquear mais de uma habilidade. Os tipos existentes, suas afinidades, quantidades necessárias e requisitos específicos ainda serão definidos.
 
 ## 11. Plataforma e tecnologia
 
