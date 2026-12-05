@@ -474,3 +474,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que a construção acontece por etapas manuais realizadas pelo jogador.
 - Detalhes das etapas e consumo de materiais permanecem pendentes; nada foi implementado.
 
+## 2026-12-05 — Execução e interrupção da construção
+
+- Definido botão de ação para executar cada etapa manual.
+- Definido que obras podem ser interrompidas e retomadas com o progresso preservado.
+- Definido consumo de todos os materiais no início da construção.
+- Forma de retomada e destruição de obras incompletas ainda pendente; implementação não iniciada.
+
