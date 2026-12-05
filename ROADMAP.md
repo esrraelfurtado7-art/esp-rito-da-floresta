@@ -356,3 +356,11 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Definir requisitos para desbloquear a transformação.
 - [ ] Implementar transformações especiais.
 
+
+
+## Expansão planejada — morte e legado das companheiras
+
+- Definir o ritual que recupera a companheira, sua transformação especial e sua história.
+- Definir sementes e materiais deixados por cada espécie ao morrer.
+- Implementar o legado material e a recuperação ritual.
+- Permitir domesticar outra companheira normalmente após uma morte.
