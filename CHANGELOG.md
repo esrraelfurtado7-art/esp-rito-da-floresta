@@ -288,3 +288,11 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que a companheira poderá perceber as emoções do jogador e reagir a elas.
 - Definido que poderá encontrar recursos, criaturas, segredos e objetos raros durante a exploração.
 - Regras de funcionamento e implementação ainda pendentes.
+
+## 2026-12-05 — Descobertas da planta companheira
+
+- Definidos sinais de descoberta por sons, movimentos e sinais visuais.
+- Definido que locais secretos podem ser descobertos sem aviso imediato e registrados no diário mágico.
+- Definido que itens raros poderão ser trazidos ou apenas indicados, conforme o item.
+- Critérios específicos e implementação ainda pendentes.
+
