@@ -31,3 +31,5 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Inventário definido com acúmulo de itens sem limite individual por tipo; o peso total será o limitador.
 
 - Interface do inventário definida como uma mochila visual com itens organizados dentro dela.
+
+- Abertura da mochila definida: tecla I no PC e botão na tela no celular.
