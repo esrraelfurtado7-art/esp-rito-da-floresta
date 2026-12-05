@@ -317,3 +317,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definida melhoria de resistência por evolução, alimentação especial e mutações.
 - Parâmetros e implementação ainda pendentes.
 
+## 2026-12-05 — Alimentação das plantas companheiras
+
+- Definida alimentação tanto por busca autônoma quanto por oferta do jogador.
+- Definida uma base alimentar compartilhada entre todas as espécies.
+- Definida influência da alimentação na evolução, com melhoria de atributos específicos.
+- Catálogo e regras detalhadas ainda pendentes.
+
