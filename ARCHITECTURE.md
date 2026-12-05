@@ -546,3 +546,14 @@ Para detalhes de baixo impacto, adotar inicialmente:
 - Materiais e ferramentas espalhados identificam visualmente a obra. A interação contextual aparece ao se aproximar.
 Esses padrões podem ser ajustados durante testes, sem bloquear o planejamento por detalhes menores.
 
+## Catálogo inicial de estruturas (planejamento)
+
+Organizar as estruturas por função e liberar sua implementação gradualmente:
+
+- **Básicas:** bancada de trabalho, baú, fogueira e casa.
+- **Exploração:** cercas, portões, pontes, poços, armazenamento externo, altares mágicos e abrigos menores.
+- **Cultivo:** canteiros, composteiras, reservatórios, proteções de plantio e irrigação.
+- **Avançadas:** estações especializadas, fornos, bancadas de alquimia, estruturas mágicas e construções ligadas à história.
+
+A primeira prioridade é entregar um conjunto pequeno de estruturas com funções completas. Evitar criar muitas estruturas decorativas ou sem utilidade antes que os sistemas correspondentes existam. Esta organização é planejamento; não representa implementação atual.
+
