@@ -62,7 +62,8 @@ O inventário será baseado em peso:
 - Ultrapassar a capacidade não bloqueia a coleta: o personagem perde velocidade progressivamente conforme o peso excedente.
 - O cálculo de velocidade deve considerar o peso total e a capacidade, com limite mínimo para evitar que o personagem fique completamente imóvel.
 - O sistema deve permitir adicionar e remover itens e calcular o efeito do peso na movimentação.
-- Capacidade inicial de carga definida: 40 kg. Os pesos individuais dos itens ainda precisam ser definidos.
+- Capacidade inicial de carga definida: 40 kg.
+Inventário: itens acumulam em quantidades sem limite individual por tipo; o limite prático é o peso total carregado. Os pesos individuais dos itens ainda precisam ser definidos.
 
 Itens iniciais planejados: madeira, pedra, folhas de árvores e grama.
 
