@@ -107,3 +107,5 @@ A mochila será aberta pela tecla I no PC e por um botão na tela em dispositivo
 Ao selecionar um item na mochila, a interface exibirá seus detalhes e permitirá usar, dividir a quantidade ou descartar itens.
 
 O descarte de itens exige confirmação do jogador antes de remover qualquer quantidade do inventário.
+
+Os recursos terão qualidades/raridades ligadas às suas características reais no mundo, não atribuídas aleatoriamente apenas por cor. A escala e os efeitos de cada qualidade ainda serão definidos.
