@@ -681,3 +681,20 @@ As quantidades são provisórias e poderão ser ajustadas durante os testes. Fun
 A progressão não poderá criar dependência circular: ferramentas básicas necessárias para construir a bancada deverão estar disponíveis antes dela, por meio de ferramentas iniciais ou fabricação manual. A solução detalhada será definida no sistema de fabricação.
 
 Estas receitas são planejamento e ainda não estão implementadas.
+
+
+## Ferramentas básicas iniciais
+
+Decisão definida:
+- Antes de construir a bancada, o jogador poderá fabricar manualmente ferramentas improvisadas, sem estação.
+- Galhos/pequenos pedaços de madeira e pedras soltas poderão ser recolhidos diretamente do chão; folhas e grama também poderão ser coletadas sem ferramenta.
+- A machadinha improvisada permitirá obter madeira de árvores.
+- A picareta improvisada permitirá extrair pedra de depósitos rochosos.
+- Receita da machadinha improvisada: 3 madeiras, 2 pedras e 2 gramas.
+- Receita da picareta improvisada: 3 madeiras, 3 pedras e 2 gramas.
+- As ferramentas terão durabilidade e poderão quebrar; valores de durabilidade serão definidos no balanceamento.
+- A bancada continuará necessária para fabricar ferramentas melhores e equipamentos avançados.
+
+Pendências:
+- Definir durabilidade, velocidade de coleta e rendimento por ferramenta.
+- Implementar coleta manual, fabricação improvisada e uso das ferramentas.
