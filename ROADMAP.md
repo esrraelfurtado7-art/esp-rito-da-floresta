@@ -68,3 +68,7 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Criar interface do altar que liste fragmentos compatíveis disponíveis no inventário.
 - [ ] Configurar quais altares terão criaturas guardiãs e quais ficarão desprotegidos.
 - [ ] Implementar interrupção de ritual com perda dos recursos já oferecidos, após definir o momento de consumo.
+
+- [ ] Implementar guardiões com comportamentos agressivos e neutros.
+- [ ] Implementar combate, furtividade e formas de acalmar guardiões.
+- [ ] Configurar custos de recursos naturais por tipo de fragmento usado no ritual.
