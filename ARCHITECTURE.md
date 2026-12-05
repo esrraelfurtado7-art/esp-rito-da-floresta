@@ -267,3 +267,13 @@ O código deverá tratar dados ausentes ou inválidos sem travar o jogo. Não ar
 - A reprodução deverá ser configurada por espécie vegetal, permitindo métodos diferentes em vez de presumir que todas as plantas adultas geram sementes.
 - Manter estágios, requisitos, fertilizantes e métodos reprodutivos em dados por espécie/tipo para facilitar expansão.
 - Durações, transições, efeitos, receitas e regras de reprodução ainda serão definidos. Nada disso está implementado.
+
+
+## Saúde das plantas e clima (planejamento)
+
+- Cada espécie vegetal deverá poder definir vulnerabilidades, doenças, pragas e infecções ambientais.
+- O estado de saúde da planta deverá considerar condições do ambiente e eventos climáticos: chuva, seca, frio, calor, tempestades, geadas e secas prolongadas.
+- O sistema de tratamento deverá relacionar problemas específicos a tratamentos adequados, em vez de usar uma cura universal.
+- Plantas em estado crítico poderão ser recuperadas por tratamento correto; definir limites e condições por espécie/problema.
+- Manter doenças, vulnerabilidades, tratamentos e tolerâncias climáticas como dados configuráveis.
+- Frequências, efeitos, receitas/obtenção dos tratamentos e regras de recuperação ainda serão definidos. Nada disso está implementado.
