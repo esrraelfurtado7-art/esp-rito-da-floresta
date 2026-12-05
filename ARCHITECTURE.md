@@ -344,3 +344,11 @@ A comunicação entre jogador e companheira deverá combinar gestos, sons e sina
 - A lógica de descoberta, inventário, diário e apresentação deverá permanecer desacoplada para permitir regras específicas por espécie e categoria de item.
 - Critérios, limites, frequência e implementação ainda pendentes.
 
+## Exploração autônoma da companheira (planejamento)
+
+- A exploração deverá ter alcance limitado em relação ao jogador, com retorno automático como comportamento esperado.
+- Quando o jogador estiver em outra região, a companheira poderá gerar descobertas por simulação simplificada, sem exigir atualização individual contínua.
+- O estado da companheira deverá contemplar possíveis incidentes: perdida, presa ou ferida, com fluxo de recuperação/resgate.
+- A implementação deverá integrar-se à simulação híbrida do mundo e preservar desempenho em dispositivos móveis.
+- Distâncias, intervalos, probabilidades, estados e procedimentos de resgate ainda pendentes.
+
