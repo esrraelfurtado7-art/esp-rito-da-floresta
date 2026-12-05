@@ -157,3 +157,10 @@ O código deverá tratar dados ausentes ou inválidos sem travar o jogo. Não ar
 - Guardiões errantes devem ter um limite configurável de perseguição; ao atingir o limite, deixam de perseguir e retornam ao comportamento definido.
 - Recompensas são configuradas por criatura e podem incluir materiais naturais, fragmentos mágicos ou itens exclusivos.
 - Durante a noite, todos os guardiões ficam mais perigosos. O ajuste pode envolver atributos ou comportamento, mas valores e mudanças específicas ainda precisam ser definidos.
+
+
+## Percepção e comportamento territorial dos guardiões
+
+- Usar sinais sonoros/ambientais para indicar a proximidade de guardiões ao jogador.
+- Cada guardião terá um território associado, mas sua lógica poderá permitir que se afaste dele.
+- A reação ao detectar o jogador será definida pela personalidade/configuração individual do guardião, podendo variar entre criaturas.
