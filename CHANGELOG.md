@@ -169,3 +169,11 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que o jogador poderá remover e transportar matéria orgânica para melhorar o solo e cultivar plantas.
 - Tipos de matéria orgânica, condições do solo e parâmetros de cultivo ainda serão detalhados.
 - Nenhum desses sistemas foi implementado nesta etapa.
+## 2026-12-05 — Planejamento de cultivo
+
+- Definido que sementes poderão ser encontradas na exploração, compradas de NPCs e obtidas a partir de plantas cultivadas.
+- Definido que será possível cultivar em qualquer local onde o solo seja adequado.
+- Definido que o crescimento dependerá de água, nutrientes, clima, estação e características específicas de cada planta.
+- Espécies, requisitos, tempos e parâmetros de cultivo ainda serão detalhados.
+- Nenhum sistema de sementes ou cultivo foi implementado nesta etapa.
+
