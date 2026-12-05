@@ -6,6 +6,12 @@
   const positionLabel = document.getElementById("position");
   const joystick = document.getElementById("joystick");
   const knob = document.getElementById("joystick-knob");
+  const actionButton = document.getElementById("action-button");
+  const craftButton = document.getElementById("craft-button");
+  const inventoryPanel = document.getElementById("inventory-panel");
+  const inventoryText = document.getElementById("inventory-text");
+  const craftPanel = document.getElementById("craft-panel");
+  const messageLabel = document.getElementById("game-message");
 
   // Resolução lógica fixa: o navegador amplia o Canvas sem borrar os pixels.
   const VIEW_W = 480;
@@ -50,6 +56,16 @@
   const random = randomFrom(1705);
   const trees = [];
   const grassDetails = [];
+  const rocks = [];
+  const pickups = [];
+  const inventory = { wood: 0, stone: 0, leaves: 0, grass: 0 };
+  const tools = {
+    hatchet: { name: "Machadinha improvisada", durability: 20, maxDurability: 20 },
+    pickaxe: { name: "Picareta improvisada", durability: 20, maxDurability: 20 }
+  };
+  let messageTimer = 0;
+  let currentTarget = null;
+  const itemNames = { wood: "Madeira", stone: "Pedra", leaves: "Folhas", grass: "Grama" };
 
   for (let y = 0; y < MAP_H; y++) {
     for (let x = 0; x < MAP_W; x++) {
@@ -67,6 +83,23 @@
         });
       }
     }
+  }
+
+  // Recursos de chão: podem ser recolhidos sem ferramentas.
+  for (let i = 0; i < 180; i++) {
+    const x = 24 + random() * (WORLD_W - 48);
+    const y = 24 + random() * (WORLD_H - 48);
+    if (Math.hypot(x - player.x, y - player.y) < 48) continue;
+    const roll = random();
+    const type = roll < 0.25 ? "wood" : roll < 0.5 ? "stone" : roll < 0.75 ? "leaves" : "grass";
+    pickups.push({ x, y, type, amount: type === "wood" || type === "stone" ? 1 : 2, active: true });
+  }
+
+  for (let i = 0; i < 55; i++) {
+    const x = 24 + random() * (WORLD_W - 48);
+    const y = 24 + random() * (WORLD_H - 48);
+    if (Math.hypot(x - player.x, y - player.y) < 70) continue;
+    rocks.push({ x, y, active: true });
   }
 
   function drawWorld() {
@@ -91,6 +124,38 @@
           detail.x > camera.x + VIEW_W || detail.y > camera.y + VIEW_H) continue;
       ctx.fillStyle = ["#719653", "#426c3b", "#83a65b"][detail.shade];
       ctx.fillRect(Math.floor(detail.x - camera.x), Math.floor(detail.y - camera.y), 2, 2);
+    }
+
+    // Recursos recolhíveis no chão.
+    for (const node of pickups) {
+      if (!node.active) continue;
+      const sx = Math.floor(node.x - camera.x);
+      const sy = Math.floor(node.y - camera.y);
+      if (sx < -8 || sy < -8 || sx > VIEW_W + 8 || sy > VIEW_H + 8) continue;
+      if (node.type === "wood") {
+        ctx.fillStyle = "#8b6840"; ctx.fillRect(sx - 3, sy - 1, 7, 3);
+        ctx.fillStyle = "#c39a5d"; ctx.fillRect(sx - 2, sy - 2, 4, 1);
+      } else if (node.type === "stone") {
+        ctx.fillStyle = "#8b9184"; ctx.fillRect(sx - 3, sy - 2, 6, 5);
+        ctx.fillStyle = "#c1c6b8"; ctx.fillRect(sx - 2, sy - 2, 3, 2);
+      } else if (node.type === "leaves") {
+        ctx.fillStyle = "#a0b75b"; ctx.fillRect(sx - 3, sy - 2, 6, 4);
+        ctx.fillStyle = "#d1d987"; ctx.fillRect(sx - 1, sy - 2, 2, 2);
+      } else {
+        ctx.fillStyle = "#9bb85a"; ctx.fillRect(sx - 2, sy - 3, 2, 6);
+        ctx.fillRect(sx + 1, sy - 2, 2, 5);
+      }
+    }
+
+    for (const rock of rocks) {
+      if (!rock.active) continue;
+      const sx = Math.floor(rock.x - camera.x);
+      const sy = Math.floor(rock.y - camera.y);
+      if (sx < -10 || sy < -10 || sx > VIEW_W + 10 || sy > VIEW_H + 10) continue;
+      ctx.fillStyle = "#777f78";
+      ctx.fillRect(sx - 6, sy - 4, 12, 8);
+      ctx.fillStyle = "#aeb7a9";
+      ctx.fillRect(sx - 3, sy - 4, 5, 3);
     }
 
     // Árvores desenhadas antes do personagem: o personagem pode passar visualmente à frente.
@@ -175,6 +240,94 @@
     updateCamera();
     positionLabel.textContent =
       Math.floor(player.x / TILE) + ", " + Math.floor(player.y / TILE);
+    updateNearbyTarget();
+    if (messageTimer > 0) {
+      messageTimer -= delta;
+      if (messageTimer <= 0) messageLabel.textContent = "";
+    }
+  }
+
+  function showMessage(message) {
+    messageLabel.textContent = message;
+    messageTimer = 2.5;
+  }
+
+  function updateInventoryUI() {
+    const lines = Object.keys(itemNames).map(key => itemNames[key] + ": " + inventory[key]);
+    lines.push("Machadinha: " + (tools.hatchet ? tools.hatchet.durability + "/" + tools.hatchet.maxDurability : "não fabricada"));
+    lines.push("Picareta: " + (tools.pickaxe ? tools.pickaxe.durability + "/" + tools.pickaxe.maxDurability : "não fabricada"));
+    inventoryText.textContent = lines.join("\\n");
+  }
+
+  function updateNearbyTarget() {
+    let best = null;
+    let bestDistance = 30;
+    const candidates = [];
+    for (const node of pickups) if (node.active) candidates.push({ kind: "pickup", node });
+    for (const tree of trees) candidates.push({ kind: "tree", node: tree });
+    for (const rock of rocks) if (rock.active) candidates.push({ kind: "rock", node: rock });
+    for (const candidate of candidates) {
+      const distance = Math.hypot(candidate.node.x - player.x, candidate.node.y - player.y);
+      if (distance < bestDistance) { bestDistance = distance; best = candidate; }
+    }
+    currentTarget = best;
+    actionButton.disabled = !best;
+    if (!best) actionButton.textContent = "Nada por perto";
+    else if (best.kind === "tree") actionButton.textContent = tools.hatchet ? "Cortar árvore" : "Precisa de machadinha";
+    else if (best.kind === "rock") actionButton.textContent = tools.pickaxe ? "Quebrar rocha" : "Precisa de picareta";
+    else actionButton.textContent = "Coletar " + itemNames[best.node.type];
+  }
+
+  function interact() {
+    if (!currentTarget) return;
+    const { kind, node } = currentTarget;
+    if (kind === "pickup") {
+      inventory[node.type] += node.amount;
+      node.active = false;
+      showMessage("+" + node.amount + " " + itemNames[node.type]);
+    } else if (kind === "tree") {
+      if (!tools.hatchet) { showMessage("Você precisa fabricar uma machadinha."); return; }
+      inventory.wood += 6;
+      damageTool("hatchet");
+      trees.splice(trees.indexOf(node), 1);
+      showMessage("+6 Madeira");
+    } else if (kind === "rock") {
+      if (!tools.pickaxe) { showMessage("Você precisa fabricar uma picareta."); return; }
+      inventory.stone += 4;
+      damageTool("pickaxe");
+      node.active = false;
+      showMessage("+4 Pedra");
+    }
+    updateInventoryUI();
+    updateNearbyTarget();
+  }
+
+  function damageTool(id) {
+    const tool = tools[id];
+    if (!tool) return;
+    tool.durability -= 1;
+    if (tool.durability <= 0) {
+      tools[id] = null;
+      showMessage((id === "hatchet" ? "Machadinha" : "Picareta") + " quebrou!");
+    }
+  }
+
+  function craftTool(id) {
+    const recipe = id === "hatchet"
+      ? { wood: 3, stone: 2, grass: 2 }
+      : { wood: 3, stone: 3, grass: 2 };
+    const name = id === "hatchet" ? "Machadinha" : "Picareta";
+    if (tools[id]) { showMessage(name + " já está fabricada."); return; }
+    const missing = Object.keys(recipe).filter(key => inventory[key] < recipe[key]);
+    if (missing.length) {
+      showMessage("Faltam materiais: " + missing.map(key => itemNames[key]).join(", "));
+      return;
+    }
+    for (const key of Object.keys(recipe)) inventory[key] -= recipe[key];
+    tools[id] = { name: name + " improvisada", durability: 20, maxDurability: 20 };
+    updateInventoryUI();
+    showMessage(name + " fabricada!");
+    craftPanel.hidden = true;
   }
 
   function render() {
@@ -237,6 +390,9 @@
 
   window.addEventListener("keydown", (event) => {
     const key = event.key.length === 1 ? event.key.toLowerCase() : event.key;
+    if (key === "e") interact();
+    if (key === "i") inventoryPanel.hidden = !inventoryPanel.hidden;
+    if (key === "c") craftPanel.hidden = !craftPanel.hidden;
     if (["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", " "].includes(key)) {
       event.preventDefault();
     }
@@ -253,8 +409,18 @@
     resetJoystick();
   });
 
+  actionButton.addEventListener("click", interact);
+  craftButton.addEventListener("click", () => { craftPanel.hidden = !craftPanel.hidden; });
+  document.getElementById("craft-hatchet").addEventListener("click", () => craftTool("hatchet"));
+  document.getElementById("craft-pickaxe").addEventListener("click", () => craftTool("pickaxe"));
+  document.getElementById("inventory-button").addEventListener("click", () => {
+    inventoryPanel.hidden = !inventoryPanel.hidden;
+  });
+  document.getElementById("close-inventory").addEventListener("click", () => { inventoryPanel.hidden = true; });
+  document.getElementById("close-craft").addEventListener("click", () => { craftPanel.hidden = true; });
   window.addEventListener("resize", resizeCanvas);
 
+  updateInventoryUI();
   resizeCanvas();
   updateCamera();
   requestAnimationFrame(frame);
