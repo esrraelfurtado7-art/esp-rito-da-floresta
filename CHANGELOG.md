@@ -43,3 +43,5 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que recursos de qualidade superior poderão pesar menos por unidade; pesos específicos ainda serão planejados.
 
 - Definido que a qualidade não altera a quantidade obtida por coleta; influencia peso e propriedades do recurso.
+
+- Definido que recursos superiores aparecerão em regiões especiais e também poderão surgir espalhados pelo mapa comum.
