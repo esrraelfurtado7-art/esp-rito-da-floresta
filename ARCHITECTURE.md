@@ -460,3 +460,10 @@ A comunicação entre jogador e companheira deverá combinar gestos, sons e sina
 - Materiais raros poderão vir de exploração, criaturas especiais, missões e locais secretos.
 - Dimensões válidas, custos conforme tamanho, ferramentas e materiais da base ainda pendentes.
 - Não implementado.
+
+## Regras de tamanho, movimentação e aparência do altar (planejamento)
+
+- O tamanho selecionado pelo jogador afeta somente a aparência do altar.
+- Altar construído não pode ser movido; para reposicioná-lo, deve ser destruído e reconstruído em outro local.
+- A base utiliza aparência padrão, sem opções de personalização.
+- Não implementar efeitos de gameplay vinculados ao tamanho. Sistema ainda não implementado.
