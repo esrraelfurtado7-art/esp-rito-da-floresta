@@ -501,3 +501,9 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definida a prioridade de implementar poucas estruturas funcionais primeiro e expandir gradualmente.
 - Registro de planejamento; nenhuma estrutura nova foi implementada nesta atualização.
 
+## 2026-12-05 — Receitas iniciais das estruturas básicas
+
+- Definidas receitas-base provisórias para bancada de trabalho, baú, fogueira e casa.
+- Definidas as funções principais das quatro estruturas prioritárias.
+- Registrada a necessidade de evitar dependência circular: ferramentas básicas para construir a bancada devem existir antes dela.
+- Quantidades sujeitas a balanceamento; nenhuma receita ou estrutura foi implementada nesta atualização.
