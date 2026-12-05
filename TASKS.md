@@ -238,8 +238,24 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [x] Definir doenças naturais, pragas e infecções ambientais.
 - [x] Definir impactos de chuva, seca, frio, calor e eventos climáticos extremos.
 - [x] Definir tratamentos específicos e possibilidade de recuperar plantas em estado crítico.
+- [x] Definir preparação do solo com enxada e remoção de ervas daninhas.
+- [x] Definir cercas e proteções construíveis.
+- [x] Definir danos às plantações causados por animais.
 - [ ] Definir doenças, pragas e vulnerabilidades por espécie.
 - [ ] Definir efeitos de cada condição climática e evento extremo.
 - [ ] Definir tratamentos, formas de obtenção/fabricação e problemas que resolvem.
 - [ ] Definir limites e condições para recuperar plantas quase mortas.
 - [ ] Implementar saúde vegetal, doenças, pragas, clima e tratamentos.
+
+
+## Preparação do solo, cercas e proteção das plantações
+
+- [x] Definir preparação do terreno com enxada e remoção de ervas daninhas.
+- [x] Definir construção de diferentes cercas e proteções.
+- [x] Definir danos causados por animais: alimentação, pisoteio e destruição.
+- [ ] Definir ferramentas e materiais para preparar o solo.
+- [ ] Definir tipos, custos, resistência e eficácia das cercas.
+- [ ] Definir quais espécies animais causam cada tipo de dano e em quais condições.
+- [ ] Implementar preparação do solo e remoção de ervas daninhas.
+- [ ] Implementar construção e funcionamento das proteções.
+- [ ] Implementar interação de animais com plantações.
