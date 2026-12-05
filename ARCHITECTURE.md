@@ -308,3 +308,6 @@ O código deverá tratar dados ausentes ou inválidos sem travar o jogo. Não ar
 ## Catálogo botânico e descoberta de espécies (planejamento)
 
 O sistema de plantas deverá permitir descoberta por exploração, compra de sementes com NPCs, missões, cruzamentos e locais secretos. A definição de espécie deverá comportar habitats e biomas exclusivos, requisitos ambientais, propriedades, raridade e utilidades. O diário mágico deverá manter um catálogo botânico com nome, imagem, utilidades, propriedades, habitat, raridade e descobertas. Manter os dados de cada espécie separados da lógica de crescimento e da interface para permitir expansão gradual para 50 ou mais espécies. Nada disso está implementado ainda.
+## Estudo progressivo do catálogo botânico (planejamento)
+
+O registro de uma planta no diário mágico exige interação e observação, não apenas encontrá-la. As informações da espécie serão reveladas gradualmente conforme o jogador a estuda. Para espécies já descobertas, o diário poderá indicar bioma, condições ambientais necessárias e pistas de localização. Projetar o registro para armazenar progresso de estudo por espécie e separar esse progresso das regras de descoberta e da apresentação da interface. Requisitos e etapas detalhadas ainda serão definidos; sistema não implementado.
