@@ -43,3 +43,6 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [x] Definir ações dos itens na mochila: ver detalhes, usar, dividir e descartar.
 
 - [x] Definir confirmação antes de descartar itens da mochila.
+
+- [x] Definir raridade/qualidade dos recursos com base em características reais, não em cores aleatórias.
+- [ ] Definir níveis de qualidade e seus efeitos nos recursos.
