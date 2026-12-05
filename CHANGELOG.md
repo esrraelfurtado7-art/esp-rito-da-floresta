@@ -110,3 +110,9 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - A proximidade dos guardiões será indicada por sons e ruídos da floresta.
 - Guardiões terão territórios próprios, mas poderão sair deles.
 - A reação ao detectar o jogador dependerá da personalidade de cada criatura.
+
+## 2026-12-05 — Rotina e descoberta dos guardiões
+
+- Definido que guardiões não dormem e permanecem ativos.
+- O diário mágico poderá registrar informações observando criaturas à distância ou encontrando rastros e vestígios.
+- Algumas espécies de guardiões serão exclusivas de regiões específicas da floresta.
