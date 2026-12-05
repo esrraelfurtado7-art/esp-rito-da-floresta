@@ -85,3 +85,6 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [x] Definir missões principais ligadas à história e tarefas secundárias renováveis.
 - [ ] Definir frequência e regras de renovação das tarefas secundárias.
 - [ ] Planejar objetivos, recompensas e progressão das missões principais.
+
+- [x] Definir três meios de interação com missões: NPCs, quadro de missões na casa e diário mágico.
+- [ ] Especificar regras de oferta, aceitação e atualização das missões no diário.
