@@ -244,6 +244,9 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [x] Definir colheita automática por interação.
 - [x] Definir ciclos de produção específicos por espécie.
 - [x] Definir fatores que influenciam a qualidade dos cultivos.
+- [x] Definir meta de 50 ou mais espécies vegetais, adicionadas gradualmente.
+- [x] Definir utilidades variadas para as plantas.
+- [x] Definir cruzamento de espécies compatíveis para criar variedades raras.
 - [ ] Definir doenças, pragas e vulnerabilidades por espécie.
 - [ ] Definir efeitos de cada condição climática e evento extremo.
 - [ ] Definir tratamentos, formas de obtenção/fabricação e problemas que resolvem.
@@ -275,3 +278,15 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Implementar interação e colheita das plantas.
 - [ ] Implementar ciclos de produção específicos por espécie.
 - [ ] Implementar cálculo de qualidade dos cultivos.
+
+
+## Diversidade e melhoramento vegetal
+
+- [x] Definir meta de 50 ou mais espécies vegetais adicionadas gradualmente.
+- [x] Definir múltiplas utilidades para as plantas: crafting, alimentos, construção, poções, decoração e efeitos especiais.
+- [x] Definir cruzamento entre espécies compatíveis para gerar variedades, inclusive raras.
+- [ ] Planejar catálogo inicial de espécies e suas utilidades.
+- [ ] Definir compatibilidade, hereditariedade e condições de cruzamento.
+- [ ] Definir resultados, raridade e desbloqueio das variedades híbridas.
+- [ ] Implementar catálogo de espécies com dados configuráveis.
+- [ ] Implementar sistema de cruzamento e criação de variedades.
