@@ -70,3 +70,7 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Implementar estrutura de missões principais e progressão narrativa.
 - [ ] Implementar tarefas secundárias renováveis.
 - [ ] Definir intervalo e condições de renovação das tarefas.
+
+- [ ] Implementar interação de NPCs que oferecem missões.
+- [ ] Implementar quadro de missões na casa.
+- [ ] Implementar diário mágico para registrar e acompanhar missões e acontecimentos.
