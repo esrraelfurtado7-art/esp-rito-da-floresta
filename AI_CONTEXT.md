@@ -563,3 +563,12 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - O jogador poderá construir outras estruturas além do altar, incluindo casas, pontes, cercas e estações de trabalho.
 - Regras, materiais, receitas, ferramentas e etapas de construção de cada estrutura ainda serão definidos.
 - Estes sistemas são planejamento e ainda não foram implementados.
+
+
+## Reparo de ferramentas e permanência das construções (planejamento)
+
+- Ferramentas poderão ser reparadas manualmente ou em uma estação, dependendo do tipo.
+- Quando uma ferramenta quebrar, ficará inutilizada, mas poderá ser reconstruída usando parte dos materiais necessários para fabricar uma nova.
+- Construções serão permanentes: não terão desgaste nem precisarão de manutenção. Só deixarão de existir se o jogador decidir destruí-las.
+- Receitas de reparo/reconstrução e regras específicas por ferramenta ainda serão definidas.
+- Estas regras são planejamento e ainda não foram implementadas.
