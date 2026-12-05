@@ -258,3 +258,9 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que algumas plantas domesticadas poderão acompanhar o jogador e ajudar ou protegê-lo.
 - Definido que plantas domesticadas poderão evoluir, desenvolver características novas e sofrer mutações.
 - Regras específicas por espécie ainda serão planejadas; mecânicas não implementadas.
+## 2026-12-05 — Mutações e plantas companheiras
+
+- Definido que mutações serão influenciadas pelo ambiente, clima e solo.
+- Definido que plantas companheiras podem morrer por perigos externos, doenças, falta de cuidados ou envelhecimento.
+- Definido que plantas companheiras agirão autonomamente, sem comandos diretos do jogador.
+- Critérios por espécie e implementação ainda pendentes.
