@@ -506,3 +506,11 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - [ ] Definir causas e regras de destruição e custo de reconstrução.
 - [ ] Implementar construção, destruição e reconstrução do altar.
 - Estas regras são planejamento; não estão implementadas.
+
+## Proteção e uso do altar construído pelo jogador (planejamento)
+
+- O jogador poderá construir cercas e barreiras físicas ao redor do altar para protegê-lo.
+- Criaturas não poderão atacar nem destruir o altar.
+- Apenas o jogador poderá utilizar o altar; NPCs e criaturas não poderão realizar rituais nele.
+- Tipos de barreiras, materiais, custos e requisitos de construção ainda serão definidos.
+- Estas regras são planejamento; proteção e uso do altar ainda não foram implementados.
