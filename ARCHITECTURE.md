@@ -323,3 +323,6 @@ A domesticação deverá considerar cuidados contínuos durante um período. O c
 ## Mutações e plantas companheiras autônomas (planejamento)
 
 As mutações deverão ser determinadas por fatores ambientais, incluindo clima e condições do solo. Plantas companheiras terão comportamento autônomo, sem sistema de comandos diretos do jogador. Sua sobrevivência deverá considerar ameaças externas, doenças, cuidados recebidos e envelhecimento. Regras e parâmetros serão configuráveis por espécie; critérios concretos e implementação permanecem pendentes.
+## Funções e comportamento de plantas companheiras (planejamento)
+
+Cada espécie companheira deverá possuir funções características, com possibilidade de compartilhar algumas habilidades com outras espécies. Reações a situações perigosas dependerão tanto da espécie quanto da personalidade individual. O jogador poderá manter apenas uma companheira ativa por vez. A arquitetura deverá permitir definir capacidades e respostas individualmente por espécie e personalidade. Regras de troca e detalhes das habilidades permanecem pendentes; sistema não implementado.
