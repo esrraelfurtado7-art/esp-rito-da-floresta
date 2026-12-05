@@ -388,3 +388,10 @@ A comunicação entre jogador e companheira deverá combinar gestos, sons e sina
 - O sistema de culinária/alimentos especiais deverá usar receitas e ingredientes, incluindo ingredientes raros, para produzir efeitos especiais.
 - Catálogo de preferências, linguagem visual/sonora, receitas e efeitos ainda pendentes.
 
+## Vínculo entre jogador e plantas companheiras (planejamento)
+
+- O vínculo deverá considerar múltiplas interações positivas: alimentação regular, brincadeiras, cuidados e exploração conjunta.
+- A seleção de alimentos deverá respeitar preferências da espécie e do indivíduo, permitindo recusa de alimentos indesejados.
+- A negligência poderá reduzir o vínculo gradualmente.
+- Eventos, pesos das interações, limites, taxas e efeitos de vínculo ainda pendentes.
+
