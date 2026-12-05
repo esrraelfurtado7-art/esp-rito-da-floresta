@@ -187,3 +187,10 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Implementar estados do solo que influenciam vegetação.
 - [ ] Implementar coleta e transporte de matéria orgânica.
 - [ ] Implementar melhoria do solo e cultivo de plantas com requisitos específicos.
+## Complementos planejados — descoberta e catálogo botânico
+
+- [x] Definir descoberta de espécies por exploração, NPCs, missões, cruzamentos e locais secretos.
+- [x] Definir espécies exclusivas de biomas e regiões com condições ambientais específicas.
+- [x] Definir catálogo botânico completo no diário mágico.
+- [ ] Definir espécies, habitats, propriedades e regras de descoberta.
+- [ ] Implementar registro e consulta de plantas no diário mágico.
