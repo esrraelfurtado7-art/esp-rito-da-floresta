@@ -327,3 +327,10 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - O diário mágico terá um catálogo botânico completo, registrando nome, imagem, utilidades, propriedades, habitat, raridade e descobertas.
 - Regras de descoberta, espécies, biomas, propriedades e dados exibidos por espécie ainda serão detalhados.
 - Estas decisões são planejamento; descoberta e catalogação botânica ainda não foram implementadas.
+## 31. Estudo e informações do catálogo botânico (planejamento)
+
+- Para registrar uma planta no diário mágico, o jogador deverá interagir com ela e observá-la; apenas encontrá-la não basta.
+- As informações sobre cada espécie serão reveladas gradualmente conforme o jogador a estuda.
+- O diário poderá indicar onde encontrar espécies já descobertas, mostrando bioma, condições necessárias e pistas de localização.
+- Duração e requisitos do estudo, etapas de revelação e precisão das pistas ainda serão definidos.
+- Estas decisões são planejamento; estudo e catálogo botânico ainda não foram implementados.
