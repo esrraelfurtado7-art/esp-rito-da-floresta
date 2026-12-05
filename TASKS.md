@@ -329,3 +329,9 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir doenças, envelhecimento e necessidades de cuidado das plantas companheiras.
 - [ ] Definir comportamento autônomo, defesa e reações das plantas companheiras.
 - [ ] Implementar mutações ambientais, mortalidade e comportamento autônomo.
+## Funções e comportamento de plantas companheiras
+
+- [ ] Definir funções exclusivas e habilidades compartilhadas entre espécies companheiras.
+- [ ] Definir personalidades e reações individuais ao perigo.
+- [ ] Definir como trocar a única planta companheira ativa.
+- [ ] Implementar companheira única, habilidades e comportamento contextual.
