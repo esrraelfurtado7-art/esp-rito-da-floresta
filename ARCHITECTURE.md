@@ -519,3 +519,7 @@ A validação do local será visual e obrigatória: quando a posição ou orient
 
 Os botões de rotação aplicarão incrementos de 90 graus por toque. O modo de construção terá um botão próprio para cancelar o posicionamento. Para confirmar, o jogador deverá acionar um botão explícito identificado como "Construir"; esse botão permanecerá bloqueado enquanto a prévia estiver em uma posição inválida. Ainda não implementado.
 
+### Ajustes da prévia e consumo de materiais (planejamento)
+
+Durante o modo de construção, o jogador poderá reposicionar a prévia tocando em outro ponto do mapa, mantendo o modo ativo. A visualização exibirá somente o contorno da estrutura, sem uma área adicional de ocupação. Na confirmação, os materiais exigidos pela receita serão retirados automaticamente da mochila do jogador. A validação deverá verificar tanto o posicionamento quanto a disponibilidade dos materiais antes de permitir a construção. Ainda não implementado.
+
