@@ -97,3 +97,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Acalmar um guardião permite usar o altar que ele protege.
 - Guardiões terão características próprias, sem níveis universais de dificuldade.
 - Alguns guardiões protegem altares e outros vagam pela floresta.
+
+## 2026-12-05 — Perseguição, recompensas e perigo noturno dos guardiões
+
+- Guardiões errantes poderão perseguir o jogador até uma distância limitada.
+- Recompensas variam conforme a criatura e podem incluir materiais naturais, fragmentos mágicos ou itens exclusivos.
+- Todos os guardiões ficam mais perigosos durante a noite.
+- Parâmetros individuais de perseguição, recompensas e alterações noturnas ainda pendentes.
