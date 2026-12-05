@@ -159,6 +159,10 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [x] Definir irrigação manual inicial e sistemas desbloqueáveis posteriormente.
 - [x] Definir produção por plantas adultas, necessidade de cuidados e possibilidade de morte.
 - [ ] Definir parâmetros de água, poços, irrigação, cuidados e produção.
+- [x] Definir estágios vegetais de semente a velha.
+- [x] Definir fertilização com matéria orgânica e fertilizantes especiais.
+- [x] Definir reprodução específica por espécie vegetal.
+- [ ] Definir durações, transições, efeitos dos fertilizantes e métodos reprodutivos.
 
 - [ ] Definir categorias e propriedades da matéria orgânica.
 - [ ] Definir fertilidade do solo e condições exigidas por cada espécie vegetal.
