@@ -475,3 +475,10 @@ A comunicação entre jogador e companheira deverá combinar gestos, sons e sina
 - Pode ser interrompida e retomada; materiais já colocados ficam expostos e sujeitos a perda.
 - Detalhes de ferramentas, etapas, duração, retomada e condições de perda permanecem pendentes.
 - Sistema ainda não implementado.
+
+## Ferramentas e proteção da construção do altar (planejamento)
+
+- Ferramentas específicas serão fabricadas em diferentes estações de trabalho, de acordo com a ferramenta.
+- Materiais deixados em uma construção interrompida ficam expostos a criaturas e ao clima, podendo ser perdidos.
+- Não haverá estruturas temporárias de proteção para construções inacabadas.
+- Receitas, estações exigidas e regras de dano/perda ainda pendentes. Sistema não implementado.
