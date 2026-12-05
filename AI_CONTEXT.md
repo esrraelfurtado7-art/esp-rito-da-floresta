@@ -610,3 +610,12 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - As etapas específicas e os materiais consumidos em cada etapa ainda serão definidos.
 - Estas regras ainda não foram implementadas.
 
+## Execução e interrupção da construção — decisões (planejamento)
+
+- Cada etapa manual será executada tocando em um botão de ação.
+- O jogador poderá interromper uma construção e retomá-la depois.
+- Todos os materiais necessários serão consumidos no início da construção, quando ela for iniciada.
+- Como a construção pode ser retomada, o progresso das etapas concluídas deverá ser preservado após a interrupção.
+- Ainda falta definir como o jogador retoma uma obra, como ela aparece no mundo e o que acontece se o jogador destruir uma obra inacabada.
+- Estas regras ainda não foram implementadas.
+
