@@ -629,3 +629,10 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Implementar retomada contextual preservando o progresso.
 - [ ] Implementar destruição de obras inacabadas e devolução parcial de materiais.
 
+## Padrões provisórios — obras interrompidas
+
+- [x] Adotar recuperação de materiais proporcional ao progresso, com fórmula a definir na implementação.
+- [x] Definir ferramentas como recuperáveis no local, com reparo quando danificadas.
+- [x] Definir identificação visual por materiais/ferramentas e botão contextual por proximidade.
+- [ ] Definir fórmula final de recuperação durante o balanceamento da construção.
+
