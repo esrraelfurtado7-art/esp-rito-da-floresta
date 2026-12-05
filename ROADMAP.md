@@ -45,3 +45,5 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - Sistemas de missões obrigatórias.
 
 - [ ] Implementar ciclo de dia e noite com dia de 12 minutos reais.
+
+- [ ] Implementar transição visual gradual de dia/noite, com mudanças de iluminação, cores e ambiente.
