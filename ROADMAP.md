@@ -64,3 +64,7 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Criar animação curta dos rituais com partículas e efeitos mágicos.
 - [ ] Definir as etapas e condições para concluir os rituais nos altares.
 - [ ] Definir quantidade necessária e condições específicas de desbloqueio.
+
+- [ ] Criar interface do altar que liste fragmentos compatíveis disponíveis no inventário.
+- [ ] Configurar quais altares terão criaturas guardiãs e quais ficarão desprotegidos.
+- [ ] Implementar interrupção de ritual com perda dos recursos já oferecidos, após definir o momento de consumo.
