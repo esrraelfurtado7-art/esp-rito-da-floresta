@@ -193,3 +193,11 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Durações, receitas, efeitos e métodos individuais ainda serão detalhados.
 - Nenhum desses sistemas foi implementado nesta etapa.
 
+## 2026-12-05 — Saúde das plantas e clima
+
+- Definido que plantas podem sofrer doenças naturais, pragas e infecções ambientais.
+- Definido que chuva, seca, frio, calor, tempestades, geadas e secas prolongadas podem afetar o cultivo.
+- Definidos tratamentos específicos para cada problema e a possibilidade de recuperar plantas em estado crítico.
+- Regras por espécie, efeitos climáticos e tratamentos ainda serão detalhados.
+- Sistemas ainda não implementados.
+
