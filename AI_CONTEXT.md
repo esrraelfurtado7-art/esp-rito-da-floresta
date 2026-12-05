@@ -155,3 +155,11 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - O jogador poderá lidar com guardiões de três maneiras: derrotá-los em combate, passar escondido ou encontrar uma forma de acalmá-los.
 - O custo de um ritual varia conforme o fragmento utilizado, em vez de ser fixo para todos os altares.
 - Os custos exatos e as condições para acalmar cada tipo de guardião ainda serão definidos.
+
+
+## 14. Regras adicionais dos guardiões (planejamento)
+
+- Cada guardião terá uma forma própria de ser acalmado; não haverá uma solução universal.
+- Um guardião derrotado não reaparece.
+- Ao tentar passar escondido, o jogador poderá ser percebido se fizer barulho.
+- Regras de ruído, detecção e métodos individuais para acalmar cada guardião ainda serão detalhadas.
