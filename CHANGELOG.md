@@ -390,3 +390,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que criaturas não poderão atacar nem destruir o altar.
 - Definido que apenas o jogador poderá utilizar o altar; NPCs e criaturas não terão acesso aos rituais.
 - Tipos de proteção, materiais, custos e implementação permanecem pendentes.
+
+## 2026-12-05 — Requisitos de construção do altar
+
+- Definida a necessidade de uma área maior, preparada pelo jogador.
+- Definida construção possível em qualquer tipo de terreno, desde que haja espaço adequado e preparação.
+- Definida receita que combina materiais básicos e raros.
+- Dimensões, etapas e quantidades de materiais ainda pendentes.
