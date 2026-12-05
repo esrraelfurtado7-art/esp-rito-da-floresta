@@ -121,3 +121,7 @@ O jogador terá baús em sua casa para guardar recursos fora do inventário carr
 ## Aquisição de baús
 
 Os baús adicionais serão comprados prontos usando moedas do jogo. Não serão fabricados pelo jogador. O preço dos baús e as formas de obter moedas ainda serão definidos.
+
+## Economia e obtenção de moedas
+
+O jogador poderá obter moedas de três formas: vender recursos coletados, cumprir missões/tarefas e encontrar moedas durante a exploração da floresta.
