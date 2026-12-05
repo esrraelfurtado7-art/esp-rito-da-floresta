@@ -69,4 +69,5 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 
 - [x] Definir consequência da morte: retornar para casa e perder apenas parte dos itens coletados, não o inventário inteiro.
 - [x] Definir critério da perda ao morrer: aplicar uma porcentagem à quantidade de cada recurso carregado.
-- [ ] Definir a porcentagem exata perdida de cada recurso ao morrer.
+- [x] Definir que a porcentagem perdida ao morrer será variável conforme a dificuldade ou o perigo que causou a morte.
+- [ ] Definir os percentuais e critérios exatos de perda por tipo de perigo.
