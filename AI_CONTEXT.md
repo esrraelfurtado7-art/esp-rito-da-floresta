@@ -292,3 +292,12 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Será possível recuperar plantas em estado crítico, quase mortas, desde que o jogador aplique o tratamento adequado.
 - Doenças, pragas, tratamentos, condições climáticas, limites de recuperação e efeitos por espécie ainda serão definidos.
 - Estes sistemas ainda não foram implementados.
+
+
+## 29. Preparação do solo, cercas e danos às plantações (planejamento)
+
+- O jogador poderá preparar terrenos com enxada, remover ervas daninhas e realizar outras etapas de preparação antes do plantio.
+- Será possível construir diferentes tipos de cercas e proteções para as áreas de cultivo.
+- Animais poderão prejudicar plantações de acordo com a espécie e seu comportamento, incluindo comer plantas, pisotear e destruir cultivos.
+- Ferramentas, materiais, receitas, tipos de proteção, eficácia e regras de dano por espécie ainda serão definidos.
+- Estes sistemas ainda não foram implementados.
