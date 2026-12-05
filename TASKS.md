@@ -405,3 +405,14 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir atributos afetados e regras de evolução.
 - [ ] Implementar alimentação autônoma e alimentação pelo jogador.
 
+## Fome e descoberta de alimentos das companheiras
+
+- [x] Permitir alimentação mesmo sem fome.
+- [x] Definir que a falta prolongada de alimento pode causar doença e morte.
+- [x] Definir o diário mágico como meio de descobrir os melhores alimentos e seus efeitos.
+- [ ] Definir frequência e limites de consumo.
+- [ ] Definir o tempo sem alimento até adoecer e a progressão da condição.
+- [ ] Definir doenças, tratamentos e recuperação relacionados à fome.
+- [ ] Definir como o diário revela informações alimentares.
+- [ ] Implementar fome, consequências e registro alimentar no diário.
+
