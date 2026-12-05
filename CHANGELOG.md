@@ -238,3 +238,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que o diário indicará bioma, condições necessárias e pistas de localização de plantas descobertas.
 - Requisitos, duração, etapas e precisão das pistas ainda serão detalhados.
 - Sistemas ainda não implementados.
+## 2026-12-05 — Raridade e comportamento vegetal
+
+- Definido que plantas raras podem desaparecer de regiões por mudanças ambientais, permanecendo em outras regiões.
+- Definido que algumas plantas reagem ao horário, clima, presença do jogador e criaturas próximas.
+- Definida a existência de plantas venenosas, carnívoras, parasitas e espécies que atacam ou prendem criaturas.
+- Condições, comportamentos e efeitos específicos ainda serão detalhados.
+- Sistemas ainda não implementados.
