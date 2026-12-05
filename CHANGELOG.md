@@ -209,3 +209,11 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Ferramentas, materiais, eficácia e regras específicas ainda serão detalhados.
 - Sistemas ainda não implementados.
 
+## 2026-12-05 — Colheita e produção vegetal
+
+- Definida colheita automática ao interagir com a planta.
+- Definido que o ciclo de produção varia conforme a espécie vegetal.
+- Definida qualidade dos cultivos influenciada por solo, clima, fertilizantes, cuidados e condições especiais.
+- Regras detalhadas e valores ainda serão planejados.
+- Sistemas ainda não implementados.
+
