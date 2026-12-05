@@ -69,3 +69,5 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definidas três fontes de moedas: vender recursos, concluir missões/tarefas e encontrar moedas explorando a floresta.
 
 - Definido sistema misto de missões: campanha principal narrativa e tarefas secundárias renováveis periodicamente.
+
+- Definido que missões poderão vir de NPCs, do quadro na casa e do diário mágico, que registra missões e acontecimentos.
