@@ -124,3 +124,11 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Tempos, precisão dos rastros e comportamentos específicos por espécie ainda serão detalhados.
 - Nenhum desses sistemas foi implementado nesta etapa.
 
+## 2026-12-05 — Reações e relações ecológicas
+
+- Definido que a reação à observação dependerá da espécie e da personalidade: ignorar, desconfiar, fugir ou atacar.
+- Definido que rastros desaparecem com o tempo, conforme a criatura e o ambiente; chuva poderá acelerar o desaparecimento.
+- Definida a existência de predadores que caçam e matam outras criaturas, disputas por presas e território, e espécies que cooperam e se protegem.
+- Parâmetros e relações específicas ainda serão detalhados.
+- Nenhum desses sistemas foi implementado nesta etapa.
+
