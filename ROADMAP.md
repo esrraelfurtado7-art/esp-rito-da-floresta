@@ -387,3 +387,12 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [x] Definir uso exclusivo pelo jogador, sem acesso de NPCs ou criaturas.
 - [ ] Definir tipos, materiais, custos e requisitos das proteções.
 - [ ] Implementar construção das proteções e restrições de acesso.
+
+## Complementos planejados — requisitos de construção do altar
+
+- [x] Definir área maior e preparação prévia pelo jogador.
+- [x] Definir possibilidade de construção em qualquer tipo de terreno.
+- [x] Definir combinação de materiais básicos e raros.
+- [ ] Definir dimensões e etapas de preparação da área.
+- [ ] Definir materiais e quantidades exigidos.
+- [ ] Implementar preparação do terreno e construção do altar.
