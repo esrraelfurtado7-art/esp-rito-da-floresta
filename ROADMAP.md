@@ -364,3 +364,11 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - Definir sementes e materiais deixados por cada espécie ao morrer.
 - Implementar o legado material e a recuperação ritual.
 - Permitir domesticar outra companheira normalmente após uma morte.
+
+
+## Expansão planejada — ritual de recuperação da companheira
+
+- Definir construção, materiais e funcionamento do altar do jogador.
+- Definir fragmentos, recursos naturais e item único exigidos para cada espécie.
+- Definir possíveis mudanças de personalidade após a recuperação, preservando as memórias.
+- Implementar altar construível e ritual de recuperação.
