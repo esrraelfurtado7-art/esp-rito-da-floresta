@@ -465,3 +465,14 @@ Próximos passos:
 - Projetar os controles de construção para celular e PC.
 - Implementar o modo de construção e validar os posicionamentos conforme os requisitos individuais.
 
+### Controles e validação do modo de construção
+
+Decisões definidas:
+- Posicionar a prévia tocando no ponto desejado do mapa.
+- Girar a estrutura gradualmente por botões.
+- Exibir a prévia em vermelho e bloquear a confirmação quando o posicionamento for inválido.
+
+Próximos passos:
+- Definir incremento/velocidade de rotação e critérios de validade por estrutura.
+- Implementar os controles por toque e a validação visual.
+
