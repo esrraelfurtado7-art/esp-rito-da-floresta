@@ -41,3 +41,5 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Qualidade dos recursos definida como baseada em características reais do mundo; cinco níveis definidos: comum, incomum, raro, antigo e lendário; efeitos ainda serão planejados.
 
 - Definido que recursos de qualidade superior poderão pesar menos por unidade; pesos específicos ainda serão planejados.
+
+- Definido que a qualidade não altera a quantidade obtida por coleta; influencia peso e propriedades do recurso.
