@@ -422,3 +422,12 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Definir etapas, duração e animações.
 - [ ] Definir regras de retomada e perda de materiais.
 - [ ] Implementar o processo de construção.
+
+## Complementos — ferramentas e proteção da construção
+
+- [x] Definir fabricação de ferramentas em diferentes estações.
+- [x] Definir perda de materiais expostos por criaturas e clima.
+- [x] Definir ausência de proteção temporária para construções inacabadas.
+- [ ] Definir ferramentas, estações e receitas.
+- [ ] Definir regras de danos e perdas.
+- [ ] Implementar o sistema.
