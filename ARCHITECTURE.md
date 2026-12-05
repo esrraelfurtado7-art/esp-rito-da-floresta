@@ -151,3 +151,7 @@ NPCs podem oferecer missões; o quadro na casa apresenta tarefas disponíveis; e
 ## Diário mágico
 
 O diário é um objeto mágico integrado à narrativa. Além de registrar e acompanhar missões e acontecimentos, terá habilidades desbloqueáveis conforme a progressão da história. A lista de habilidades e seus efeitos permanece pendente.
+
+## Habilidades do diário mágico
+
+O diário poderá desenvolver quatro funções: detectar recursos raros nas proximidades, revelar áreas ocultas do mapa, catalogar criaturas e suas informações, e revelar rastros/pistas de acontecimentos antigos. As funções serão liberadas gradualmente pela história. A ordem e os gatilhos de desbloqueio permanecem pendentes.
