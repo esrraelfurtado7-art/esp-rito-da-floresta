@@ -456,3 +456,11 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Ações específicas, valores, ritmo de ganho/perda e efeitos do vínculo ainda serão definidos.
 - Estas decisões são planejamento; vínculo e recusa alimentar ainda não foram implementados.
 
+## Progressão do vínculo das plantas companheiras (planejamento)
+
+- O vínculo será um valor contínuo, sem níveis fixos.
+- O aumento do vínculo poderá desbloquear habilidades, comportamentos especiais, mutações e formas de evolução.
+- Ao atingir o vínculo máximo, a companheira desbloqueará uma habilidade exclusiva e uma transformação especial.
+- Escala numérica, requisitos, desbloqueios intermediários, habilidade exclusiva e transformação ainda serão definidos.
+- Estas decisões são planejamento; progressão do vínculo ainda não foi implementada.
+
