@@ -192,3 +192,13 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Guardiões não dormem; permanecem ativos.
 - O diário mágico poderá registrar informações sobre guardiões de duas formas: observando-os à distância e encontrando rastros ou vestígios deixados por eles.
 - Algumas espécies de guardiões serão exclusivas de determinadas regiões da floresta.
+
+
+## 19. Catalogação e comportamento ecológico das criaturas (planejamento)
+
+- O diário mágico poderá catalogar criaturas observando-as à distância ou investigando rastros/vestígios.
+- O tempo de observação necessário dependerá da raridade da criatura: criaturas mais raras exigirão observação mais longa.
+- Ao analisar rastros, o diário revelará informações sobre a criatura, a direção seguida e uma distância aproximada.
+- As criaturas terão comportamentos ecológicos complexos, incluindo caça, busca por alimento, proteção de filhotes, disputas territoriais e interações entre espécies.
+- Detalhes, condições e variedade desses comportamentos serão definidos no projeto de cada criatura.
+- Estas são decisões de planejamento; o sistema de catálogo e a inteligência das criaturas ainda não foram implementados.
