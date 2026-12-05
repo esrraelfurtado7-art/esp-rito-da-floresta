@@ -40,12 +40,67 @@ Recursos iniciais:
 Modelo de inventário escolhido: **por peso**, não por slots.
 - Cada item terá peso individual configurável.
 - O inventário calcula o peso total carregado.
-- O personagem terá uma capacidade máxima de carga.
+- Capacidade inicial: **40 kg**.
 - Mochilas/equipamentos poderão aumentar essa capacidade no futuro.
+- Excesso de peso reduz progressivamente a velocidade, sem bloquear coleta e sem deixar o personagem completamente imóvel.
+- Itens acumulam sem limite individual por tipo; o limite prático é o peso total.
+- A interface será uma mochila visual.
+- Abrir mochila: tecla I no PC e botão na tela no celular.
+- Ao selecionar item: exibir detalhes e permitir usar, dividir quantidade e descartar.
+- Descarte exige confirmação.
 
-Os pesos e a capacidade inicial ainda precisam ser definidos. Não assumir valores como definitivos.
+## 5. Qualidade dos recursos
 
-## 5. Plataforma e tecnologia
+- Cinco níveis: comum, incomum, raro, antigo e lendário.
+- A qualidade deve refletir características reais do recurso/mundo, não apenas uma cor aleatória.
+- Qualidade superior poderá significar menor peso por unidade e propriedades melhores.
+- A qualidade não altera a quantidade de unidades obtidas por coleta.
+- Recursos superiores surgem em regiões especiais e também como exemplares raros espalhados pelo mapa comum.
+- Recursos especiais reaparecem somente após vários dias do jogo; intervalo exato pendente.
+- Efeitos específicos e pesos exatos por tipo/qualidade ainda pendentes.
+
+## 6. Ciclo de tempo e perigos
+
+- Um dia completo dentro do jogo dura **12 minutos reais**.
+- A transição dia/noite será gradual, alterando iluminação, cores e ambiente.
+- A noite terá criaturas e perigos exclusivos, ausentes durante o dia.
+- O jogador poderá fugir, se esconder ou enfrentar ameaças usando armas/equipamentos quando estiver preparado.
+- A divisão exata entre duração do dia e da noite ainda não foi definida.
+
+## 7. Morte e perda de recursos
+
+- Ao morrer, o jogador retorna para casa.
+- Perde apenas parte dos recursos que estava carregando, não tudo.
+- A perda será uma porcentagem da quantidade de cada recurso.
+- A porcentagem varia conforme a dificuldade ou o perigo que causou a morte.
+- Valores e critérios exatos ainda pendentes.
+
+## 8. Armazenamento e economia
+
+- O jogador terá baús em casa, cada um com capacidade limitada.
+- Baús adicionais serão **comprados prontos com moedas**; não serão fabricados pelo jogador.
+- Capacidade por baú e preço ainda pendentes.
+- Moedas poderão ser obtidas vendendo recursos, completando missões/tarefas e encontrando moedas durante a exploração.
+
+## 9. Sistema de missões
+
+- Missões principais conduzem a história.
+- Tarefas secundárias renovam periodicamente; frequência e regras ainda pendentes.
+- Missões poderão ser oferecidas por NPCs espalhados pela floresta, exibidas em um quadro na casa e registradas/acompanhadas no diário mágico.
+
+## 10. Diário mágico
+
+O diário é um objeto mágico do mundo, não apenas um menu. Além de registrar missões e acontecimentos, terá habilidades desbloqueadas gradualmente conforme a história avança.
+
+Habilidades planejadas:
+- Detectar recursos raros próximos.
+- Revelar partes escondidas do mapa.
+- Registrar criaturas e informações sobre elas.
+- Mostrar rastros e pistas de acontecimentos antigos.
+
+**Decisão de desbloqueio:** as habilidades serão liberadas ao encontrar fragmentos mágicos espalhados pela floresta. A ordem, quantidade de fragmentos e requisitos específicos ainda serão definidos.
+
+## 11. Plataforma e tecnologia
 
 - Prioridade: celular Android em navegador.
 - Compatibilidade desejada: computador.
@@ -55,7 +110,7 @@ Os pesos e a capacidade inicial ainda precisam ser definidos. Não assumir valor
 - Sprites: arquivos PNG, incluindo spritesheets para animações.
 - Evitar frameworks, bibliotecas e ferramentas que compliquem edição pelo celular.
 
-## 6. Regras obrigatórias de trabalho
+## 12. Regras obrigatórias de trabalho
 
 1. Antes de editar, leia este arquivo e os documentos diretamente relacionados à tarefa.
 2. Inspecione o código existente antes de propor ou fazer mudanças.
@@ -70,74 +125,16 @@ Os pesos e a capacidade inicial ainda precisam ser definidos. Não assumir valor
 11. Ao encerrar, escreva um resumo curto do estado atual e indique o próximo passo recomendado.
 12. Se faltar uma decisão importante do usuário, faça uma pergunta objetiva em vez de presumir.
 
-## 7. Economia de contexto
+## 13. Economia de contexto
 
-Para economizar tokens:
 - Não leia todos os documentos em toda tarefa.
 - Comece por este arquivo.
 - Leia ARCHITECTURE.md para mudanças estruturais.
 - Leia TASKS.md para saber o estado atual.
 - Leia apenas os arquivos de código relacionados à tarefa.
 - Consulte ROADMAP.md quando a tarefa envolver escopo futuro.
-- Consulte CHANGELOG.md apenas quando precisar entender decisões ou mudanças anteriores.
+- Consulte CHANGELOG.md quando precisar entender decisões ou mudanças anteriores.
 
-## 8. Estado atual
+## 14. Estado atual
 
-O protótipo de movimentação e mapa está implementado e o usuário confirmou que abriu e rodou no navegador do celular. Cadastro de itens, coleta e inventário ainda não foram implementados.
-
-
-Interface do inventário: mochila visual, com os itens organizados dentro dela.
-
-A mochila será aberta pela tecla I no PC e por um botão na tela em dispositivos móveis.
-
-Ao selecionar um item na mochila, a interface exibirá seus detalhes e permitirá usar, dividir a quantidade ou descartar itens.
-
-O descarte de itens exige confirmação do jogador antes de remover qualquer quantidade do inventário.
-
-Os recursos terão qualidades/raridades ligadas às suas características reais no mundo, não atribuídas aleatoriamente apenas por cor. A escala terá cinco níveis: comum, incomum, raro, antigo e lendário. Os efeitos de cada nível ainda serão definidos.
-
-
-A qualidade também poderá influenciar o peso: recursos de qualidade superior serão mais eficientes e poderão pesar menos por unidade. Os valores exatos e a aplicação por tipo de recurso ainda serão definidos.
-A qualidade não altera a quantidade de unidades obtidas em uma coleta. Ela influencia apenas o peso por unidade e as propriedades do recurso.
-
-A geração dos recursos de qualidade superior seguirá dois caminhos: regiões especiais da floresta terão maior concentração desses recursos, e exemplares especiais também poderão aparecer espalhados pelo mapa comum.
-
-Recursos especiais reaparecem somente após vários dias dentro do jogo. A duração exata do intervalo de reaparecimento ainda será definida.
-
-Um dia completo dentro do jogo terá duração de 12 minutos reais. Esse ciclo será usado como referência para dia/noite e para temporizadores de reaparecimento de recursos.
-
-A transição entre dia e noite será gradual, com mudanças na iluminação, nas cores e no ambiente visual da floresta.
-
-A noite terá impacto na exploração: criaturas e perigos específicos surgirão durante a noite e não estarão presentes durante o dia.
-
-O jogador poderá lidar com os perigos noturnos de duas formas: fugir e se esconder, ou enfrentar criaturas usando armas e equipamentos quando estiver preparado.
-
-Ao morrer, o jogador retorna para casa e perde apenas parte dos itens coletados que estava carregando; não perde todo o inventário. A perda será calculada como uma porcentagem da quantidade de cada recurso carregado. Essa porcentagem será variável conforme a dificuldade ou o perigo responsável pela morte. Os valores e critérios exatos ainda serão definidos.
-
-## Armazenamento em casa
-
-O jogador terá baús em sua casa para guardar recursos fora do inventário carregado. Cada baú terá capacidade limitada. Será possível construir ou obter baús adicionais para ampliar o espaço total de armazenamento. A capacidade exata de cada baú e os custos de construção ainda serão definidos.
-
-## Aquisição de baús
-
-Os baús adicionais serão comprados prontos usando moedas do jogo. Não serão fabricados pelo jogador. O preço dos baús e as formas de obter moedas ainda serão definidos.
-
-## Economia e obtenção de moedas
-
-O jogador poderá obter moedas de três formas: vender recursos coletados, cumprir missões/tarefas e encontrar moedas durante a exploração da floresta.
-
-## Sistema de missões
-
-O jogo terá os dois tipos: missões principais que conduzem a história e tarefas secundárias que renovam periodicamente. Frequência e regras de renovação ainda serão definidas.
-
-## Recebimento e acompanhamento de missões
-
-As missões serão apresentadas pelos três meios: NPCs espalhados pela floresta, um quadro de missões na casa do jogador e um diário mágico que registra missões e acontecimentos. O diário também servirá para acompanhar o progresso.
-
-## Diário mágico
-
-O diário será um objeto mágico do mundo, não apenas um menu. Suas habilidades serão desbloqueadas conforme a história avança. As habilidades específicas e seus efeitos ainda serão definidos.
-
-## Habilidades do diário mágico
-
-As habilidades previstas para o diário são: detectar recursos raros próximos, revelar partes escondidas do mapa, registrar criaturas e informações sobre elas e mostrar rastros/pistas de acontecimentos antigos. Todas serão desbloqueadas gradualmente conforme a progressão da história; a ordem e os requisitos ainda serão definidos.
+O protótipo de movimentação e mapa está implementado e o usuário confirmou que abriu e rodou no navegador do celular. Cadastro de itens, coleta, inventário, missões, diário mágico e salvamento ainda não foram implementados.
