@@ -316,3 +316,10 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir respostas defensivas individuais por espécie.
 - [ ] Definir requisitos e riscos para domesticar plantas perigosas e raras.
 - [ ] Implementar destruição, defesas e domesticação vegetal.
+## Domesticação e evolução vegetal
+
+- [ ] Definir duração, etapas e cuidados necessários para domesticar cada tipo de planta.
+- [ ] Definir quais espécies podem acompanhar o jogador e como se movimentam.
+- [ ] Definir funções de apoio e proteção de cada planta companheira.
+- [ ] Definir condições, características evolutivas e regras de mutação.
+- [ ] Implementar domesticação por cuidados, plantas companheiras e evolução vegetal.
