@@ -19,3 +19,5 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Personagem atual é um sprite provisório desenhado por código.
 - Ainda não há coleta, inventário ou salvamento.
 - Teste em navegador real ainda pendente.
+
+- Confirmado pelo usuário que o protótipo abriu e rodou no navegador do celular.
