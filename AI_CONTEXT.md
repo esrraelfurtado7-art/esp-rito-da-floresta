@@ -310,3 +310,13 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - A qualidade das plantações poderá ser influenciada pelo solo, clima, fertilizantes, cuidados e condições especiais de cultivo.
 - Regras de colheita, ciclos individuais, níveis de qualidade e efeitos dos fatores ambientais ainda serão definidos.
 - Estes sistemas ainda não foram implementados.
+
+
+## 31. Diversidade e melhoramento vegetal (planejamento)
+
+- O jogo terá muitas espécies vegetais, com meta de 50 ou mais espécies adicionadas gradualmente.
+- As plantas poderão oferecer diferentes utilidades: recursos de crafting, alimentos, materiais de construção, ingredientes para poções, decoração e efeitos especiais.
+- Haverá um sistema de cruzamento entre espécies compatíveis para criar novas variedades, incluindo variedades raras.
+- Compatibilidade, métodos de cruzamento, hereditariedade, requisitos, resultados e ritmo de desbloqueio ainda serão definidos.
+- A meta de quantidade é gradual e não significa que todas as espécies estarão presentes no protótipo inicial.
+- Estes sistemas ainda não foram implementados.
