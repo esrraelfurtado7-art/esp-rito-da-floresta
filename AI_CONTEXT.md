@@ -19,24 +19,43 @@ Construir um RPG de sobrevivência 2D em HTML, CSS e JavaScript puro, executado 
 
 ## 3. Escopo inicial confirmado
 
-O primeiro protótipo deve conter somente:
+O primeiro protótipo deve conter:
 - movimentação;
 - mapa explorável;
+- cadastro de itens e recursos;
 - coleta de recursos;
-- inventário básico;
+- inventário por peso;
 - salvamento local.
 
 Não adicionar missões obrigatórias, combate ou sistemas grandes sem decisão explícita do usuário.
 
-## 4. Plataforma e tecnologia
+## 4. Itens e inventário definidos
+
+Recursos iniciais:
+- Madeira.
+- Pedra.
+- Folhas de árvores.
+- Grama, planejada como matéria-prima para cordas futuramente.
+
+Modelo de inventário escolhido: **por peso**, não por slots.
+- Cada item terá peso individual configurável.
+- O inventário calcula o peso total carregado.
+- O personagem terá uma capacidade máxima de carga.
+- Mochilas/equipamentos poderão aumentar essa capacidade no futuro.
+
+Os pesos e a capacidade inicial ainda precisam ser definidos. Não assumir valores como definitivos.
+
+## 5. Plataforma e tecnologia
 
 - Prioridade: celular Android em navegador.
 - Compatibilidade desejada: computador.
 - Publicação: GitHub Pages.
 - Código: HTML, CSS e JavaScript puro.
+- Renderização planejada: Canvas 2D.
+- Sprites: arquivos PNG, incluindo spritesheets para animações.
 - Evitar frameworks, bibliotecas e ferramentas que compliquem edição pelo celular.
 
-## 5. Regras obrigatórias de trabalho
+## 6. Regras obrigatórias de trabalho
 
 1. Antes de editar, leia este arquivo e os documentos diretamente relacionados à tarefa.
 2. Inspecione o código existente antes de propor ou fazer mudanças.
@@ -51,7 +70,7 @@ Não adicionar missões obrigatórias, combate ou sistemas grandes sem decisão 
 11. Ao encerrar, escreva um resumo curto do estado atual e indique o próximo passo recomendado.
 12. Se faltar uma decisão importante do usuário, faça uma pergunta objetiva em vez de presumir.
 
-## 6. Economia de contexto
+## 7. Economia de contexto
 
 Para economizar tokens:
 - Não leia todos os documentos em toda tarefa.
@@ -62,6 +81,6 @@ Para economizar tokens:
 - Consulte ROADMAP.md quando a tarefa envolver escopo futuro.
 - Consulte CHANGELOG.md apenas quando precisar entender decisões ou mudanças anteriores.
 
-## 7. Estado atual
+## 8. Estado atual
 
-O repositório foi iniciado com a documentação. A implementação do jogo ainda não deve ser considerada existente até que os arquivos de código sejam criados e testados.
+O protótipo de movimentação e mapa está implementado e o usuário confirmou que abriu e rodou no navegador do celular. Cadastro de itens, coleta e inventário ainda não foram implementados.
