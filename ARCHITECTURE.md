@@ -305,3 +305,6 @@ O código deverá tratar dados ausentes ou inválidos sem travar o jogo. Não ar
 - Modelar espécies, compatibilidade e características herdáveis por dados, permitindo ampliar o catálogo sem reescrever a lógica central.
 - Regras de hereditariedade, condições de cruzamento, resultados, raridade e desbloqueios ainda serão definidos.
 - O catálogo amplo será desenvolvido progressivamente; não faz parte do conteúdo inicial do protótipo. Nada disso está implementado.
+## Catálogo botânico e descoberta de espécies (planejamento)
+
+O sistema de plantas deverá permitir descoberta por exploração, compra de sementes com NPCs, missões, cruzamentos e locais secretos. A definição de espécie deverá comportar habitats e biomas exclusivos, requisitos ambientais, propriedades, raridade e utilidades. O diário mágico deverá manter um catálogo botânico com nome, imagem, utilidades, propriedades, habitat, raridade e descobertas. Manter os dados de cada espécie separados da lógica de crescimento e da interface para permitir expansão gradual para 50 ou mais espécies. Nada disso está implementado ainda.
