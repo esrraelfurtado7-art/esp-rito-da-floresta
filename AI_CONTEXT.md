@@ -255,3 +255,12 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - O jogador poderá interferir no ciclo: remover e transportar matéria orgânica e utilizá-la para melhorar o solo e cultivar plantas.
 - Tipos de matéria orgânica, regras de transporte, condições de solo e espécies vegetais ainda serão definidos.
 - Estas regras são planejamento; decompositores, fertilidade do solo e cultivo ainda não foram implementados.
+
+
+## 25. Cultivo de plantas (planejamento)
+
+- O jogador poderá obter sementes de três formas: encontrando-as durante a exploração, comprando-as de NPCs e também conseguindo sementes a partir de plantas cultivadas.
+- O cultivo poderá acontecer em qualquer lugar do mundo onde as condições do solo permitirem; não ficará restrito à área da casa ou a locais especiais predeterminados.
+- O crescimento das plantas dependerá de água, nutrientes, clima, estação e características específicas de cada espécie vegetal.
+- As condições exatas, espécies cultiváveis, obtenção de sementes, tempos de crescimento e parâmetros ambientais ainda serão definidos.
+- Estas são decisões de planejamento; plantio, sementes e crescimento de plantas ainda não foram implementados.
