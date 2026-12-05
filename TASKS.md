@@ -98,3 +98,7 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [x] Definir perseguição limitada para guardiões errantes.
 - [x] Definir recompensas específicas por guardião, incluindo materiais naturais, fragmentos mágicos e itens exclusivos.
 - [x] Definir que todos os guardiões ficam mais perigosos durante a noite.
+
+- [x] Definir sons e ruídos da floresta como sinais de proximidade dos guardiões.
+- [x] Definir territórios próprios para os guardiões, permitindo que saiam deles.
+- [x] Definir que a reação ao jogador depende da personalidade de cada guardião.
