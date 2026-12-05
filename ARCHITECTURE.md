@@ -150,3 +150,10 @@ O código deverá tratar dados ausentes ou inválidos sem travar o jogo. Não ar
 - Acalmar um guardião libera o acesso ao altar protegido por ele.
 - Acalmar não implica automaticamente recrutamento, aliança ou recompensa.
 - O mundo poderá conter guardiões vinculados a altares e guardiões que vagam pela floresta.
+
+
+## Perseguição, recompensas e comportamento noturno dos guardiões
+
+- Guardiões errantes devem ter um limite configurável de perseguição; ao atingir o limite, deixam de perseguir e retornam ao comportamento definido.
+- Recompensas são configuradas por criatura e podem incluir materiais naturais, fragmentos mágicos ou itens exclusivos.
+- Durante a noite, todos os guardiões ficam mais perigosos. O ajuste pode envolver atributos ou comportamento, mas valores e mudanças específicas ainda precisam ser definidos.
