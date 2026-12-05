@@ -217,3 +217,13 @@ O código deverá tratar dados ausentes ou inválidos sem travar o jogo. Não ar
 - A coleta básica de materiais dos corpos será feita por interação direta do jogador, sem exigir ferramenta obrigatória.
 - Definir limites de entidades, frequência de atualização e transições de LOD antes da implementação, priorizando desempenho em dispositivos móveis.
 - Nenhum desses sistemas está implementado atualmente.
+
+
+## Decompositores e ciclo de nutrientes (planejamento)
+
+- A quantidade-base de materiais recuperáveis de um corpo será configurada por espécie; não será modificada pela causa da morte ou conservação do corpo.
+- Projetar decompositores como entidades/espécies ecológicas distintas, com funções próprias no processamento de matéria orgânica.
+- Ao concluir a decomposição, substituir o corpo por restos persistentes, como ossos e outros materiais coletáveis.
+- A decomposição deverá gerar retorno de nutrientes ao solo e permitir efeitos ecológicos sobre a vegetação local.
+- Separar dados de espécies, estágios de decomposição, materiais residuais e efeitos no solo em configurações editáveis.
+- Tempos, espécies, funções e intensidade dos efeitos ainda precisam ser definidos. Nenhum desses sistemas está implementado.
