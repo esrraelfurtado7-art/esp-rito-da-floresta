@@ -164,3 +164,10 @@ O código deverá tratar dados ausentes ou inválidos sem travar o jogo. Não ar
 - Usar sinais sonoros/ambientais para indicar a proximidade de guardiões ao jogador.
 - Cada guardião terá um território associado, mas sua lógica poderá permitir que se afaste dele.
 - A reação ao detectar o jogador será definida pela personalidade/configuração individual do guardião, podendo variar entre criaturas.
+
+
+## Rotina e descoberta de informações dos guardiões
+
+- Guardiões permanecem ativos e não possuem rotina de sono.
+- O diário mágico poderá obter dados sobre criaturas por observação à distância e por investigação de rastros/vestígios. O tipo e a quantidade de informação obtida por cada método ainda serão definidos.
+- O catálogo de criaturas deve permitir distribuição regional, incluindo espécies exclusivas de regiões específicas.
