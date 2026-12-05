@@ -49,3 +49,5 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que recursos especiais reaparecem após vários dias dentro do jogo; intervalo exato ainda será definido.
 
 - Definido que um dia completo no jogo terá duração de 12 minutos reais.
+
+- Definida transição gradual entre dia e noite, alterando iluminação, cores e ambiente da floresta.
