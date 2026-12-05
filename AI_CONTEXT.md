@@ -129,3 +129,7 @@ O jogador poderá obter moedas de três formas: vender recursos coletados, cumpr
 ## Sistema de missões
 
 O jogo terá os dois tipos: missões principais que conduzem a história e tarefas secundárias que renovam periodicamente. Frequência e regras de renovação ainda serão definidas.
+
+## Recebimento e acompanhamento de missões
+
+As missões serão apresentadas pelos três meios: NPCs espalhados pela floresta, um quadro de missões na casa do jogador e um diário mágico que registra missões e acontecimentos. O diário também servirá para acompanhar o progresso.
