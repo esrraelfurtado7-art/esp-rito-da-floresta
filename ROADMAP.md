@@ -307,3 +307,13 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Definir atributos e regras de evolução afetados.
 - [ ] Implementar o sistema de alimentação.
 
+## Complementos planejados — fome e conhecimento alimentar
+
+- [x] Permitir que a companheira coma sem estar com fome.
+- [x] Definir doença e risco de morte por falta prolongada de alimento.
+- [x] Definir descoberta de alimentos adequados pelo diário mágico.
+- [ ] Definir frequência, limites e intervalos de alimentação.
+- [ ] Definir progressão da fome, doenças e recuperação.
+- [ ] Definir informações alimentares registradas no diário.
+- [ ] Implementar fome, consequências e catálogo alimentar.
+
