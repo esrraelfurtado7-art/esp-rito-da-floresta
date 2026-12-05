@@ -363,3 +363,10 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Plantas companheiras agirão por conta própria; o jogador não dará comandos diretos.
 - Critérios de mutação, necessidades de cuidado, longevidade, doenças e comportamentos autônomos ainda serão definidos por espécie.
 - Estas mecânicas ainda não foram implementadas.
+## 36. Funções e comportamento de plantas companheiras (planejamento)
+
+- Cada espécie de planta companheira terá funções próprias, e algumas habilidades poderão ser compartilhadas entre espécies.
+- A reação ao perigo será determinada pela espécie e pela personalidade individual da planta.
+- O jogador poderá ter apenas uma planta companheira ativa por vez.
+- Regras para trocar a companheira, habilidades compartilhadas, funções específicas e reações individuais ainda serão definidas.
+- Estas mecânicas ainda não foram implementadas.
