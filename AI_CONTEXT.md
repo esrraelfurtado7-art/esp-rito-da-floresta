@@ -105,3 +105,5 @@ A geração dos recursos de qualidade superior seguirá dois caminhos: regiões 
 Recursos especiais reaparecem somente após vários dias dentro do jogo. A duração exata do intervalo de reaparecimento ainda será definida.
 
 Um dia completo dentro do jogo terá duração de 12 minutos reais. Esse ciclo será usado como referência para dia/noite e para temporizadores de reaparecimento de recursos.
+
+A transição entre dia e noite será gradual, com mudanças na iluminação, nas cores e no ambiente visual da floresta.
