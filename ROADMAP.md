@@ -202,3 +202,10 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Definir requisitos, duração e etapas do estudo por espécie.
 - [ ] Implementar progresso de estudo e informações progressivas no diário.
 - [ ] Implementar pistas de localização para espécies descobertas.
+## Complementos planejados — raridade e comportamento vegetal
+
+- [x] Definir desaparecimento regional de plantas raras por mudanças ambientais.
+- [x] Definir comportamentos vegetais condicionados por horário, clima, jogador e criaturas.
+- [x] Definir espécies perigosas: venenosas, carnívoras, parasitas e capazes de atacar ou prender criaturas.
+- [ ] Detalhar condições ambientais, distribuição regional e comportamentos por espécie.
+- [ ] Implementar distribuição dinâmica e comportamentos das plantas.
