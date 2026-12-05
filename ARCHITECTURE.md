@@ -127,3 +127,10 @@ O código deverá tratar dados ausentes ou inválidos sem travar o jogo. Não ar
 - A compatibilidade deve ser configurável por altar/ritual, sem presumir afinidades ainda não definidas.
 - A proteção é opcional por altar: alguns terão criaturas guardiãs e outros poderão estar desprotegidos.
 - O ritual poderá ser interrompido pelo jogador. Interromper implica perder os recursos já oferecidos ao ritual; definir antes da implementação em que etapa os itens são efetivamente consumidos e se o fragmento segue a mesma regra.
+
+
+## Guardiões e custos dos rituais
+
+- Cada guardião deve ter comportamento configurável: agressivo ou neutro.
+- As formas planejadas de superar um encontro são combate, furtividade ou acalmar o guardião. As condições específicas para cada alternativa ainda serão definidas.
+- O custo de recursos naturais de um ritual será determinado pelo fragmento utilizado. Manter os custos em dados configuráveis por tipo de fragmento, sem fixar valores antes da definição do usuário.
