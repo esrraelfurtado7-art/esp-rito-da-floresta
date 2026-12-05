@@ -355,3 +355,13 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir como procura recursos, criaturas, segredos e objetos raros.
 - [ ] Definir limites, frequência e balanceamento das descobertas.
 - [ ] Implementar comunicação e exploração autônoma da companheira.
+
+## Plantas companheiras — comunicação e descobertas
+
+- [x] Definir sinais de descoberta por sons, movimentos e sinais visuais.
+- [x] Definir registro de locais secretos no diário mágico mesmo sem aviso imediato ao jogador.
+- [x] Definir comportamento variável para itens raros: trazer alguns itens e indicar a localização de outros.
+- [ ] Definir quais categorias de itens podem ser transportadas ou apenas marcadas.
+- [ ] Definir regras de aviso, registro no diário, limites e frequência das descobertas.
+- [ ] Implementar sinais, registro de locais secretos e coleta/indicação de itens pela companheira.
+
