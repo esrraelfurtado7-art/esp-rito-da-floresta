@@ -231,3 +231,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido catálogo botânico completo no diário mágico, com nome, imagem, utilidades, propriedades, habitat, raridade e descobertas.
 - Métodos, espécies, habitats e campos detalhados ainda serão especificados.
 - Nenhum desses sistemas foi implementado nesta etapa.
+## 2026-12-05 — Estudo progressivo do catálogo botânico
+
+- Definido que registrar uma planta exige interação e observação.
+- Definida revelação gradual das informações conforme o jogador estuda cada espécie.
+- Definido que o diário indicará bioma, condições necessárias e pistas de localização de plantas descobertas.
+- Requisitos, duração, etapas e precisão das pistas ainda serão detalhados.
+- Sistemas ainda não implementados.
