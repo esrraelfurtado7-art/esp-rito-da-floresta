@@ -286,3 +286,12 @@ O código deverá tratar dados ausentes ou inválidos sem travar o jogo. Não ar
 - Animais poderão interagir com plantações e causar danos conforme espécie e comportamento: alimentação, pisoteio ou destruição.
 - A proteção deverá considerar o tipo de ameaça e não garantir imunidade universal; eficácia e regras serão configuráveis.
 - Ferramentas, materiais, custos, tipos de cerca, resistência e comportamentos de dano ainda serão definidos. Nada disso está implementado.
+
+
+## Colheita, ciclos de produção e qualidade dos cultivos (planejamento)
+
+- A interação com uma planta pronta para colher deverá executar a colheita automaticamente.
+- O comportamento de produção deverá ser configurável por espécie vegetal, permitindo ciclos distintos sem pressupor que todas produzem uma única vez ou continuamente.
+- A qualidade do cultivo deverá considerar múltiplos fatores: condições do solo, clima, fertilizantes, cuidados e condições especiais.
+- Os efeitos e pesos de cada fator, os resultados possíveis de qualidade e os ciclos de cada espécie ainda serão definidos.
+- Manter as regras por espécie em dados configuráveis. Nada disso está implementado.
