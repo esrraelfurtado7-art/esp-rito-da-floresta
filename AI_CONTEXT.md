@@ -117,3 +117,7 @@ Ao morrer, o jogador retorna para casa e perde apenas parte dos itens coletados 
 ## Armazenamento em casa
 
 O jogador terá baús em sua casa para guardar recursos fora do inventário carregado. Cada baú terá capacidade limitada. Será possível construir ou obter baús adicionais para ampliar o espaço total de armazenamento. A capacidade exata de cada baú e os custos de construção ainda serão definidos.
+
+## Aquisição de baús
+
+Os baús adicionais serão comprados prontos usando moedas do jogo. Não serão fabricados pelo jogador. O preço dos baús e as formas de obter moedas ainda serão definidos.
