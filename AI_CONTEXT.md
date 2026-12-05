@@ -147,3 +147,11 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Ao interagir com um altar, o jogador verá quais fragmentos do inventário são compatíveis e podem ser usados nele.
 - Alguns altares terão criaturas guardiãs; não será uma regra universal para todos os altares.
 - O jogador poderá interromper um ritual iniciado, mas perderá os recursos que já ofereceu ao ritual. O custo exato e o momento em que os itens são consumidos ainda precisam ser especificados.
+
+
+## 13. Guardiões e custos dos rituais (planejamento)
+
+- Existem guardiões agressivos e guardiões neutros; nem todos reagem da mesma forma à presença do jogador.
+- O jogador poderá lidar com guardiões de três maneiras: derrotá-los em combate, passar escondido ou encontrar uma forma de acalmá-los.
+- O custo de um ritual varia conforme o fragmento utilizado, em vez de ser fixo para todos os altares.
+- Os custos exatos e as condições para acalmar cada tipo de guardião ainda serão definidos.
