@@ -61,3 +61,8 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 
 - [ ] Implementar compra de baús adicionais com moedas do jogo.
 - [ ] Definir preço dos baús e fontes de moedas.
+
+- [ ] Implementar carteira/moedas do jogador.
+- [ ] Implementar venda de recursos.
+- [ ] Implementar recompensas de missões e tarefas.
+- [ ] Implementar moedas encontradas durante a exploração.
