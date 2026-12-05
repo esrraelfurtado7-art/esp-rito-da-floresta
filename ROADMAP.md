@@ -76,3 +76,6 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Implementar diário mágico para registrar e acompanhar missões e acontecimentos.
 
 - [ ] Projetar habilidades do diário mágico e condições de desbloqueio ligadas à história.
+
+- [ ] Implementar habilidades progressivas do diário: detecção de recursos raros, revelação de mapa oculto, catálogo de criaturas e rastros/pistas antigas.
+- [ ] Definir sequência e condições de desbloqueio das habilidades do diário.
