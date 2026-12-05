@@ -8,7 +8,8 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Escolhido inventário baseado em peso, com capacidade máxima de carga.
 - Mochilas e equipamentos poderão aumentar a capacidade futuramente.
 - Registrada a necessidade de sprites PNG e spritesheets para animações.
-- Pesos individuais e capacidade inicial ainda aguardam decisão.
+- Capacidade inicial de carga definida em 40 kg.
+- Pesos individuais dos itens ainda aguardam decisão.
 - Nenhum sistema de itens, inventário ou coleta foi implementado nesta etapa.
 
 ## 2026-12-05 — Primeiro protótipo
