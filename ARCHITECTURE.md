@@ -147,3 +147,7 @@ A estrutura terá uma linha de missões principais ligada à narrativa e tarefas
 ## Recebimento e acompanhamento de missões
 
 NPCs podem oferecer missões; o quadro na casa apresenta tarefas disponíveis; e o diário mágico registra missões aceitas, objetivos e acontecimentos para consulta. Detalhes de interface e regras de atualização serão definidos durante o projeto do sistema.
+
+## Diário mágico
+
+O diário é um objeto mágico integrado à narrativa. Além de registrar e acompanhar missões e acontecimentos, terá habilidades desbloqueáveis conforme a progressão da história. A lista de habilidades e seus efeitos permanece pendente.
