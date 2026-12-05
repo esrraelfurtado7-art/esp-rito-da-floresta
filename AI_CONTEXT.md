@@ -163,3 +163,10 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Um guardião derrotado não reaparece.
 - Ao tentar passar escondido, o jogador poderá ser percebido se fizer barulho.
 - Regras de ruído, detecção e métodos individuais para acalmar cada guardião ainda serão detalhadas.
+
+
+## 15. Progressão e presença dos guardiões (planejamento)
+
+- Ao acalmar um guardião, ele permite que o jogador use o altar; não foi definido que ele se torne aliado nem que entregue recompensa.
+- Guardiões não terão níveis padronizados de dificuldade. Cada um terá características e desafios próprios.
+- Haverá guardiões que protegem altares e outros que vagam pela floresta.
