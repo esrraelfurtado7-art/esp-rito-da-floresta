@@ -557,3 +557,17 @@ Organizar as estruturas por função e liberar sua implementação gradualmente:
 
 A primeira prioridade é entregar um conjunto pequeno de estruturas com funções completas. Evitar criar muitas estruturas decorativas ou sem utilidade antes que os sistemas correspondentes existam. Esta organização é planejamento; não representa implementação atual.
 
+## Receitas iniciais das estruturas básicas (planejamento)
+
+Receitas provisórias para o primeiro balanceamento:
+
+| Estrutura | Materiais |
+|---|---|
+| Bancada de trabalho | 12 madeiras, 6 pedras, 4 folhas |
+| Baú | 10 madeiras, 4 gramas |
+| Fogueira | 8 pedras, 5 madeiras |
+| Casa | 60 madeiras, 30 pedras, 20 gramas, 15 folhas |
+
+Funções previstas: fabricação básica na bancada; armazenamento limitado no baú; iluminação, aquecimento e preparo de alimentos na fogueira; abrigo e ponto de retorno após a morte na casa.
+
+As receitas ainda são valores iniciais de balanceamento, não dados implementados. O sistema de fabricação deverá evitar dependência circular: ferramentas básicas exigidas para construir a bancada precisam estar disponíveis antes da bancada, por ferramentas iniciais ou fabricação manual.
