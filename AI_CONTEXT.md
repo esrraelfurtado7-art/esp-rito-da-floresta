@@ -202,3 +202,13 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - As criaturas terão comportamentos ecológicos complexos, incluindo caça, busca por alimento, proteção de filhotes, disputas territoriais e interações entre espécies.
 - Detalhes, condições e variedade desses comportamentos serão definidos no projeto de cada criatura.
 - Estas são decisões de planejamento; o sistema de catálogo e a inteligência das criaturas ainda não foram implementados.
+
+
+## 20. Reações à observação e relações ecológicas (planejamento)
+
+- A reação de uma criatura ao perceber que está sendo observada dependerá da espécie e da personalidade individual. Ela poderá ignorar o jogador, ficar desconfiada, fugir ou atacar.
+- Rastros e vestígios desaparecerão com o tempo. A duração dependerá da criatura e das condições do ambiente; fatores como chuva poderão acelerar seu desaparecimento.
+- Algumas espécies serão predadoras e poderão caçar e matar criaturas de outras espécies.
+- Haverá disputas por presas e território.
+- Também existirão espécies com relações cooperativas, incluindo proteção e ajuda mútua.
+- Estas regras são planejamento; percepção, rastros e simulação ecológica ainda não foram implementados.
