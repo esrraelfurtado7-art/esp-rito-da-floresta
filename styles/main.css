@@ -1,0 +1,116 @@
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #101a13;
+  color: #e6eadc;
+  font-family: system-ui, sans-serif;
+  touch-action: none;
+  user-select: none;
+}
+
+#game-shell {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 100%;
+  overflow: hidden;
+  background: #17251b;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+#hud {
+  position: absolute;
+  inset: 12px 14px auto 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  pointer-events: none;
+  text-shadow: 2px 2px 0 #17251b, -1px -1px 0 #17251b;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.game-title {
+  font-weight: 800;
+  color: #d9e6bd;
+}
+
+#position {
+  color: #b6c69c;
+  font-variant-numeric: tabular-nums;
+}
+
+#joystick {
+  position: absolute;
+  left: max(22px, env(safe-area-inset-left));
+  bottom: max(24px, env(safe-area-inset-bottom));
+  width: 112px;
+  height: 112px;
+  border: 2px solid rgba(224, 236, 197, .28);
+  border-radius: 50%;
+  background: rgba(17, 31, 21, .42);
+  box-shadow: inset 0 0 0 8px rgba(224, 236, 197, .04);
+  touch-action: none;
+}
+
+#joystick-knob {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 44px;
+  height: 44px;
+  border: 2px solid rgba(235, 244, 215, .65);
+  border-radius: 50%;
+  background: rgba(179, 204, 145, .55);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+#controls-hint {
+  position: absolute;
+  right: 14px;
+  bottom: max(18px, env(safe-area-inset-bottom));
+  color: rgba(231, 239, 215, .62);
+  font-size: 10px;
+  text-align: right;
+  pointer-events: none;
+}
+
+@media (min-width: 700px) {
+  #joystick {
+    width: 96px;
+    height: 96px;
+    left: 28px;
+    bottom: 28px;
+  }
+
+  #joystick-knob {
+    width: 38px;
+    height: 38px;
+  }
+
+  #controls-hint {
+    font-size: 12px;
+    right: 24px;
+    bottom: 24px;
+  }
+
+  #hud {
+    inset: 18px 24px auto;
+    font-size: 13px;
+  }
+}
