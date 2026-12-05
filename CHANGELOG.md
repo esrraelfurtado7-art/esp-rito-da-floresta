@@ -296,3 +296,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que itens raros poderão ser trazidos ou apenas indicados, conforme o item.
 - Critérios específicos e implementação ainda pendentes.
 
+## 2026-12-05 — Alcance e riscos da exploração da companheira
+
+- Definido alcance médio de exploração, com retorno esperado.
+- Definida possibilidade de encontrar coisas em outras regiões por simulação simplificada.
+- Definidos riscos de se perder, ficar presa, ferida ou precisar de resgate.
+- Parâmetros e implementação ainda pendentes.
+
