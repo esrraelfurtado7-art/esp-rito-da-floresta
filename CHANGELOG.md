@@ -438,3 +438,11 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Ferramentas quebradas ficam inutilizadas, mas poderão ser reconstruídas usando parte dos materiais de fabricação.
 - Definido que construções não sofrem desgaste nem exigem manutenção; só são removidas se o jogador as destruir.
 - Receitas e regras individuais ainda pendentes.
+
+## 2026-12-05 — Planejamento do sistema geral de construção
+
+- Definido modo de construção com prévia transparente da estrutura antes da confirmação.
+- Definida rotação livre das estruturas durante o posicionamento.
+- Definido que as restrições de proximidade variam conforme a estrutura e seus requisitos, sem distância mínima universal.
+- Nenhuma funcionalidade de construção foi implementada nesta atualização; decisões registradas como planejamento.
+
