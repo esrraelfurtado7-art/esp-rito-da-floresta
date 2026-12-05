@@ -92,3 +92,13 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Implementar guardiões sem rotina de sono.
 - [ ] Permitir catalogar criaturas por observação à distância e por rastros/vestígios.
 - [ ] Distribuir espécies exclusivas em regiões específicas da floresta.
+
+
+## Complementos planejados — catálogo e ecologia
+
+- [ ] Definir tempos de observação conforme a raridade das criaturas.
+- [ ] Definir dados e precisão apresentados pelo diário ao analisar rastros.
+- [ ] Projetar comportamentos ecológicos individuais por espécie, incluindo caça, alimentação, proteção de filhotes, disputas territoriais e interações entre espécies.
+- [ ] Implementar catalogação por observação e análise de rastros.
+- [ ] Implementar rastros que indiquem informações, direção e distância aproximada.
+- [ ] Implementar simulação ecológica eficiente para celulares.
