@@ -121,3 +121,5 @@ Recursos especiais reaparecem somente após vários dias dentro do jogo. A dura�
 Um dia completo dentro do jogo terá duração de 12 minutos reais. Esse ciclo será usado como referência para dia/noite e para temporizadores de reaparecimento de recursos.
 
 A transição entre dia e noite será gradual, com mudanças na iluminação, nas cores e no ambiente visual da floresta.
+
+A noite terá impacto na exploração: criaturas e perigos específicos surgirão durante a noite e não estarão presentes durante o dia.
