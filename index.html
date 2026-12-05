@@ -18,7 +18,24 @@
     <div id="joystick" aria-label="Controle de movimento">
       <div id="joystick-knob"></div>
     </div>
-    <div id="controls-hint">Use o joystick ou WASD / setas</div>
+    <div id="controls-hint">Joystick / WASD • E interagir • I mochila • C ferramentas</div>
+    <div id="mobile-actions">
+      <button id="action-button" disabled>Nada por perto</button>
+      <button id="inventory-button">Mochila</button>
+      <button id="craft-button">Ferramentas</button>
+    </div>
+    <section id="inventory-panel" class="game-panel" hidden>
+      <button class="panel-close" id="close-inventory">×</button>
+      <h2>Mochila</h2>
+      <pre id="inventory-text"></pre>
+    </section>
+    <section id="craft-panel" class="game-panel" hidden>
+      <button class="panel-close" id="close-craft">×</button>
+      <h2>Ferramentas improvisadas</h2>
+      <button id="craft-hatchet">Machadinha: 3 madeira, 2 pedra, 2 grama</button>
+      <button id="craft-pickaxe">Picareta: 3 madeira, 3 pedra, 2 grama</button>
+    </section>
+    <div id="game-message" role="status"></div>
   </main>
   <script src="src/main.js" defer></script>
 </body>
