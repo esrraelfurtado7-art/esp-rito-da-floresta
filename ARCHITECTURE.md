@@ -381,3 +381,10 @@ A comunicação entre jogador e companheira deverá combinar gestos, sons e sina
 - O diário mágico deverá registrar e revelar informações sobre os alimentos mais adequados e seus efeitos.
 - Medidores, intervalos, doenças, tratamentos e dados revelados pelo diário ainda precisam ser especificados.
 
+## Preferências e preparo de alimentos das companheiras (planejamento)
+
+- Preferências alimentares terão uma camada por espécie e outra individual, permitindo variação entre companheiras da mesma espécie.
+- A fome será comunicada por animações, sons e aproximação do jogador.
+- O sistema de culinária/alimentos especiais deverá usar receitas e ingredientes, incluindo ingredientes raros, para produzir efeitos especiais.
+- Catálogo de preferências, linguagem visual/sonora, receitas e efeitos ainda pendentes.
+
