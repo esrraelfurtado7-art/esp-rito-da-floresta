@@ -73,3 +73,5 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que missões poderão vir de NPCs, do quadro na casa e do diário mágico, que registra missões e acontecimentos.
 
 - Definido que o diário mágico terá habilidades que serão desbloqueadas conforme a história avança.
+
+- Definidas as quatro funções do diário mágico, desbloqueadas gradualmente pela história: detecção de recursos raros, revelação de mapa oculto, catálogo de criaturas e percepção de rastros/pistas antigas.
