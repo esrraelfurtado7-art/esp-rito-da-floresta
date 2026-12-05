@@ -684,3 +684,10 @@ Pendências:
 - [ ] Testar coleta, fabricação e uso no navegador Android.
 - [ ] Integrar inventário ao limite de 40 kg e à velocidade por sobrepeso.
 - [ ] Implementar salvamento local do inventário, recursos e ferramentas.
+
+## Clareira dos Vagalumes
+
+- [x] Integrar sprite sheets de personagem e floresta gerados no ChatGPT.
+- [x] Animar caminhada em quatro direções e coleta.
+- [x] Melhorar legibilidade dos controles em retrato e paisagem.
+- [ ] Validar a sensação do controle por toque e a fluidez em um Android físico.

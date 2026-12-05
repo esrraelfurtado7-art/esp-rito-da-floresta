@@ -533,3 +533,11 @@ Pendências:
 - Adicionada durabilidade de 20 usos por ferramenta, com quebra.
 - Adicionados controles de interação, mochila e fabricação para celular e teclado.
 - Implementação inicial em memória; peso, salvamento e respawn ficam para etapas posteriores.
+
+## Clareira dos Vagalumes — atualização visual
+
+- Pixel art gerada no ChatGPT: cogumelo aventureiro animado, dois tipos de árvore, rochas, itens recolhíveis e vegetação.
+- Caminhada em quatro direções, pose de espera e animação de coleta. Profundidade por posição vertical, trilha, partículas e destaque interativo.
+- Câmera proporcional em retrato e paisagem, HUD com botões de toque e suporte à preferência por menos movimento.
+- Mantidos mapa, receitas, rendimento e durabilidade. A recompensa agora preserva o aviso de quebra de ferramenta.
+- A trilha e a clareira usam texturas de grama, terra e musgo da terceira folha gerada, com transições pré-calculadas.
