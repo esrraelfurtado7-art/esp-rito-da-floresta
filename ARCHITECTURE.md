@@ -171,3 +171,15 @@ O código deverá tratar dados ausentes ou inválidos sem travar o jogo. Não ar
 - Guardiões permanecem ativos e não possuem rotina de sono.
 - O diário mágico poderá obter dados sobre criaturas por observação à distância e por investigação de rastros/vestígios. O tipo e a quantidade de informação obtida por cada método ainda serão definidos.
 - O catálogo de criaturas deve permitir distribuição regional, incluindo espécies exclusivas de regiões específicas.
+
+
+## Catalogação e simulação ecológica de criaturas
+
+- O sistema de catálogo deverá aceitar dois métodos de descoberta: observação direta à distância e análise de rastros/vestígios.
+- A observação terá um requisito de tempo configurável por criatura e influenciado por sua raridade. Não fixar durações antes de definir os valores.
+- A análise de rastros deverá fornecer três saídas: informações sobre a criatura, direção de deslocamento e distância aproximada.
+- Os rastros precisam guardar dados suficientes para estimar direção e distância sem revelar uma posição exata obrigatória.
+- Criaturas deverão usar comportamentos configuráveis, como caçar, procurar alimento, proteger filhotes, disputar território e interagir com outras espécies.
+- Evitar uma IA única e rígida: comportamentos e relações devem poder variar por espécie e indivíduo.
+- Planejar atualização eficiente desses comportamentos para dispositivos móveis, evitando simular decisões complexas em todos os frames.
+- Esses pontos definem a arquitetura desejada, não funcionalidades já implementadas.
