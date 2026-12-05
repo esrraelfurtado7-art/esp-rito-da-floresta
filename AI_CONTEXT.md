@@ -668,3 +668,16 @@ O catálogo será expandido gradualmente, começando por estruturas funcionais e
 
 O catálogo é uma lista inicial de planejamento, não uma lista de sistemas já implementados. A prioridade é implementar poucas estruturas com funções reais e ampliar o catálogo conforme os sistemas do jogo evoluírem.
 
+## Receitas iniciais das estruturas básicas (planejamento)
+
+Receitas-base aprovadas para balanceamento inicial:
+- **Bancada de trabalho:** 12 madeiras, 6 pedras e 4 folhas.
+- **Baú:** 10 madeiras e 4 gramas.
+- **Fogueira:** 8 pedras e 5 madeiras.
+- **Casa:** 60 madeiras, 30 pedras, 20 gramas e 15 folhas.
+
+As quantidades são provisórias e poderão ser ajustadas durante os testes. Funções: bancada para fabricar ferramentas e objetos básicos; baú para armazenamento; fogueira para iluminação, aquecimento e preparo de alimentos; casa como abrigo e ponto de retorno após a morte.
+
+A progressão não poderá criar dependência circular: ferramentas básicas necessárias para construir a bancada deverão estar disponíveis antes dela, por meio de ferramentas iniciais ou fabricação manual. A solução detalhada será definida no sistema de fabricação.
+
+Estas receitas são planejamento e ainda não estão implementadas.
