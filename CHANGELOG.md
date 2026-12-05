@@ -141,3 +141,11 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Parâmetros e regras individuais ainda serão detalhados.
 - Nenhum desses sistemas foi implementado nesta etapa.
 
+
+## 2026-12-05 — Decomposição, coleta de corpos e simulação ecológica
+
+- Definido que a permanência dos corpos dependerá da espécie, do ambiente e da ação de predadores e decompositores.
+- Definido que o jogador poderá coletar materiais dos corpos por interação direta, sem ferramenta obrigatória para a coleta básica.
+- Definida simulação híbrida do ecossistema: detalhada perto do jogador e simplificada por região nas áreas distantes.
+- Tempos, materiais, limites e frequência de atualização ainda serão detalhados.
+- Nenhum desses sistemas foi implementado nesta etapa.
