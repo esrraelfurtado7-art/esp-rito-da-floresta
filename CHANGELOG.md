@@ -116,3 +116,11 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que guardiões não dormem e permanecem ativos.
 - O diário mágico poderá registrar informações observando criaturas à distância ou encontrando rastros e vestígios.
 - Algumas espécies de guardiões serão exclusivas de regiões específicas da floresta.
+## 2026-12-05 — Catalogação e ecologia das criaturas
+
+- Definido que o tempo de observação necessário para catalogar uma criatura dependerá de sua raridade.
+- Definido que analisar rastros revelará informações da criatura, direção seguida e distância aproximada.
+- Definido que as criaturas terão comportamentos ecológicos complexos: caçar, procurar alimento, proteger filhotes, disputar território e interagir com outras espécies.
+- Tempos, precisão dos rastros e comportamentos específicos por espécie ainda serão detalhados.
+- Nenhum desses sistemas foi implementado nesta etapa.
+
