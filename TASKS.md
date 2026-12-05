@@ -128,3 +128,17 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Implementar reações individuais à observação.
 - [ ] Implementar desaparecimento de rastros influenciado pelo ambiente.
 - [ ] Implementar predação, disputas e relações cooperativas entre criaturas.
+
+
+- [x] Definir ciclos de reprodução próprios para cada espécie.
+- [x] Definir que corpos de criaturas mortas permanecem no cenário e podem ser aproveitados por predadores e pelo jogador.
+- [x] Definir dinâmica populacional com nascimentos, mortes, migração e disponibilidade de alimento.
+- [x] Definir possibilidade de desaparecimento regional de espécies por desequilíbrio ecológico.
+- [ ] Definir condições e frequência de reprodução para cada espécie.
+- [ ] Definir tempo de permanência dos corpos e materiais obtidos deles.
+- [ ] Definir regras de população mínima/máxima por espécie e região.
+- [ ] Definir condições e destinos de migração.
+- [ ] Definir como escassez de alimento afeta reprodução, sobrevivência e migração.
+- [ ] Implementar reprodução e nascimento de criaturas.
+- [ ] Implementar corpos persistentes e aproveitamento por predadores/jogador.
+- [ ] Implementar simulação populacional regional e migração.
