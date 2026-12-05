@@ -335,3 +335,9 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir personalidades e reações individuais ao perigo.
 - [ ] Definir como trocar a única planta companheira ativa.
 - [ ] Implementar companheira única, habilidades e comportamento contextual.
+## Vínculo mágico com plantas companheiras
+
+- [ ] Definir níveis de vínculo e ações que aumentam ou afetam a relação.
+- [ ] Definir habilidades e comportamentos exclusivos desbloqueados pelo vínculo.
+- [ ] Definir ritual ou fragmento mágico necessário para recuperar o vínculo após a morte.
+- [ ] Implementar progressão de vínculo, desbloqueios e recuperação mágica.
