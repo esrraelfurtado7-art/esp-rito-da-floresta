@@ -303,3 +303,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definidos riscos de se perder, ficar presa, ferida ou precisar de resgate.
 - Parâmetros e implementação ainda pendentes.
 
+## 2026-12-05 — Resgate e recuperação da companheira
+
+- Definido rastreamento de companheira perdida pelo diário mágico.
+- Definido tratamento por recursos medicinais ou magia conforme o ferimento.
+- Definida libertação por interação direta quando a companheira estiver presa.
+- Regras detalhadas e implementação ainda pendentes.
+
