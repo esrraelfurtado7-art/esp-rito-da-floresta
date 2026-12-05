@@ -530,3 +530,12 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir etapas, duração e animações da construção.
 - [ ] Definir condições de retomada e regras de perda dos materiais expostos.
 - [ ] Implementar o processo de construção.
+
+## Ferramentas e proteção da construção do altar
+
+- [x] Definir fabricação de ferramentas em diferentes estações de trabalho.
+- [x] Definir que materiais expostos podem ser perdidos por criaturas e pelo clima.
+- [x] Definir que construções inacabadas não podem receber proteção temporária.
+- [ ] Definir ferramentas, estações e receitas necessárias.
+- [ ] Definir como clima e criaturas afetam materiais expostos.
+- [ ] Implementar fabricação das ferramentas e exposição dos materiais.
