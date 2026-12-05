@@ -178,3 +178,10 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Guardiões derrotados oferecem recompensas diferentes conforme a criatura; a recompensa poderá variar entre materiais naturais, fragmentos mágicos e itens exclusivos.
 - Todos os guardiões ficam mais perigosos durante a noite.
 - Distância de perseguição, mudanças noturnas e tabelas de recompensa ainda serão definidas individualmente.
+
+
+## 17. Sinais, território e reação dos guardiões (planejamento)
+
+- O jogador perceberá a proximidade dos guardiões por sons e ruídos da floresta.
+- Guardiões terão territórios próprios, mas poderão sair deles.
+- A reação ao perceber o jogador depende da personalidade de cada criatura; não haverá uma reação universal.
