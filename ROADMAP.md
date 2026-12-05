@@ -175,6 +175,10 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [x] Definir ciclos de produção variáveis por espécie.
 - [x] Definir qualidade influenciada por solo, clima, fertilizantes e cuidados.
 - [ ] Detalhar ciclos, regras de colheita e cálculo de qualidade.
+- [x] Definir catálogo amplo com meta de 50 ou mais espécies adicionadas gradualmente.
+- [x] Definir múltiplas utilidades para as plantas.
+- [x] Definir cruzamento vegetal para criar variedades raras.
+- [ ] Planejar espécies iniciais, compatibilidade, hereditariedade e resultados dos cruzamentos.
 
 - [ ] Definir categorias e propriedades da matéria orgânica.
 - [ ] Definir fertilidade do solo e condições exigidas por cada espécie vegetal.
