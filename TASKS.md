@@ -375,3 +375,13 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir como localizar e resgatar uma companheira perdida, presa ou ferida.
 - [ ] Implementar exploração regional simplificada e estados de incidente.
 
+## Resgate e recuperação da planta companheira
+
+- [x] Definir rastreamento de companheira perdida pelo diário mágico.
+- [x] Definir tratamento por recursos medicinais ou magia conforme o ferimento.
+- [x] Definir libertação de companheira presa por interação direta.
+- [ ] Definir tipos de ferimentos e tratamentos naturais/mágicos correspondentes.
+- [ ] Definir custos, recursos e condições para recuperação.
+- [ ] Definir situações de aprisionamento e interação de libertação.
+- [ ] Implementar rastreamento, tratamento e resgate.
+
