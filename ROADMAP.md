@@ -112,3 +112,14 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Implementar reações de criaturas ao jogador que as observa.
 - [ ] Implementar degradação de rastros conforme tempo e condições ambientais.
 - [ ] Implementar caça, disputas territoriais e relações cooperativas entre criaturas.
+
+
+## Complementos planejados — população e reprodução
+
+- [ ] Definir ciclos de reprodução e condições por espécie.
+- [ ] Definir duração dos corpos no cenário e materiais que poderão ser obtidos.
+- [ ] Definir limites populacionais por espécie e região.
+- [ ] Definir regras de migração e resposta à escassez de alimento.
+- [ ] Implementar reprodução e nascimento.
+- [ ] Implementar corpos aproveitáveis por predadores e jogador.
+- [ ] Implementar dinâmica populacional regional, migração e desaparecimento local de espécies.
