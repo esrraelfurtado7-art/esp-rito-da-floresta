@@ -84,3 +84,6 @@ Para economizar tokens:
 ## 8. Estado atual
 
 O protótipo de movimentação e mapa está implementado e o usuário confirmou que abriu e rodou no navegador do celular. Cadastro de itens, coleta e inventário ainda não foram implementados.
+
+
+Interface do inventário: mochila visual, com os itens organizados dentro dela.
