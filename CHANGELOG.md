@@ -217,3 +217,11 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Regras detalhadas e valores ainda serão planejados.
 - Sistemas ainda não implementados.
 
+## 2026-12-05 — Diversidade e melhoramento vegetal
+
+- Definida meta de 50 ou mais espécies vegetais, adicionadas gradualmente.
+- Definidas utilidades variadas: crafting, alimentos, construção, poções, decoração e efeitos especiais.
+- Definido cruzamento de espécies compatíveis para criar variedades, inclusive raras.
+- Compatibilidade, hereditariedade e regras de cruzamento ainda serão planejadas.
+- Sistemas ainda não implementados.
+
