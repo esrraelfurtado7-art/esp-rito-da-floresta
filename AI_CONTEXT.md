@@ -472,3 +472,14 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Aparência por espécie, poderes, comportamentos e condições exatas para desbloqueio ainda serão definidos.
 - Estas decisões são planejamento; transformações especiais ainda não foram implementadas.
 
+
+
+## Complementos planejados — morte e legado da companheira
+
+- [x] Definir que a transformação especial e sua história poderão ser recuperadas junto com a companheira por meio de um ritual.
+- [x] Permitir que o jogador tenha uma nova companheira normalmente após a morte da anterior.
+- [x] Definir que a companheira poderá deixar sementes ou materiais de sua própria espécie ao morrer.
+- [ ] Definir requisitos, custos e local do ritual de recuperação.
+- [ ] Definir quais sementes ou materiais cada espécie deixa.
+- [ ] Implementar morte, legado e recuperação mágica da companheira.
+- Estas regras são planejamento; nenhum desses sistemas foi implementado.
