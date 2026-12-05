@@ -142,3 +142,13 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Implementar reprodução e nascimento de criaturas.
 - [ ] Implementar corpos persistentes e aproveitamento por predadores/jogador.
 - [ ] Implementar simulação populacional regional e migração.
+
+
+- [x] Definir que a permanência dos corpos depende da espécie, do ambiente e da ação de predadores/decompositores.
+- [x] Definir coleta manual direta de materiais dos corpos, sem ferramenta obrigatória.
+- [x] Definir simulação híbrida: detalhada perto do jogador e simplificada por região à distância.
+- [ ] Definir tempos de decomposição e materiais obtidos por espécie.
+- [ ] Definir distância de transição e frequência de atualização entre simulação individual e regional.
+- [ ] Definir quais variáveis ecológicas serão calculadas em cada região distante.
+- [ ] Implementar corpos persistentes e interação de coleta.
+- [ ] Implementar simulação híbrida com transição consistente entre entidades próximas e regiões distantes.
