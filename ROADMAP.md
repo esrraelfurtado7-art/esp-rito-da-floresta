@@ -60,6 +60,7 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Implementar fragmentos mágicos em locais secretos, como recompensas de criaturas especiais e em ruínas antigas para desbloquear habilidades do diário.
 - [ ] Definir afinidades entre os fragmentos Vida, Memória, Visão e Essência e as habilidades.
 - [ ] Definir os recursos naturais exigidos e suas quantidades para cada ritual.
-- [ ] Definir duração do período de recarga dos altares.
+- [ ] Implementar recarga dos altares de um dia do jogo (12 minutos reais).
+- [ ] Criar animação curta dos rituais com partículas e efeitos mágicos.
 - [ ] Definir as etapas e condições para concluir os rituais nos altares.
 - [ ] Definir quantidade necessária e condições específicas de desbloqueio.
