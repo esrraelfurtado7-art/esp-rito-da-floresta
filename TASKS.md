@@ -152,3 +152,16 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir quais variáveis ecológicas serão calculadas em cada região distante.
 - [ ] Implementar corpos persistentes e interação de coleta.
 - [ ] Implementar simulação híbrida com transição consistente entre entidades próximas e regiões distantes.
+
+
+- [x] Definir que materiais recuperáveis de corpos variam conforme a espécie, sem depender da causa da morte ou conservação.
+- [x] Definir sistema amplo de decompositores com espécies e funções ecológicas distintas.
+- [x] Definir que a decomposição deixa restos e materiais coletáveis.
+- [x] Definir retorno de nutrientes ao solo com possível influência na vegetação regional.
+- [ ] Definir espécies de decompositores e suas funções.
+- [ ] Definir materiais residuais por espécie de criatura.
+- [ ] Definir estágios e duração da decomposição.
+- [ ] Definir como nutrientes afetam solo e vegetação.
+- [ ] Implementar decompositores e decomposição.
+- [ ] Implementar restos coletáveis após decomposição.
+- [ ] Implementar efeitos do ciclo de nutrientes sobre a vegetação.
