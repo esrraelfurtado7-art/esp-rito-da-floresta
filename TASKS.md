@@ -58,3 +58,5 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 
 - [x] Definir reaparecimento de recursos especiais somente após vários dias no jogo.
 - [ ] Definir a duração exata do intervalo de reaparecimento.
+
+- [x] Definir duração de um dia no jogo: 12 minutos reais.
