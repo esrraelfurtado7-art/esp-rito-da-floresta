@@ -104,3 +104,9 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Recompensas variam conforme a criatura e podem incluir materiais naturais, fragmentos mágicos ou itens exclusivos.
 - Todos os guardiões ficam mais perigosos durante a noite.
 - Parâmetros individuais de perseguição, recompensas e alterações noturnas ainda pendentes.
+
+## 2026-12-05 — Percepção e território dos guardiões
+
+- A proximidade dos guardiões será indicada por sons e ruídos da floresta.
+- Guardiões terão territórios próprios, mas poderão sair deles.
+- A reação ao detectar o jogador dependerá da personalidade de cada criatura.
