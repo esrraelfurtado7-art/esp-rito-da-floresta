@@ -14,8 +14,11 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definidas as formas de obtenção: exploração, locais secretos, criaturas especiais, ruínas antigas e recompensas de missões.
 - Definido que fragmentos encontrados ficam guardados no inventário até serem usados.
 - Definido que a absorção ocorre por rituais em altares espalhados pela floresta.
+- Definido que os altares terão aparências diferentes relacionadas às regiões onde estão.
+- Definido que os altares poderão ser reutilizados após um período de recarga.
+- Definido que os altares precisarão ser descobertos por exploração, pistas ou pelo diário mágico.
 - Definido que cada ritual consome o fragmento e também exige recursos naturais.
-- Afinidades com habilidades, recursos exigidos e etapas dos rituais ainda pendentes.
+- Afinidades com habilidades, duração da recarga, recursos exigidos e etapas dos rituais ainda pendentes.
 - Essas decisões são de planejamento; nenhum sistema de missões ou diário foi implementado.
 
 ## 2026-12-05 — Economia e armazenamento
