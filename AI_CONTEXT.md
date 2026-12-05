@@ -384,3 +384,10 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - As companheiras poderão demonstrar emoções por animações, sons e reações ao ambiente e ao jogador.
 - Traços, estados emocionais, gatilhos, mudanças de personalidade e recursos audiovisuais ainda serão definidos.
 - Estas mecânicas ainda não foram implementadas.
+## 39. Comunicação e percepção da companheira (planejamento)
+
+- O jogador poderá se comunicar com a planta companheira por gestos, sons e sinais mágicos.
+- A companheira poderá perceber as emoções do jogador e reagir a elas.
+- Durante a exploração, poderá encontrar recursos, criaturas, segredos e objetos raros por conta própria.
+- Gestos, sinais, alcance da percepção emocional, frequência de descobertas, limites e recompensas ainda serão definidos.
+- Estas mecânicas ainda não foram implementadas.
