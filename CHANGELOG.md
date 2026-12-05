@@ -10,7 +10,8 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definidas quatro habilidades: detectar recursos raros próximos, revelar áreas escondidas do mapa, catalogar criaturas e mostrar rastros/pistas antigas.
 - Definido que as habilidades do diário serão desbloqueadas ao encontrar fragmentos mágicos espalhados pela floresta.
 - Fragmentos poderão ser encontrados em locais secretos, deixados por criaturas especiais e descobertos em ruínas antigas.
-- Ordem, quantidade de fragmentos e requisitos específicos ainda pendentes.
+- Definido que existirão tipos diferentes de fragmentos e que alguns tipos poderão contribuir para desbloquear mais de uma habilidade.
+- Tipos específicos, afinidades, quantidades necessárias e requisitos de desbloqueio ainda pendentes.
 - Essas decisões são de planejamento; nenhum sistema de missões ou diário foi implementado.
 
 ## 2026-12-05 — Economia e armazenamento
