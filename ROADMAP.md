@@ -379,3 +379,11 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - Definir requisitos de espaço, terreno e materiais para construir o altar.
 - Definir causas de destruição e materiais necessários para reconstruí-lo.
 - Implementar construção, destruição e reconstrução do altar.
+
+## Complementos planejados — proteção e acesso ao altar construído pelo jogador
+
+- [x] Definir proteção do altar por cercas e barreiras físicas.
+- [x] Definir que criaturas não podem atacar ou destruir o altar.
+- [x] Definir uso exclusivo pelo jogador, sem acesso de NPCs ou criaturas.
+- [ ] Definir tipos, materiais, custos e requisitos das proteções.
+- [ ] Implementar construção das proteções e restrições de acesso.
