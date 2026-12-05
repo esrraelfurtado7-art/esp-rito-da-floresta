@@ -408,3 +408,11 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Distância, duração, risco, frequência de atualização e regras de resgate ainda serão definidos.
 - Estas decisões são planejamento; exploração autônoma ainda não foi implementada.
 
+## Resgate e recuperação de plantas companheiras (planejamento)
+
+- O diário mágico poderá rastrear uma companheira perdida e ajudar o jogador a encontrá-la.
+- Ferimentos serão tratados conforme o tipo: por meios naturais com plantas/recursos medicinais ou por magia.
+- Uma companheira presa poderá ser libertada por interação direta do jogador, sem exigir ferramenta ou habilidade especial como regra geral.
+- Tipos de ferimento, receitas/tratamentos, custos mágicos, situações de aprisionamento e detalhes de interação ainda serão definidos.
+- Estas decisões são planejamento; rastreamento e resgate ainda não foram implementados.
+
