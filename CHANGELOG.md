@@ -201,3 +201,11 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Regras por espécie, efeitos climáticos e tratamentos ainda serão detalhados.
 - Sistemas ainda não implementados.
 
+## 2026-12-05 — Preparação do solo e proteção das plantações
+
+- Definido que o jogador poderá preparar o terreno com enxada e remover ervas daninhas.
+- Definida a construção de diferentes cercas e proteções.
+- Definido que animais poderão comer, pisotear e destruir plantações conforme a espécie.
+- Ferramentas, materiais, eficácia e regras específicas ainda serão detalhados.
+- Sistemas ainda não implementados.
+
