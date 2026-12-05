@@ -245,3 +245,13 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - A decomposição devolverá nutrientes ao solo, podendo influenciar a vegetação da região.
 - Espécies de decompositores, funções, materiais, tempos e efeitos sobre a vegetação ainda serão definidos.
 - Estas regras são planejamento; decompositores, decomposição e ciclo de nutrientes ainda não foram implementados.
+
+
+## 24. Visibilidade dos decompositores e influência do solo (planejamento)
+
+- Alguns decompositores serão visíveis no cenário; outros serão microscópicos ou viverão debaixo da terra.
+- A disponibilidade de nutrientes poderá alterar crescimento, densidade e aparência da vegetação.
+- Algumas espécies de plantas terão exigências específicas de solo e só poderão crescer quando as condições forem adequadas.
+- O jogador poderá interferir no ciclo: remover e transportar matéria orgânica e utilizá-la para melhorar o solo e cultivar plantas.
+- Tipos de matéria orgânica, regras de transporte, condições de solo e espécies vegetais ainda serão definidos.
+- Estas regras são planejamento; decompositores, fertilidade do solo e cultivo ainda não foram implementados.
