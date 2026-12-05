@@ -549,3 +549,14 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir materiais, receitas e requisitos por categoria de estrutura.
 - [ ] Implementar durabilidade e quebra de ferramentas.
 - [ ] Implementar sistema geral de construção de estruturas.
+
+
+## Complementos — reparo de ferramentas e permanência das construções
+
+- [x] Definir reparo manual ou em estação conforme o tipo de ferramenta.
+- [x] Definir que ferramentas quebradas ficam inutilizadas e podem ser reconstruídas com parte dos materiais.
+- [x] Definir construções permanentes, sem desgaste ou manutenção, removidas somente por decisão do jogador.
+- [ ] Definir quais ferramentas exigem estação para reparo.
+- [ ] Definir materiais e receitas de reparo/reconstrução.
+- [ ] Implementar reparo e reconstrução de ferramentas.
+- [ ] Implementar construções sem degradação automática.
