@@ -125,3 +125,7 @@ Os baús adicionais serão comprados prontos usando moedas do jogo. Não serão 
 ## Economia e obtenção de moedas
 
 O jogador poderá obter moedas de três formas: vender recursos coletados, cumprir missões/tarefas e encontrar moedas durante a exploração da floresta.
+
+## Sistema de missões
+
+O jogo terá os dois tipos: missões principais que conduzem a história e tarefas secundárias que renovam periodicamente. Frequência e regras de renovação ainda serão definidas.
