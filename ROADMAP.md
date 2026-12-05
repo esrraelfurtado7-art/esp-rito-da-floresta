@@ -123,3 +123,14 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Implementar reprodução e nascimento.
 - [ ] Implementar corpos aproveitáveis por predadores e jogador.
 - [ ] Implementar dinâmica populacional regional, migração e desaparecimento local de espécies.
+
+
+## Complementos planejados — decomposição e simulação híbrida
+
+- [ ] Definir tempos de decomposição e materiais obtidos por espécie.
+- [ ] Definir interação de coleta manual dos corpos.
+- [ ] Definir distância e critérios para alternar entre simulação individual e regional.
+- [ ] Definir frequência de atualização e variáveis ecológicas calculadas nas regiões distantes.
+- [ ] Implementar decomposição influenciada por espécie, ambiente e outros animais.
+- [ ] Implementar coleta manual de materiais dos corpos.
+- [ ] Implementar simulação híbrida com foco em desempenho mobile.
