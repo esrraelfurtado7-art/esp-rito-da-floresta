@@ -430,3 +430,11 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que ferramentas sofrem desgaste durante o uso e podem quebrar.
 - Definido que o jogador poderá construir casas, pontes, cercas e estações de trabalho, além do altar.
 - Fórmulas de durabilidade, reparos e regras de construção por estrutura permanecem pendentes.
+
+
+## 2026-12-05 — Reparo de ferramentas e permanência das construções
+
+- Definido que ferramentas poderão ser reparadas manualmente ou em estações, conforme o tipo.
+- Ferramentas quebradas ficam inutilizadas, mas poderão ser reconstruídas usando parte dos materiais de fabricação.
+- Definido que construções não sofrem desgaste nem exigem manutenção; só são removidas se o jogador as destruir.
+- Receitas e regras individuais ainda pendentes.
