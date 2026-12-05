@@ -554,3 +554,12 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - O jogador não poderá proteger uma construção inacabada com cobertura temporária, cercas ou outras estruturas. Enquanto estiver interrompida, ficará exposta.
 - Quais ferramentas exigem cada estação, receitas, danos climáticos e regras de perda ainda serão definidos.
 - Estas regras são planejamento e ainda não foram implementadas.
+
+
+## Desgaste de ferramentas e expansão da construção (planejamento)
+
+- Ferramentas utilizadas na construção terão desgaste com o uso e poderão quebrar completamente.
+- O sistema de durabilidade, condições de quebra e formas de reparo ainda será definido.
+- O jogador poderá construir outras estruturas além do altar, incluindo casas, pontes, cercas e estações de trabalho.
+- Regras, materiais, receitas, ferramentas e etapas de construção de cada estrutura ainda serão definidos.
+- Estes sistemas são planejamento e ainda não foram implementados.
