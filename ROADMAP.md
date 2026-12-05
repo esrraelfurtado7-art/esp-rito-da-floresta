@@ -251,3 +251,10 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [x] Definir expressão emocional por animações, sons e reações contextuais.
 - [ ] Detalhar traços, emoções, gatilhos e mudanças.
 - [ ] Implementar personalidade e expressão emocional.
+## Complementos planejados — comunicação e exploração da companheira
+
+- [x] Definir comunicação por gestos, sons e sinais mágicos.
+- [x] Definir percepção das emoções do jogador.
+- [x] Definir exploração autônoma para encontrar recursos, criaturas, segredos e objetos raros.
+- [ ] Detalhar sinais, reações, limites e frequência das descobertas.
+- [ ] Implementar comunicação e exploração autônoma.
