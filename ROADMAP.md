@@ -532,3 +532,10 @@ Pendências:
 - Definir regras e quantidade de materiais recuperados.
 - Implementar representação, retomada e destruição de obras inacabadas.
 
+### Padrões iniciais para obras interrompidas
+
+- Recuperação parcial de materiais proporcional ao progresso da construção.
+- Ferramentas recuperáveis no local; ferramentas danificadas podem precisar de reparo.
+- Identificação visual pelos materiais e ferramentas, com botão contextual por proximidade.
+- Deixar fórmula de recuperação e distâncias exatas para implementação e balanceamento.
+
