@@ -509,3 +509,9 @@ A validação do posicionamento será orientada pelos requisitos de cada estrutu
 
 Este desenho ainda é conceitual e não representa funcionalidades implementadas.
 
+### Controles e validação do modo de construção (planejamento)
+
+O posicionamento será feito tocando no ponto desejado do mapa. A prévia transparente deverá aparecer na posição indicada. A rotação será feita por botões dedicados, que giram a estrutura gradualmente, preservando a possibilidade de rotação livre.
+
+A validação do local será visual e obrigatória: quando a posição ou orientação não atender aos requisitos da estrutura, a prévia ficará vermelha e a confirmação será bloqueada. Os critérios de validade serão específicos de cada estrutura. Estes comportamentos ainda não foram implementados.
+
