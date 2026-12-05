@@ -59,10 +59,7 @@
   const rocks = [];
   const pickups = [];
   const inventory = { wood: 0, stone: 0, leaves: 0, grass: 0 };
-  const tools = {
-    hatchet: { name: "Machadinha improvisada", durability: 20, maxDurability: 20 },
-    pickaxe: { name: "Picareta improvisada", durability: 20, maxDurability: 20 }
-  };
+  const tools = { hatchet: null, pickaxe: null };
   let messageTimer = 0;
   let currentTarget = null;
   const itemNames = { wood: "Madeira", stone: "Pedra", leaves: "Folhas", grass: "Grama" };
@@ -94,6 +91,16 @@
     const type = roll < 0.25 ? "wood" : roll < 0.5 ? "stone" : roll < 0.75 ? "leaves" : "grass";
     pickups.push({ x, y, type, amount: type === "wood" || type === "stone" ? 1 : 2, active: true });
   }
+
+  // Pequeno conjunto inicial perto do ponto de partida para permitir fabricar a primeira ferramenta.
+  [
+    ["wood", 1, -18, -12], ["wood", 1, 18, 12], ["wood", 1, -12, 20],
+    ["stone", 1, 22, -18], ["stone", 1, -22, 8], ["stone", 1, 8, -24],
+    ["grass", 2, 12, 26], ["grass", 2, -28, -18],
+    ["leaves", 2, 28, 20], ["leaves", 2, -18, -28]
+  ].forEach(([type, amount, dx, dy]) => {
+    pickups.push({ x: player.x + dx, y: player.y + dy, type, amount, active: true });
+  });
 
   for (let i = 0; i < 55; i++) {
     const x = 24 + random() * (WORLD_W - 48);
