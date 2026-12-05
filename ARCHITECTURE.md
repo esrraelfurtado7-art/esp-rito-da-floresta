@@ -352,3 +352,11 @@ A comunicação entre jogador e companheira deverá combinar gestos, sons e sina
 - A implementação deverá integrar-se à simulação híbrida do mundo e preservar desempenho em dispositivos móveis.
 - Distâncias, intervalos, probabilidades, estados e procedimentos de resgate ainda pendentes.
 
+## Resgate e recuperação da companheira (planejamento)
+
+- O diário mágico deverá oferecer um mecanismo de rastreamento da companheira perdida, integrado ao estado de exploração.
+- O tratamento deverá selecionar meios naturais ou mágicos conforme o ferimento e suas regras específicas.
+- O resgate de aprisionamento deverá permitir interação direta do jogador para libertar a companheira.
+- Estados de saúde, rastreamento, aprisionamento e recuperação devem ser representados separadamente para facilitar expansão.
+- Regras clínicas fictícias, itens, custos e implementação ainda pendentes.
+
