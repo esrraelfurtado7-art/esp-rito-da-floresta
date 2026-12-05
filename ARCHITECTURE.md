@@ -113,3 +113,5 @@ Os recursos terão qualidades/raridades ligadas às suas características reais 
 
 A qualidade também poderá influenciar o peso: recursos de qualidade superior serão mais eficientes e poderão pesar menos por unidade. Os valores exatos e a aplicação por tipo de recurso ainda serão definidos.
 A qualidade não altera a quantidade de unidades obtidas em uma coleta. Ela influencia apenas o peso por unidade e as propriedades do recurso.
+
+A geração dos recursos de qualidade superior seguirá dois caminhos: regiões especiais da floresta terão maior concentração desses recursos, e exemplares especiais também poderão aparecer espalhados pelo mapa comum.
