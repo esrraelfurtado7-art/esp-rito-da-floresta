@@ -377,3 +377,10 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Se a companheira morrer, o jogador poderá tentar recuperar o vínculo por meio de um ritual ou fragmento mágico.
 - Requisitos, níveis, habilidades exclusivas, custo e condições para recuperar o vínculo ainda serão definidos.
 - Estas mecânicas ainda não foram implementadas.
+## 38. Personalidade e emoções das plantas companheiras (planejamento)
+
+- Cada espécie terá tendências comportamentais próprias, mas cada indivíduo terá uma personalidade única.
+- A personalidade poderá mudar conforme experiências e convivência, além de mutações e eventos mágicos.
+- As companheiras poderão demonstrar emoções por animações, sons e reações ao ambiente e ao jogador.
+- Traços, estados emocionais, gatilhos, mudanças de personalidade e recursos audiovisuais ainda serão definidos.
+- Estas mecânicas ainda não foram implementadas.
