@@ -317,3 +317,6 @@ A distribuição de plantas raras deverá responder às mudanças ambientais: um
 ## Interação, defesa e domesticação vegetal (planejamento)
 
 Qualquer planta poderá ser destruída pelo jogador. As respostas defensivas serão configuradas por espécie e poderão incluir fuga, fechamento, ataque ou liberação de substâncias defensivas. O jogador também poderá domesticar e cultivar plantas perigosas, inclusive raras, mediante requisitos específicos de cada espécie. A arquitetura deverá manter interações, defesas e requisitos de domesticação configuráveis por espécie, sem presumir que todas as plantas compartilham os mesmos comportamentos. Sistemas ainda não implementados.
+## Domesticação, companheirismo e evolução vegetal (planejamento)
+
+A domesticação deverá considerar cuidados contínuos durante um período. O comportamento posterior será configurável por espécie: algumas plantas poderão permanecer no local, enquanto outras poderão acompanhar o jogador e oferecer ajuda ou proteção. Plantas domesticadas também poderão evoluir, adquirir características novas e sofrer mutações. A implementação deverá suportar requisitos, comportamentos e caminhos de evolução específicos por espécie, sem tratar todas as plantas como iguais. Regras detalhadas e implementação pendentes.
