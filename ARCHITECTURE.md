@@ -538,3 +538,11 @@ Cada etapa será concluída por meio de um botão de ação. O jogador poderá i
 - O jogador poderá destruir uma obra inacabada e recuperar parte dos materiais. A fração recuperada, os materiais elegíveis e as perdas ainda precisam ser especificados.
 - Essas regras descrevem o comportamento desejado; não significam que o sistema esteja implementado.
 
+### Padrões provisórios — obras interrompidas
+
+Para detalhes de baixo impacto, adotar inicialmente:
+- Recuperação parcial de materiais proporcional ao progresso da obra, com fórmula a definir na implementação.
+- Ferramentas permanecem recuperáveis no local; ferramentas danificadas podem exigir reparo.
+- Materiais e ferramentas espalhados identificam visualmente a obra. A interação contextual aparece ao se aproximar.
+Esses padrões podem ser ajustados durante testes, sem bloquear o planejamento por detalhes menores.
+
