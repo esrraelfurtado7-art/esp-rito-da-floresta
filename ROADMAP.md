@@ -278,3 +278,12 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Definir localização, recuperação e resgate da companheira.
 - [ ] Implementar exploração regional simplificada e incidentes de expedição.
 
+## Complementos planejados — resgate da planta companheira
+
+- [x] Definir rastreamento da companheira perdida pelo diário mágico.
+- [x] Definir tratamento natural ou mágico conforme o ferimento.
+- [x] Definir libertação por interação direta do jogador.
+- [ ] Detalhar ferimentos, recursos medicinais, tratamentos e custos mágicos.
+- [ ] Detalhar tipos de aprisionamento e interações de resgate.
+- [ ] Implementar rastreamento, tratamento e resgate da companheira.
+
