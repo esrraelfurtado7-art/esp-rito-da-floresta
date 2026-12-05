@@ -59,3 +59,5 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definida a consequência da morte: retorno para casa com perda parcial dos itens carregados.
 
 - Definido que, ao morrer, o jogador perderá uma porcentagem da quantidade de cada recurso carregado; a porcentagem exata ainda será definida.
+
+- Definido que a porcentagem perdida ao morrer será variável conforme a dificuldade ou o perigo responsável pela morte; valores e critérios exatos ainda serão definidos.
