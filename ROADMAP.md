@@ -508,3 +508,15 @@ Próximos passos:
 - Definir quando os materiais são consumidos.
 - Planejar e implementar a interface e o fluxo por etapas.
 
+### Execução e interrupção da construção
+
+Decisões definidas:
+- Cada etapa é executada por botão de ação.
+- Obras podem ser interrompidas e retomadas, preservando o progresso.
+- Todos os materiais são consumidos no início da obra.
+
+Próximos passos:
+- Definir como retomar uma obra inacabada.
+- Definir regras para destruição de obras incompletas.
+- Implementar persistência do progresso e execução por etapas.
+
