@@ -47,3 +47,6 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [x] Definir raridade/qualidade dos recursos com base em características reais, não em cores aleatórias.
 - [x] Definir cinco níveis de qualidade: comum, incomum, raro, antigo e lendário.
 - [ ] Definir os efeitos de cada nível de qualidade nos recursos.
+
+- [x] Definir que recursos de qualidade superior poderão pesar menos por unidade.
+- [ ] Definir os pesos por qualidade e por tipo de recurso.
