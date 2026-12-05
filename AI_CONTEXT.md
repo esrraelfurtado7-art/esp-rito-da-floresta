@@ -538,3 +538,11 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Depois de construído, o altar não poderá ser movido. Para mudar sua localização, o jogador deverá destruí-lo e construir outro.
 - A base terá uma aparência padrão, sem personalização de estilo ou combinação de materiais.
 - Estas regras ainda são planejamento e não foram implementadas.
+
+## Processo de construção do altar (planejamento)
+
+- A construção do altar terá uma animação própria, em vez de acontecer instantaneamente.
+- O jogador precisará de ferramentas específicas para construir o altar; essas ferramentas deverão ser fabricadas.
+- A construção poderá ser interrompida e retomada, mas os materiais já entregues/colocados ficarão expostos e poderão ser perdidos.
+- Ferramentas exigidas, etapas, duração da animação, condições de retomada e regras de perda dos materiais ainda serão definidos.
+- Estas regras são planejamento e ainda não foram implementadas.
