@@ -334,3 +334,10 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - O diário poderá indicar onde encontrar espécies já descobertas, mostrando bioma, condições necessárias e pistas de localização.
 - Duração e requisitos do estudo, etapas de revelação e precisão das pistas ainda serão definidos.
 - Estas decisões são planejamento; estudo e catálogo botânico ainda não foram implementados.
+## 32. Raridade, comportamento e perigos vegetais (planejamento)
+
+- Plantas raras poderão desaparecer de uma região devido a mudanças ambientais, mas poderão sobreviver em outras regiões.
+- Algumas plantas terão comportamentos dinâmicos e reagirão ao horário, clima, presença do jogador e criaturas próximas.
+- Existirão plantas perigosas, incluindo espécies venenosas, carnívoras, parasitas e espécies capazes de atacar ou prender criaturas.
+- Regras de migração/dispersão, gatilhos de comportamento, perigos e interações por espécie ainda serão definidos.
+- Estas decisões são planejamento; comportamento vegetal e plantas perigosas ainda não foram implementados.
