@@ -35,3 +35,5 @@ Planejamento do sistema de itens, inventário por peso e pipeline de sprites. Ne
 ## Observações
 
 Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não foi testado, registrar isso.
+
+- [x] Definir interface do inventário como mochila visual, com itens organizados dentro dela.
