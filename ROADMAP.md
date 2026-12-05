@@ -258,3 +258,13 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [x] Definir exploração autônoma para encontrar recursos, criaturas, segredos e objetos raros.
 - [ ] Detalhar sinais, reações, limites e frequência das descobertas.
 - [ ] Implementar comunicação e exploração autônoma.
+
+## Complementos planejados — descobertas da planta companheira
+
+- [x] Definir sinais de descoberta por sons, movimentos e sinais visuais.
+- [x] Definir registro de locais secretos no diário mágico sem aviso imediato obrigatório.
+- [x] Definir que a companheira poderá trazer alguns itens raros e indicar a localização de outros.
+- [ ] Definir categorias de itens transportáveis e itens que exigem coleta manual.
+- [ ] Definir frequência, limites, avisos e regras de registro das descobertas.
+- [ ] Implementar comunicação de descobertas, registro no diário e entrega/indicação de itens.
+
