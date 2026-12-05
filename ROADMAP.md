@@ -6,31 +6,34 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 
 - [x] Criar repositório público.
 - [x] Registrar visão e regras de desenvolvimento.
-- [ ] Criar estrutura mínima HTML/CSS/JS.
-- [ ] Publicar a primeira página pelo GitHub Pages.
+- [x] Criar estrutura mínima HTML/CSS/JS.
+- [x] Publicar a primeira página pelo GitHub Pages e confirmar abertura no celular.
 
 ## Fase 1 — Protótipo jogável
 
-- [ ] Exibir a área do jogo em Canvas.
-- [ ] Criar mapa pequeno de floresta medieval.
-- [ ] Criar personagem provisório do espírito da floresta.
-- [ ] Implementar movimentação em quatro direções.
-- [ ] Implementar joystick virtual.
-- [ ] Ajustar câmera top-down 3/4.
-- [ ] Fazer a interface se adaptar ao celular.
+- [x] Exibir a área do jogo em Canvas.
+- [x] Criar mapa provisório de floresta.
+- [x] Criar personagem provisório do espírito da floresta.
+- [x] Implementar movimentação por joystick e teclado.
+- [x] Testar abertura no navegador do celular.
+- [ ] Refinar câmera top-down 3/4 e interface.
 
 ## Fase 2 — Sobrevivência básica
 
-- [ ] Criar recursos coletáveis no mapa.
-- [ ] Implementar interação/coleta.
-- [ ] Criar inventário básico.
+- [ ] Definir catálogo de itens: madeira, pedra, folhas e grama.
+- [ ] Criar sistema de inventário por peso.
+- [ ] Definir pesos e capacidade máxima inicial.
+- [ ] Criar recursos correspondentes no mapa.
+- [ ] Implementar interação e coleta respeitando capacidade.
+- [ ] Criar interface de inventário.
 - [ ] Implementar salvamento e carregamento local.
 
-## Fase 3 — Expansão
+## Fase 3 — Arte e expansão
 
-- [ ] Refinar arte em pixel art.
+- [ ] Preparar pipeline de sprites PNG e spritesheets animadas.
+- [ ] Substituir desenhos provisórios por arte pixel art.
 - [ ] Adicionar novos recursos e áreas.
-- [ ] Planejar crafting e equipamentos.
+- [ ] Planejar crafting, cordas, equipamentos e mochilas.
 - [ ] Planejar XP, níveis e habilidades.
 
 ## Fora do escopo inicial
