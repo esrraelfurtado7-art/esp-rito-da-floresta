@@ -515,3 +515,7 @@ O posicionamento será feito tocando no ponto desejado do mapa. A prévia transp
 
 A validação do local será visual e obrigatória: quando a posição ou orientação não atender aos requisitos da estrutura, a prévia ficará vermelha e a confirmação será bloqueada. Os critérios de validade serão específicos de cada estrutura. Estes comportamentos ainda não foram implementados.
 
+### Confirmação e cancelamento da construção (planejamento)
+
+Os botões de rotação aplicarão incrementos de 90 graus por toque. O modo de construção terá um botão próprio para cancelar o posicionamento. Para confirmar, o jogador deverá acionar um botão explícito identificado como "Construir"; esse botão permanecerá bloqueado enquanto a prévia estiver em uma posição inválida. Ainda não implementado.
+
