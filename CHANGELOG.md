@@ -65,3 +65,5 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido armazenamento doméstico por baús com capacidade limitada; baús adicionais poderão ser construídos para ampliar o espaço. Capacidade e custos ainda serão definidos.
 
 - Definido que baús adicionais serão comprados prontos com moedas do jogo, sem sistema de fabricação de baús.
+
+- Definidas três fontes de moedas: vender recursos, concluir missões/tarefas e encontrar moedas explorando a floresta.
