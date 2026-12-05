@@ -82,3 +82,7 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [x] Definir que a interação com o altar mostra os fragmentos compatíveis que podem ser usados.
 - [x] Definir que alguns altares terão criaturas guardiãs, enquanto outros não.
 - [x] Definir que o jogador pode interromper um ritual, perdendo os recursos já oferecidos.
+
+- [x] Definir que haverá guardiões agressivos e neutros.
+- [x] Definir três formas de lidar com guardiões: combate, furtividade ou acalmá-los.
+- [x] Definir que o custo de recursos naturais do ritual varia conforme o fragmento utilizado.
