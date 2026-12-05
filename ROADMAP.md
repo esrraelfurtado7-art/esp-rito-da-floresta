@@ -441,3 +441,14 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Definir receitas, materiais e requisitos por estrutura.
 - [ ] Implementar sistema de durabilidade e reparo.
 - [ ] Implementar construção das diferentes estruturas.
+
+
+## Complementos planejados — reparo e permanência
+
+- [x] Definir reparo manual ou em estação conforme a ferramenta.
+- [x] Definir reconstrução de ferramentas quebradas com parte dos materiais.
+- [x] Definir construções permanentes, sem desgaste ou manutenção automática.
+- [ ] Definir ferramentas reparáveis manualmente e ferramentas que exigem estação.
+- [ ] Definir receitas e materiais de reparo/reconstrução.
+- [ ] Implementar reparo e reconstrução de ferramentas.
+- [ ] Implementar permanência das estruturas no mundo.
