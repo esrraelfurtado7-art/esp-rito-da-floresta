@@ -137,3 +137,7 @@ As missões serão apresentadas pelos três meios: NPCs espalhados pela floresta
 ## Diário mágico
 
 O diário será um objeto mágico do mundo, não apenas um menu. Suas habilidades serão desbloqueadas conforme a história avança. As habilidades específicas e seus efeitos ainda serão definidos.
+
+## Habilidades do diário mágico
+
+As habilidades previstas para o diário são: detectar recursos raros próximos, revelar partes escondidas do mapa, registrar criaturas e informações sobre elas e mostrar rastros/pistas de acontecimentos antigos. Todas serão desbloqueadas gradualmente conforme a progressão da história; a ordem e os requisitos ainda serão definidos.
