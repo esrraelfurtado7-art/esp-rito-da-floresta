@@ -588,3 +588,13 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Implementar botões de rotação de 90 graus, cancelar e confirmar.
 - [ ] Garantir que "Construir" fique bloqueado quando a prévia for inválida.
 
+## Ajustes da prévia e materiais — decisões definidas
+
+- [x] Definir reposicionamento da prévia por novo toque no mapa.
+- [x] Definir prévia visual apenas com o contorno da estrutura.
+- [x] Definir consumo automático dos materiais da mochila ao confirmar a construção.
+- [ ] Definir como a interface informa falta de materiais.
+- [ ] Implementar reposicionamento da prévia sem sair do modo de construção.
+- [ ] Implementar contorno visual e validação de materiais disponíveis.
+- [ ] Implementar consumo dos materiais na confirmação da construção.
+
