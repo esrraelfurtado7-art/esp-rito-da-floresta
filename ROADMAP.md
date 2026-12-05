@@ -539,3 +539,16 @@ Pendências:
 - Identificação visual pelos materiais e ferramentas, com botão contextual por proximidade.
 - Deixar fórmula de recuperação e distâncias exatas para implementação e balanceamento.
 
+## Catálogo de estruturas construíveis
+
+Primeiro catálogo aprovado:
+- **Básicas:** bancada de trabalho, baú, fogueira e casa.
+- **Exploração:** cercas, portões, pontes, poços, armazenamento externo, altares mágicos e abrigos menores.
+- **Cultivo:** canteiros, composteiras, reservatórios, proteções e irrigação.
+- **Avançadas:** estações especializadas, fornos, alquimia, estruturas mágicas e construções ligadas à história.
+
+Ordem de trabalho:
+1. Definir funções, receitas e requisitos das estruturas prioritárias.
+2. Implementar poucas estruturas básicas completas.
+3. Expandir por categoria conforme os sistemas dependentes estiverem prontos.
+
