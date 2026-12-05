@@ -263,7 +263,7 @@
     const lines = Object.keys(itemNames).map(key => itemNames[key] + ": " + inventory[key]);
     lines.push("Machadinha: " + (tools.hatchet ? tools.hatchet.durability + "/" + tools.hatchet.maxDurability : "não fabricada"));
     lines.push("Picareta: " + (tools.pickaxe ? tools.pickaxe.durability + "/" + tools.pickaxe.maxDurability : "não fabricada"));
-    inventoryText.textContent = lines.join("\\n");
+    inventoryText.textContent = lines.join(String.fromCharCode(10));
   }
 
   function updateNearbyTarget() {
