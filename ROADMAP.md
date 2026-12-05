@@ -167,6 +167,10 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [x] Definir impactos climáticos e eventos extremos no cultivo.
 - [x] Definir tratamentos específicos e recuperação de plantas em estado crítico.
 - [ ] Detalhar doenças, efeitos climáticos, tratamentos e limites de recuperação.
+- [x] Definir preparação do solo, incluindo enxada e remoção de ervas daninhas.
+- [x] Definir diferentes cercas e proteções construíveis.
+- [x] Definir danos às plantações por animais.
+- [ ] Detalhar ferramentas, materiais, proteções e regras de dano por espécie.
 
 - [ ] Definir categorias e propriedades da matéria orgânica.
 - [ ] Definir fertilidade do solo e condições exigidas por cada espécie vegetal.
