@@ -404,3 +404,9 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que o jogador poderá escolher o tamanho do altar, em vez de usar um tamanho fixo.
 - Definidas quatro fontes de materiais raros: exploração, criaturas especiais, missões e locais secretos.
 - Dimensões, custos e materiais exatos ainda pendentes.
+
+## 2026-12-05 — Regras adicionais do altar
+
+- Definido que o tamanho escolhido altera somente a aparência, sem efeitos nos rituais.
+- Definido que o altar não pode ser movido; para mudar de local, deve ser destruído e reconstruído.
+- Definida aparência padrão da base, sem personalização.
