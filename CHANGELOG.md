@@ -12,8 +12,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Fragmentos poderão ser encontrados em locais secretos, deixados por criaturas especiais e descobertos em ruínas antigas.
 - Definidos quatro tipos de fragmentos: Vida, Memória, Visão e Essência. Alguns tipos poderão contribuir para mais de uma habilidade.
 - Definidas as formas de obtenção: exploração, locais secretos, criaturas especiais, ruínas antigas e recompensas de missões.
-- Definido que encontrar um fragmento não basta: o jogador deverá realizar um ritual de absorção.
-- Afinidades com habilidades, quantidades necessárias e detalhes do ritual ainda pendentes.
+- Definido que fragmentos encontrados ficam guardados no inventário até serem usados.
+- Definido que a absorção ocorre por rituais em altares espalhados pela floresta.
+- Definido que cada ritual consome o fragmento e também exige recursos naturais.
+- Afinidades com habilidades, recursos exigidos e etapas dos rituais ainda pendentes.
 - Essas decisões são de planejamento; nenhum sistema de missões ou diário foi implementado.
 
 ## 2026-12-05 — Economia e armazenamento
