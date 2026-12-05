@@ -418,3 +418,12 @@ A comunicação entre jogador e companheira deverá combinar gestos, sons e sina
 - A companheira morta poderá deixar sementes ou materiais próprios de sua espécie.
 - Ainda precisam ser especificados os requisitos/custos/local do ritual e os itens deixados por cada espécie.
 - Não implementado.
+
+
+## Ritual de recuperação da companheira (planejamento)
+
+- A recuperação será realizada em um altar construído pelo jogador.
+- O ritual exigirá fragmentos mágicos, recursos naturais e um item único associado à espécie da companheira.
+- A companheira recuperada preservará suas memórias, mas poderá desenvolver mudanças em sua personalidade.
+- Requisitos de construção/uso do altar, custos específicos por espécie e regras de mudança de personalidade ainda serão definidos.
+- Não implementado.
