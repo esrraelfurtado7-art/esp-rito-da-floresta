@@ -423,3 +423,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que ferramentas específicas serão fabricadas em diferentes estações, conforme o tipo.
 - Definido que materiais expostos podem ser perdidos por criaturas e pelo clima.
 - Definido que construções interrompidas não poderão ser protegidas por coberturas, cercas ou outras estruturas temporárias.
+
+
+## 2026-12-05 — Durabilidade de ferramentas e expansão da construção
+
+- Definido que ferramentas sofrem desgaste durante o uso e podem quebrar.
+- Definido que o jogador poderá construir casas, pontes, cercas e estações de trabalho, além do altar.
+- Fórmulas de durabilidade, reparos e regras de construção por estrutura permanecem pendentes.
