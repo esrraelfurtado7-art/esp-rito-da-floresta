@@ -78,3 +78,7 @@ Planejamento do catálogo de itens, inventário, coleta, economia, missões e di
 ## Observações
 
 Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não foi testado, registrar isso.
+
+- [x] Definir que a interação com o altar mostra os fragmentos compatíveis que podem ser usados.
+- [x] Definir que alguns altares terão criaturas guardiãs, enquanto outros não.
+- [x] Definir que o jogador pode interromper um ritual, perdendo os recursos já oferecidos.
