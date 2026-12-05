@@ -370,3 +370,10 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - O jogador poderá ter apenas uma planta companheira ativa por vez.
 - Regras para trocar a companheira, habilidades compartilhadas, funções específicas e reações individuais ainda serão definidas.
 - Estas mecânicas ainda não foram implementadas.
+## 37. Vínculo mágico com plantas companheiras (planejamento)
+
+- A relação entre jogador e planta companheira terá níveis de vínculo, desenvolvidos pela convivência e pelos cuidados.
+- O vínculo poderá desbloquear habilidades e comportamentos exclusivos da companheira.
+- Se a companheira morrer, o jogador poderá tentar recuperar o vínculo por meio de um ritual ou fragmento mágico.
+- Requisitos, níveis, habilidades exclusivas, custo e condições para recuperar o vínculo ainda serão definidos.
+- Estas mecânicas ainda não foram implementadas.
