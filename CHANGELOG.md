@@ -55,3 +55,5 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que a noite terá criaturas e perigos exclusivos, tornando a exploração diferente da exploração diurna.
 
 - Definido que o jogador poderá fugir, se esconder ou enfrentar perigos noturnos com armas e equipamentos.
+
+- Definida a consequência da morte: retorno para casa com perda parcial dos itens carregados.
