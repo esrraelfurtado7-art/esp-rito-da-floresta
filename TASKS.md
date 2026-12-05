@@ -71,3 +71,7 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [x] Definir critério da perda ao morrer: aplicar uma porcentagem à quantidade de cada recurso carregado.
 - [x] Definir que a porcentagem perdida ao morrer será variável conforme a dificuldade ou o perigo que causou a morte.
 - [ ] Definir os percentuais e critérios exatos de perda por tipo de perigo.
+
+- [x] Definir armazenamento em casa com baús de capacidade limitada.
+- [x] Definir que baús adicionais poderão ser construídos para ampliar o armazenamento.
+- [ ] Definir capacidade por baú e custos de construção.
