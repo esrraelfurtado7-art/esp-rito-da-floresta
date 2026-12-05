@@ -59,7 +59,9 @@ O inventário será baseado em peso:
 - A quantidade de cada item é armazenada no inventário.
 - O peso total é calculado a partir das quantidades e pesos individuais.
 - A capacidade máxima pertence ao personagem/equipamento, não a cada item.
-- O sistema deve permitir adicionar e remover itens e verificar capacidade antes de aceitar uma coleta.
+- Ultrapassar a capacidade não bloqueia a coleta: o personagem perde velocidade progressivamente conforme o peso excedente.
+- O cálculo de velocidade deve considerar o peso total e a capacidade, com limite mínimo para evitar que o personagem fique completamente imóvel.
+- O sistema deve permitir adicionar e remover itens e calcular o efeito do peso na movimentação.
 - Os pesos individuais e a capacidade inicial ainda não foram definidos.
 
 Itens iniciais planejados: madeira, pedra, folhas de árvores e grama.
