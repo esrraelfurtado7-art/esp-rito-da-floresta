@@ -133,3 +133,7 @@ O jogo terá os dois tipos: missões principais que conduzem a história e taref
 ## Recebimento e acompanhamento de missões
 
 As missões serão apresentadas pelos três meios: NPCs espalhados pela floresta, um quadro de missões na casa do jogador e um diário mágico que registra missões e acontecimentos. O diário também servirá para acompanhar o progresso.
+
+## Diário mágico
+
+O diário será um objeto mágico do mundo, não apenas um menu. Suas habilidades serão desbloqueadas conforme a história avança. As habilidades específicas e seus efeitos ainda serão definidos.
