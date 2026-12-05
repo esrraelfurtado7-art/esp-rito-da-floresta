@@ -10,19 +10,25 @@
 - [x] Definir escopo inicial: movimento, mapa, coleta, inventário e save.
 - [x] Criar repositório público no GitHub.
 - [x] Criar documentação inicial.
+- [x] Criar index.html, styles/main.css e src/main.js.
+- [x] Implementar mapa provisório e movimentação por joystick/teclado.
+- [x] Confirmar que o protótipo abre e roda no navegador do celular.
+- [x] Definir os quatro recursos iniciais: madeira, pedra, folhas e grama.
+- [x] Escolher inventário baseado em peso.
 
 ## Próximas tarefas
 
-- [x] Criar index.html com a estrutura mínima da página.
-- [x] Criar styles/main.css com layout responsivo e joystick touch.
-- [x] Criar src/main.js para iniciar o protótipo.
-- [x] Criar a primeira cena Canvas com mapa de floresta provisório.
-- [x] Implementar movimentação básica por joystick e teclado.
-- [x] Testar no navegador do celular: usuário confirmou que abriu e rodou.
+- [ ] Definir pesos por unidade e capacidade inicial de carga.
+- [ ] Definir comportamento ao atingir a capacidade máxima.
+- [ ] Criar cadastro de itens e dados dos recursos.
+- [ ] Preparar carregamento de sprites PNG e spritesheets animadas.
+- [ ] Criar interface de inventário por peso.
+- [ ] Criar recursos no mapa e sistema de coleta.
+- [ ] Implementar salvamento e carregamento local.
 
 ## Em andamento
 
-Protótipo inicial implementado e aberto com sucesso no navegador do celular, conforme confirmação do usuário.
+Planejamento do sistema de itens, inventário por peso e pipeline de sprites. Nenhum desses sistemas está implementado ainda.
 
 ## Observações
 
