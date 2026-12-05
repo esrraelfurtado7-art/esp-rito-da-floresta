@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#17251b">
+  <meta name="description" content="Espírito da Floresta, um RPG de sobrevivência em pixel art.">
+  <title>Espírito da Floresta</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <main id="game-shell" aria-label="Jogo Espírito da Floresta">
+    <canvas id="game" aria-label="Mundo do jogo"></canvas>
+    <div id="hud">
+      <div class="game-title">ESPÍRITO DA FLORESTA</div>
+      <div id="position">0, 0</div>
+    </div>
+    <div id="joystick" aria-label="Controle de movimento">
+      <div id="joystick-knob"></div>
+    </div>
+    <div id="controls-hint">Use o joystick ou WASD / setas</div>
+  </main>
+  <script src="src/main.js" defer></script>
+</body>
+</html>
