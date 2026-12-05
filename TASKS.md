@@ -36,6 +36,7 @@
 - [x] Definir diário mágico como objeto com habilidades desbloqueáveis.
 - [x] Definir quatro habilidades do diário: detectar recursos raros, revelar mapa oculto, catalogar criaturas e revelar rastros/pistas antigas.
 - [x] Definir que as habilidades do diário serão desbloqueadas por fragmentos mágicos encontrados na floresta.
+- [x] Definir três origens para fragmentos: locais secretos, criaturas especiais e ruínas antigas.
 
 ## Próximas tarefas
 
