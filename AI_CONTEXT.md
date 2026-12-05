@@ -464,3 +464,11 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Escala numérica, requisitos, desbloqueios intermediários, habilidade exclusiva e transformação ainda serão definidos.
 - Estas decisões são planejamento; progressão do vínculo ainda não foi implementada.
 
+## Transformação especial das plantas companheiras (planejamento)
+
+- A transformação visual dependerá da espécie: algumas companheiras terão mudanças sutis, enquanto outras poderão mudar completamente.
+- A transformação será permanente após ser desbloqueada e não poderá ser revertida.
+- A transformação concederá poderes e comportamentos exclusivos.
+- Aparência por espécie, poderes, comportamentos e condições exatas para desbloqueio ainda serão definidos.
+- Estas decisões são planejamento; transformações especiais ainda não foram implementadas.
+
