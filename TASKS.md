@@ -78,3 +78,6 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 
 - [x] Definir que baús adicionais serão comprados prontos com moedas do jogo, em vez de fabricados.
 - [ ] Definir preço dos baús e formas de obter moedas.
+
+- [x] Definir fontes de moedas: venda de recursos, missões/tarefas e achados durante a exploração.
+- [ ] Projetar sistema de moedas, valores de venda, recompensas de missões e frequência de achados.
