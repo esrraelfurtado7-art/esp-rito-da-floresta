@@ -341,3 +341,10 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Existirão plantas perigosas, incluindo espécies venenosas, carnívoras, parasitas e espécies capazes de atacar ou prender criaturas.
 - Regras de migração/dispersão, gatilhos de comportamento, perigos e interações por espécie ainda serão definidos.
 - Estas decisões são planejamento; comportamento vegetal e plantas perigosas ainda não foram implementados.
+## 33. Destruição, defesa e domesticação de plantas (planejamento)
+
+- O jogador poderá destruir qualquer planta.
+- Algumas plantas poderão se defender do jogador, fugindo, fechando-se, atacando ou liberando substâncias defensivas, conforme a espécie.
+- O jogador poderá domesticar e cultivar plantas perigosas, inclusive espécies raras, desde que cumpra os requisitos específicos de cada espécie.
+- Ferramentas, resistência, métodos de defesa, requisitos de domesticação e riscos ainda serão definidos.
+- Estas decisões são planejamento; destruição, defesa e domesticação vegetal ainda não foram implementadas.
