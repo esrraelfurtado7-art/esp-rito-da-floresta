@@ -426,3 +426,13 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Criar catálogo de receitas, ingredientes raros e efeitos especiais.
 - [ ] Implementar preferências alimentares, sinais de fome e preparo de alimentos.
 
+## Vínculo entre jogador e plantas companheiras
+
+- [x] Definir ganho de vínculo por alimentação, brincadeiras, cuidados e exploração conjunta.
+- [x] Definir recusa de alimentos conforme preferências.
+- [x] Definir perda gradual de vínculo por negligência.
+- [ ] Listar interações e ações que aumentam ou reduzem vínculo.
+- [ ] Definir ritmo, limites e efeitos do vínculo.
+- [ ] Definir como a companheira comunica recusa alimentar.
+- [ ] Implementar vínculo e recusa de alimentos.
+
