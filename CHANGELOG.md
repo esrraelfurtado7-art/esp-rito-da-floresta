@@ -264,3 +264,9 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que plantas companheiras podem morrer por perigos externos, doenças, falta de cuidados ou envelhecimento.
 - Definido que plantas companheiras agirão autonomamente, sem comandos diretos do jogador.
 - Critérios por espécie e implementação ainda pendentes.
+## 2026-12-05 — Funções e comportamento de plantas companheiras
+
+- Definido que cada espécie terá funções próprias, com algumas habilidades compartilhadas.
+- Definido que reações ao perigo dependerão da espécie e da personalidade individual.
+- Definido limite de uma planta companheira ativa por jogador.
+- Detalhes de habilidades, personalidades e troca ainda serão planejados; sistema não implementado.
