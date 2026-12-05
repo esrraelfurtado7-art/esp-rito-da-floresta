@@ -367,3 +367,11 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - O jogador poderá obter outra companheira normalmente após a morte da anterior.
 - A companheira poderá deixar sementes ou materiais de sua própria espécie.
 - Requisitos e custos do ritual, além dos itens deixados por espécie, permanecem pendentes.
+
+
+## Planejamento — ritual de recuperação da companheira
+
+- A recuperação será feita em um altar construído pelo jogador.
+- O ritual exigirá fragmentos mágicos, recursos naturais e um item único ligado à espécie.
+- A companheira retornará com as memórias preservadas, mas poderá apresentar mudanças na personalidade.
+- Custos, requisitos e efeitos específicos ainda serão detalhados.
