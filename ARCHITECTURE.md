@@ -237,3 +237,13 @@ O código deverá tratar dados ausentes ou inválidos sem travar o jogo. Não ar
 - Permitir que o jogador remova e transporte matéria orgânica e a aplique ao solo para alterar suas condições e apoiar o cultivo.
 - Manter nutrientes, propriedades do solo, requisitos vegetais e matéria orgânica como dados configuráveis.
 - Definir tipos de matéria, limites de transporte e parâmetros de fertilidade antes da implementação. Nenhum desses sistemas está implementado.
+
+
+## Cultivo de plantas (planejamento)
+
+- O sistema de cultivo deverá permitir plantar em qualquer local onde o solo atenda aos requisitos da espécie vegetal, sem restringir o jogador a uma área fixa.
+- Sementes poderão ser encontradas na exploração, compradas de NPCs e obtidas de plantas cultivadas.
+- O crescimento deverá considerar água, nutrientes, clima, estação e parâmetros próprios de cada espécie.
+- Representar requisitos e estágios de crescimento como dados configuráveis por espécie, evitando regras fixas espalhadas pelo código.
+- Integrar o cultivo ao sistema de solo e matéria orgânica, sem presumir que qualquer solo aceite qualquer planta.
+- Espécies, parâmetros ambientais, estágios, tempos e regras de obtenção de sementes ainda serão definidos. Nada disso está implementado.
