@@ -13,16 +13,16 @@
 
 ## Próximas tarefas
 
-- [ ] Criar index.html com a estrutura mínima da página.
-- [ ] Criar styles/main.css com layout responsivo.
-- [ ] Criar src/main.js para iniciar o protótipo.
-- [ ] Criar a primeira cena Canvas.
-- [ ] Implementar movimentação básica.
+- [x] Criar index.html com a estrutura mínima da página.
+- [x] Criar styles/main.css com layout responsivo e joystick touch.
+- [x] Criar src/main.js para iniciar o protótipo.
+- [x] Criar a primeira cena Canvas com mapa de floresta provisório.
+- [x] Implementar movimentação básica por joystick e teclado.
 - [ ] Testar no navegador do celular.
 
 ## Em andamento
 
-Nenhuma tarefa de implementação marcada como em andamento.
+Protótipo inicial implementado. Falta testar no navegador do celular e ajustar conforme o resultado.
 
 ## Observações
 
