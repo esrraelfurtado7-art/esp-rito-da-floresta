@@ -224,4 +224,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido cruzamento de espécies compatíveis para criar variedades, inclusive raras.
 - Compatibilidade, hereditariedade e regras de cruzamento ainda serão planejadas.
 - Sistemas ainda não implementados.
+## 2026-12-05 — Descoberta e catálogo botânico
 
+- Definidas cinco formas de descoberta de espécies: exploração, compra com NPCs, missões, cruzamentos e locais secretos.
+- Definidas plantas exclusivas de biomas e regiões, condicionadas por características ambientais.
+- Definido catálogo botânico completo no diário mágico, com nome, imagem, utilidades, propriedades, habitat, raridade e descobertas.
+- Métodos, espécies, habitats e campos detalhados ainda serão especificados.
+- Nenhum desses sistemas foi implementado nesta etapa.
