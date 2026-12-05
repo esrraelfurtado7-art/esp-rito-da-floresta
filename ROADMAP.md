@@ -396,3 +396,12 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Definir dimensões e etapas de preparação da área.
 - [ ] Definir materiais e quantidades exigidos.
 - [ ] Implementar preparação do terreno e construção do altar.
+
+## Complementos planejados — preparação e tamanho do altar
+
+- [x] Definir limpeza da área, nivelamento e instalação de base.
+- [x] Definir escolha de tamanho pelo jogador.
+- [x] Definir materiais raros obtidos por exploração, criaturas especiais, missões e locais secretos.
+- [ ] Definir dimensões permitidas e custos por tamanho.
+- [ ] Definir ferramentas, etapas e materiais da base.
+- [ ] Implementar preparação e construção configurável do altar.
