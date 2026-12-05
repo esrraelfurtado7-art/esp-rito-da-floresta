@@ -91,3 +91,6 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 
 - [x] Definir o diário como objeto mágico com habilidades desbloqueadas pela progressão da história.
 - [ ] Definir habilidades do diário, efeitos e condições de desbloqueio.
+
+- [x] Definir conjunto de habilidades do diário: detectar recursos raros, revelar áreas ocultas, catalogar criaturas e revelar rastros/pistas antigas.
+- [ ] Definir ordem, requisitos e ritmo de desbloqueio das habilidades do diário.
