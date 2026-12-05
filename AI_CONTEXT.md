@@ -627,3 +627,10 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - A quantidade recuperada e as regras de perda ainda serão definidas.
 - Estas decisões são de planejamento; não implementar como funcionalidades existentes.
 
+### Padrões provisórios — destruição de obras inacabadas
+
+Para evitar decisões pequenas interrompendo o planejamento, ficam adotados estes padrões iniciais, ajustáveis durante os testes:
+- A recuperação de materiais será variável conforme o progresso da obra: quanto mais etapas concluídas, maior a parte recuperada. A fórmula exata será definida na implementação.
+- Ferramentas usadas na obra poderão ser recolhidas no local; ferramentas danificadas poderão exigir reparo. Não será necessário recolher cada ferramenta para conseguir retomar a obra.
+- A identificação será principalmente visual, pelos materiais e ferramentas espalhados. O botão contextual de interação aparecerá quando o jogador estiver próximo.
+
