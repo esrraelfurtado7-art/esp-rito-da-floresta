@@ -341,3 +341,10 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir habilidades e comportamentos exclusivos desbloqueados pelo vínculo.
 - [ ] Definir ritual ou fragmento mágico necessário para recuperar o vínculo após a morte.
 - [ ] Implementar progressão de vínculo, desbloqueios e recuperação mágica.
+## Personalidade e emoções das plantas companheiras
+
+- [ ] Definir tendências comportamentais por espécie e traços individuais.
+- [ ] Definir como experiências, convivência, mutações e eventos mágicos alteram personalidades.
+- [ ] Definir emoções, gatilhos e reações ao jogador e ao ambiente.
+- [ ] Planejar animações e sons para comunicar emoções.
+- [ ] Implementar personalidade individual e expressão emocional.
