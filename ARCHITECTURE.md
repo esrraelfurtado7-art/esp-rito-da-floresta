@@ -335,3 +335,12 @@ O comportamento deverá combinar tendências definidas pela espécie com traços
 ## Comunicação e percepção da companheira (planejamento)
 
 A comunicação entre jogador e companheira deverá combinar gestos, sons e sinais mágicos. A companheira poderá perceber o estado emocional do jogador e reagir de forma coerente com sua espécie e personalidade. Durante a exploração, poderá procurar e encontrar recursos, criaturas, segredos e objetos raros de forma autônoma. A implementação deverá considerar limites, frequência, contexto e balanceamento das descobertas, além de meios claros de comunicação. Detalhes e implementação pendentes.
+
+## Plantas companheiras — descoberta e comunicação (planejamento)
+
+- A camada de comportamento autônomo deverá emitir sinais de descoberta por som, movimento e indicadores visuais.
+- Descobertas de locais secretos poderão ser registradas no diário mágico sem exigir aviso imediato ao jogador.
+- O resultado de uma descoberta de item raro deverá depender do item: entrega direta à mochila ou indicação de localização para coleta manual.
+- A lógica de descoberta, inventário, diário e apresentação deverá permanecer desacoplada para permitir regras específicas por espécie e categoria de item.
+- Critérios, limites, frequência e implementação ainda pendentes.
+
