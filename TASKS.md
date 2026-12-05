@@ -90,3 +90,7 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [x] Definir que cada guardião terá uma forma própria de ser acalmado.
 - [x] Definir que guardiões derrotados não reaparecem.
 - [x] Definir que guardiões podem perceber o jogador escondido caso ele faça barulho.
+
+- [x] Definir que acalmar um guardião permite usar o altar protegido.
+- [x] Definir que guardiões terão características próprias, sem níveis padronizados de dificuldade.
+- [x] Definir a existência de guardiões que protegem altares e outros que vagam pela floresta.
