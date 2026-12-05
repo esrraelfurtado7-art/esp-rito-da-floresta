@@ -460,3 +460,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definida confirmação por botão explícito "Construir".
 - Decisões registradas como planejamento; implementação ainda pendente.
 
+## 2026-12-05 — Reposicionamento e materiais da construção
+
+- Definido que a prévia poderá ser reposicionada com outro toque no mapa.
+- Definida visualização somente pelo contorno da estrutura.
+- Definido consumo automático dos materiais necessários a partir da mochila ao confirmar.
+- Decisões registradas como planejamento; implementação ainda pendente.
+
