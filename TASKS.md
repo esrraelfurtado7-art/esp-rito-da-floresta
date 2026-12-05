@@ -64,3 +64,5 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [x] Definir transição gradual de dia/noite com mudanças de iluminação, cores e ambiente visual.
 
 - [x] Definir que a noite terá criaturas e perigos exclusivos, ausentes durante o dia.
+
+- [x] Definir formas de lidar com perigos noturnos: fuga, esconderijo e combate com armas/equipamentos quando preparado.
