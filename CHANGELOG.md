@@ -331,3 +331,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido o diário mágico como meio de descobrir os melhores alimentos e seus efeitos.
 - Parâmetros e implementação ainda pendentes.
 
+## 2026-12-05 — Preferências e preparo de alimentos das companheiras
+
+- Definidas preferências alimentares próprias de cada espécie e gostos individuais.
+- Definido que a fome será comunicada por animações, sons e aproximação do jogador.
+- Definido preparo de alimentos especiais por receitas, ingredientes raros e efeitos especiais.
+- Detalhes e implementação ainda pendentes.
+
