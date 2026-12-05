@@ -2,13 +2,14 @@
 
 Mudanças relevantes do projeto, da mais antiga para a mais recente.
 
-## 2026-12-05
+## 2026-12-05 — Planejamento de itens e inventário
 
-- Criado o repositório e a documentação inicial.
-- Registrada a visão do RPG de sobrevivência em pixel art.
-- Definido desenvolvimento mobile-first com HTML, CSS e JavaScript puro.
-- Registradas regras para continuidade do trabalho entre diferentes IAs.
-- Nenhum sistema jogável implementado ainda.
+- Definidos os recursos iniciais: madeira, pedra, folhas de árvores e grama.
+- Escolhido inventário baseado em peso, com capacidade máxima de carga.
+- Mochilas e equipamentos poderão aumentar a capacidade futuramente.
+- Registrada a necessidade de sprites PNG e spritesheets para animações.
+- Pesos individuais e capacidade inicial ainda aguardam decisão.
+- Nenhum sistema de itens, inventário ou coleta foi implementado nesta etapa.
 
 ## 2026-12-05 — Primeiro protótipo
 
@@ -17,7 +18,11 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Implementado mapa de floresta provisório em Canvas.
 - Implementada movimentação por joystick e teclado.
 - Personagem atual é um sprite provisório desenhado por código.
-- Ainda não há coleta, inventário ou salvamento.
-- Teste em navegador real ainda pendente.
+- Usuário confirmou que o protótipo abriu e rodou no navegador do celular.
 
-- Confirmado pelo usuário que o protótipo abriu e rodou no navegador do celular.
+## 2026-12-05 — Base do projeto
+
+- Criado o repositório e a documentação inicial.
+- Registrada a visão do RPG de sobrevivência em pixel art.
+- Definido desenvolvimento mobile-first com HTML, CSS e JavaScript puro.
+- Registradas regras para continuidade do trabalho entre diferentes IAs.
