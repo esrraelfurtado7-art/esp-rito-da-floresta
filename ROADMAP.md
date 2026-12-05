@@ -163,6 +163,10 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [x] Definir fertilização com matéria orgânica e fertilizantes especiais.
 - [x] Definir reprodução específica por espécie vegetal.
 - [ ] Definir durações, transições, efeitos dos fertilizantes e métodos reprodutivos.
+- [x] Definir doenças, pragas e infecções ambientais nas plantas.
+- [x] Definir impactos climáticos e eventos extremos no cultivo.
+- [x] Definir tratamentos específicos e recuperação de plantas em estado crítico.
+- [ ] Detalhar doenças, efeitos climáticos, tratamentos e limites de recuperação.
 
 - [ ] Definir categorias e propriedades da matéria orgânica.
 - [ ] Definir fertilidade do solo e condições exigidas por cada espécie vegetal.
