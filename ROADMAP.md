@@ -327,3 +327,12 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Criar receitas, ingredientes raros e efeitos.
 - [ ] Implementar preferências e preparo de alimentos especiais.
 
+## Complementos planejados — vínculo com companheiras
+
+- [x] Definir fontes de ganho de vínculo.
+- [x] Definir recusa alimentar por preferência.
+- [x] Definir perda gradual de vínculo por negligência.
+- [ ] Definir ações, taxas e efeitos do vínculo.
+- [ ] Definir comunicação de recusa alimentar.
+- [ ] Implementar vínculo e comportamento alimentar relacionado.
+
