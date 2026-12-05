@@ -367,3 +367,10 @@ A comunicação entre jogador e companheira deverá combinar gestos, sons e sina
 - A resistência física será um conjunto de atributos influenciado por evolução, alimentação especial e mutações.
 - Efeitos, duração, atributos e implementação ainda pendentes.
 
+## Alimentação das plantas companheiras (planejamento)
+
+- O sistema deverá permitir alimentação autônoma por busca de recursos no ambiente e alimentação direta oferecida pelo jogador.
+- A base alimentar será compartilhada entre todas as espécies, sem dietas exclusivas.
+- A alimentação poderá contribuir para a evolução e melhorar atributos específicos da companheira.
+- Catálogo de alimentos, valores nutricionais, frequência, efeitos e balanceamento ainda pendentes.
+
