@@ -311,3 +311,6 @@ O sistema de plantas deverá permitir descoberta por exploração, compra de sem
 ## Estudo progressivo do catálogo botânico (planejamento)
 
 O registro de uma planta no diário mágico exige interação e observação, não apenas encontrá-la. As informações da espécie serão reveladas gradualmente conforme o jogador a estuda. Para espécies já descobertas, o diário poderá indicar bioma, condições ambientais necessárias e pistas de localização. Projetar o registro para armazenar progresso de estudo por espécie e separar esse progresso das regras de descoberta e da apresentação da interface. Requisitos e etapas detalhadas ainda serão definidos; sistema não implementado.
+## Raridade e comportamento vegetal (planejamento)
+
+A distribuição de plantas raras deverá responder às mudanças ambientais: uma espécie pode desaparecer de uma região e continuar existindo em outras. Algumas plantas terão comportamento dinâmico, reagindo ao horário, clima, presença do jogador e criaturas próximas. O catálogo incluirá espécies perigosas, como venenosas, carnívoras, parasitas e plantas capazes de atacar ou prender criaturas. Manter distribuição, comportamento e efeitos específicos configuráveis por espécie. Regras detalhadas ainda serão definidas; sistema não implementado.
