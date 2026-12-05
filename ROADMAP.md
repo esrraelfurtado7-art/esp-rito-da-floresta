@@ -405,3 +405,10 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Definir dimensões permitidas e custos por tamanho.
 - [ ] Definir ferramentas, etapas e materiais da base.
 - [ ] Implementar preparação e construção configurável do altar.
+
+## Complementos — regras do altar
+
+- [x] Definir tamanho como escolha apenas visual.
+- [x] Definir reposicionamento somente por destruição e reconstrução.
+- [x] Definir base com aparência padrão, sem personalização.
+- [ ] Implementar as regras no sistema de construção.
