@@ -33,3 +33,5 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Interface do inventário definida como uma mochila visual com itens organizados dentro dela.
 
 - Abertura da mochila definida: tecla I no PC e botão na tela no celular.
+
+- Ações dos itens na mochila definidas: detalhes, usar, dividir e descartar.
