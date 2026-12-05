@@ -301,3 +301,12 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Animais poderão prejudicar plantações de acordo com a espécie e seu comportamento, incluindo comer plantas, pisotear e destruir cultivos.
 - Ferramentas, materiais, receitas, tipos de proteção, eficácia e regras de dano por espécie ainda serão definidos.
 - Estes sistemas ainda não foram implementados.
+
+
+## 30. Colheita, ciclos de produção e qualidade dos cultivos (planejamento)
+
+- A colheita será feita automaticamente ao interagir com a planta, sem exigir uma sequência manual de ações.
+- O ciclo de produção dependerá de cada espécie vegetal; não haverá uma regra universal. Espécies poderão ter ciclos e comportamentos de produção diferentes.
+- A qualidade das plantações poderá ser influenciada pelo solo, clima, fertilizantes, cuidados e condições especiais de cultivo.
+- Regras de colheita, ciclos individuais, níveis de qualidade e efeitos dos fatores ambientais ainda serão definidos.
+- Estes sistemas ainda não foram implementados.
