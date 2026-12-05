@@ -552,3 +552,17 @@ Ordem de trabalho:
 2. Implementar poucas estruturas básicas completas.
 3. Expandir por categoria conforme os sistemas dependentes estiverem prontos.
 
+## Receitas das primeiras estruturas
+
+Receitas-base provisórias:
+- Bancada de trabalho: 12 madeiras, 6 pedras e 4 folhas.
+- Baú: 10 madeiras e 4 gramas.
+- Fogueira: 8 pedras e 5 madeiras.
+- Casa: 60 madeiras, 30 pedras, 20 gramas e 15 folhas.
+
+Funções prioritárias: fabricação básica, armazenamento, iluminação/aquecimento/preparo de alimentos e abrigo/ponto de retorno.
+
+Próximos passos:
+1. Definir ferramentas básicas disponíveis antes da bancada para evitar dependência circular.
+2. Balancear custos e pesos dos materiais.
+3. Implementar fabricação e as quatro estruturas em etapas, começando pela bancada e pelo baú.
