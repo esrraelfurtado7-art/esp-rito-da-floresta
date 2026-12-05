@@ -598,3 +598,13 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Implementar contorno visual e validação de materiais disponíveis.
 - [ ] Implementar consumo dos materiais na confirmação da construção.
 
+## Feedback e fluxo de construção — decisões definidas
+
+- [x] Definir aviso detalhado de materiais faltantes, com quantidades.
+- [x] Definir que cada nova construção exige selecionar novamente a estrutura.
+- [x] Definir construção dividida em etapas manuais.
+- [ ] Definir as etapas manuais de cada categoria de construção.
+- [ ] Definir em qual etapa os materiais são consumidos.
+- [ ] Projetar a interface para indicar materiais faltantes e progresso das etapas.
+- [ ] Implementar o fluxo de construção por etapas.
+
