@@ -372,3 +372,10 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - Definir fragmentos, recursos naturais e item único exigidos para cada espécie.
 - Definir possíveis mudanças de personalidade após a recuperação, preservando as memórias.
 - Implementar altar construível e ritual de recuperação.
+
+
+## Expansão planejada — altar construído pelo jogador
+
+- Definir requisitos de espaço, terreno e materiais para construir o altar.
+- Definir causas de destruição e materiais necessários para reconstruí-lo.
+- Implementar construção, destruição e reconstrução do altar.
