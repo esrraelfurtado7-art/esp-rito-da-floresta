@@ -86,3 +86,7 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [x] Definir que haverá guardiões agressivos e neutros.
 - [x] Definir três formas de lidar com guardiões: combate, furtividade ou acalmá-los.
 - [x] Definir que o custo de recursos naturais do ritual varia conforme o fragmento utilizado.
+
+- [x] Definir que cada guardião terá uma forma própria de ser acalmado.
+- [x] Definir que guardiões derrotados não reaparecem.
+- [x] Definir que guardiões podem perceber o jogador escondido caso ele faça barulho.
