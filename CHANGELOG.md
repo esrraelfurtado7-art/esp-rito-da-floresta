@@ -446,3 +446,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que as restrições de proximidade variam conforme a estrutura e seus requisitos, sem distância mínima universal.
 - Nenhuma funcionalidade de construção foi implementada nesta atualização; decisões registradas como planejamento.
 
+## 2026-12-05 — Controles do modo de construção
+
+- Definido posicionamento da prévia por toque no ponto desejado do mapa.
+- Definida rotação por botões de giro gradual.
+- Definido feedback visual vermelho e bloqueio da construção quando o local não atender aos requisitos.
+- Decisões registradas como planejamento; implementação ainda pendente.
+
