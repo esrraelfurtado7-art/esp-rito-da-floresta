@@ -53,4 +53,5 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Planejar sistemas de furtividade/esconderijo, fuga e combate com equipamentos para ameaças noturnas.
 
 - [x] Definir regra de perda ao morrer: aplicar uma porcentagem à quantidade de cada recurso carregado e retornar para casa.
-- [ ] Definir a porcentagem exata perdida e implementar a regra.
+- [x] Definir que a porcentagem perdida varia conforme a dificuldade ou o perigo que causou a morte.
+- [ ] Definir os percentuais e critérios exatos de perda e implementar a regra.
