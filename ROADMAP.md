@@ -72,3 +72,7 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Implementar guardiões com comportamentos agressivos e neutros.
 - [ ] Implementar combate, furtividade e formas de acalmar guardiões.
 - [ ] Configurar custos de recursos naturais por tipo de fragmento usado no ritual.
+
+- [ ] Criar métodos individuais para acalmar cada tipo de guardião.
+- [ ] Implementar detecção de ruído pelos guardiões durante a furtividade.
+- [ ] Garantir que guardiões derrotados não reapareçam.
