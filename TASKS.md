@@ -15,11 +15,11 @@
 - [x] Confirmar que o protótipo abre e roda no navegador do celular.
 - [x] Definir os quatro recursos iniciais: madeira, pedra, folhas e grama.
 - [x] Escolher inventário baseado em peso.
+- [x] Definir que excesso de peso reduz progressivamente a velocidade, sem bloquear coleta.
 
 ## Próximas tarefas
 
 - [ ] Definir pesos por unidade e capacidade inicial de carga.
-- [ ] Definir comportamento ao atingir a capacidade máxima.
 - [ ] Criar cadastro de itens e dados dos recursos.
 - [ ] Preparar carregamento de sprites PNG e spritesheets animadas.
 - [ ] Criar interface de inventário por peso.
