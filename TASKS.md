@@ -608,3 +608,13 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Projetar a interface para indicar materiais faltantes e progresso das etapas.
 - [ ] Implementar o fluxo de construção por etapas.
 
+## Execução e interrupção da construção — decisões definidas
+
+- [x] Definir botão de ação para executar cada etapa.
+- [x] Permitir interromper e retomar uma construção.
+- [x] Consumir todos os materiais no início da construção.
+- [ ] Definir como selecionar/interagir com uma obra inacabada para retomá-la.
+- [ ] Definir o que acontece se uma obra inacabada for destruída.
+- [ ] Implementar persistência do progresso das etapas concluídas.
+- [ ] Implementar consumo da receita no início e ações por etapa.
+
