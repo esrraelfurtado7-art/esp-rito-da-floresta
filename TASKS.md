@@ -55,3 +55,6 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir propriedades específicas afetadas pela qualidade.
 
 - [x] Definir geração de recursos superiores em regiões especiais e também como ocorrências raras espalhadas pelo mapa comum.
+
+- [x] Definir reaparecimento de recursos especiais somente após vários dias no jogo.
+- [ ] Definir a duração exata do intervalo de reaparecimento.
