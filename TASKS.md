@@ -456,3 +456,13 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir condições e requisitos de desbloqueio.
 - [ ] Implementar transformações permanentes.
 
+
+
+## Complementos planejados — morte e legado da companheira
+
+- [x] Definir recuperação da transformação e da história da companheira por ritual.
+- [x] Definir que uma nova companheira poderá ser obtida normalmente após a morte da anterior.
+- [x] Definir legado material: sementes ou materiais da própria espécie.
+- [ ] Definir requisitos, custos e local do ritual de recuperação.
+- [ ] Definir sementes/materiais deixados por espécie e suas quantidades.
+- [ ] Implementar morte, legado e recuperação da companheira.
