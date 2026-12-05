@@ -431,3 +431,13 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Definir ferramentas, estações e receitas.
 - [ ] Definir regras de danos e perdas.
 - [ ] Implementar o sistema.
+
+
+## Complementos planejados — ferramentas e estruturas construíveis
+
+- [x] Definir desgaste e possibilidade de quebra das ferramentas.
+- [x] Definir construção de casas, pontes, cercas e estações de trabalho.
+- [ ] Definir durabilidade, quebra e reparo das ferramentas.
+- [ ] Definir receitas, materiais e requisitos por estrutura.
+- [ ] Implementar sistema de durabilidade e reparo.
+- [ ] Implementar construção das diferentes estruturas.
