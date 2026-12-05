@@ -77,3 +77,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Registrada a visão do RPG de sobrevivência em pixel art.
 - Definido desenvolvimento mobile-first com HTML, CSS e JavaScript puro.
 - Registradas regras para continuidade do trabalho entre diferentes IAs.
+
+## 2026-12-05 — Comportamento dos guardiões e custos dos rituais
+
+- Definidos guardiões agressivos e neutros.
+- O jogador poderá derrotar, evitar furtivamente ou acalmar os guardiões.
+- O custo de recursos naturais de cada ritual será determinado pelo fragmento utilizado.
+- Condições para acalmar guardiões e valores dos custos ainda pendentes.
