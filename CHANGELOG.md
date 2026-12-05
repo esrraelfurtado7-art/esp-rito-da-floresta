@@ -47,3 +47,5 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que recursos superiores aparecerão em regiões especiais e também poderão surgir espalhados pelo mapa comum.
 
 - Definido que recursos especiais reaparecem após vários dias dentro do jogo; intervalo exato ainda será definido.
+
+- Definido que um dia completo no jogo terá duração de 12 minutos reais.
