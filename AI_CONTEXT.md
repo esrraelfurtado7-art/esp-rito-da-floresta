@@ -595,3 +595,10 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - A construção será confirmada por um botão explícito com o texto "Construir".
 - Estas decisões ainda não foram implementadas.
 
+## Ajustes da prévia e consumo de materiais (planejamento)
+
+- Depois de posicionar a prévia, o jogador poderá movê-la novamente tocando em outro ponto do mapa, sem precisar cancelar o modo de construção.
+- A prévia mostrará somente o contorno da estrutura; não exibirá uma área adicional de ocupação.
+- Ao confirmar a construção, os materiais necessários serão consumidos automaticamente da mochila do jogador.
+- Estas regras ainda não foram implementadas.
+
