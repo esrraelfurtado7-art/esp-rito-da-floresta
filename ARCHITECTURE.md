@@ -374,3 +374,10 @@ A comunicação entre jogador e companheira deverá combinar gestos, sons e sina
 - A alimentação poderá contribuir para a evolução e melhorar atributos específicos da companheira.
 - Catálogo de alimentos, valores nutricionais, frequência, efeitos e balanceamento ainda pendentes.
 
+## Fome e conhecimento alimentar das companheiras (planejamento)
+
+- O sistema permitirá que a companheira consuma alimento mesmo sem estar com fome.
+- A ausência prolongada de alimentação poderá causar doença e, se persistir, levar à morte.
+- O diário mágico deverá registrar e revelar informações sobre os alimentos mais adequados e seus efeitos.
+- Medidores, intervalos, doenças, tratamentos e dados revelados pelo diário ainda precisam ser especificados.
+
