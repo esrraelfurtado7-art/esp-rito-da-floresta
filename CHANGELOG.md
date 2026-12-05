@@ -467,3 +467,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido consumo automático dos materiais necessários a partir da mochila ao confirmar.
 - Decisões registradas como planejamento; implementação ainda pendente.
 
+## 2026-12-05 — Feedback e etapas da construção
+
+- Definido que a interface informa quais materiais faltam e suas quantidades.
+- Definido que o jogador precisa selecionar novamente a estrutura para iniciar outra construção.
+- Definido que a construção acontece por etapas manuais realizadas pelo jogador.
+- Detalhes das etapas e consumo de materiais permanecem pendentes; nada foi implementado.
+
