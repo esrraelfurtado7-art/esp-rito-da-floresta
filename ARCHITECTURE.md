@@ -523,3 +523,7 @@ Os botões de rotação aplicarão incrementos de 90 graus por toque. O modo de 
 
 Durante o modo de construção, o jogador poderá reposicionar a prévia tocando em outro ponto do mapa, mantendo o modo ativo. A visualização exibirá somente o contorno da estrutura, sem uma área adicional de ocupação. Na confirmação, os materiais exigidos pela receita serão retirados automaticamente da mochila do jogador. A validação deverá verificar tanto o posicionamento quanto a disponibilidade dos materiais antes de permitir a construção. Ainda não implementado.
 
+### Feedback e fluxo de construção (planejamento)
+
+A validação de uma construção deverá informar os materiais ausentes e suas quantidades. Após concluir uma estrutura, o modo não continuará automaticamente selecionado para construir outra igual: o jogador deverá selecionar a estrutura novamente. A execução da construção será dividida em etapas manuais realizadas pelo jogador. Ainda será necessário definir quais são essas etapas, como serão apresentadas e em que momento cada material será consumido. Não implementado.
+
