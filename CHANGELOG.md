@@ -61,3 +61,5 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que, ao morrer, o jogador perderá uma porcentagem da quantidade de cada recurso carregado; a porcentagem exata ainda será definida.
 
 - Definido que a porcentagem perdida ao morrer será variável conforme a dificuldade ou o perigo responsável pela morte; valores e critérios exatos ainda serão definidos.
+
+- Definido armazenamento doméstico por baús com capacidade limitada; baús adicionais poderão ser construídos para ampliar o espaço. Capacidade e custos ainda serão definidos.
