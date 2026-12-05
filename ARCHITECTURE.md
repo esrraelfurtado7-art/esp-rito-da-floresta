@@ -139,3 +139,7 @@ Baús adicionais são adquiridos prontos por meio de compra com moedas do jogo; 
 ## Economia e obtenção de moedas
 
 As moedas do jogo podem ser obtidas por venda de recursos, conclusão de missões/tarefas e descobertas durante a exploração. A economia deverá permitir comprar baús prontos e outros itens futuramente.
+
+## Sistema de missões
+
+A estrutura terá uma linha de missões principais ligada à narrativa e tarefas secundárias renováveis para atividades e recompensas. Os critérios de renovação e a frequência ainda precisam ser especificados.
