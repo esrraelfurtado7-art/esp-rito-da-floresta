@@ -95,3 +95,6 @@ Ao selecionar um item na mochila, a interface exibirá seus detalhes e permitir�
 O descarte de itens exige confirmação do jogador antes de remover qualquer quantidade do inventário.
 
 Os recursos terão qualidades/raridades ligadas às suas características reais no mundo, não atribuídas aleatoriamente apenas por cor. A escala terá cinco níveis: comum, incomum, raro, antigo e lendário. Os efeitos de cada nível ainda serão definidos.
+
+
+A qualidade também poderá influenciar o peso: recursos de qualidade superior serão mais eficientes e poderão pesar menos por unidade. Os valores exatos e a aplicação por tipo de recurso ainda serão definidos.
