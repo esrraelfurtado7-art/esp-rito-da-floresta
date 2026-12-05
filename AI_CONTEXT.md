@@ -111,3 +111,5 @@ A transição entre dia e noite será gradual, com mudanças na iluminação, na
 A noite terá impacto na exploração: criaturas e perigos específicos surgirão durante a noite e não estarão presentes durante o dia.
 
 O jogador poderá lidar com os perigos noturnos de duas formas: fugir e se esconder, ou enfrentar criaturas usando armas e equipamentos quando estiver preparado.
+
+Ao morrer, o jogador retorna para casa e perde apenas alguns dos itens coletados que estava carregando; não perde todo o inventário. A quantidade e o critério de perda ainda serão definidos.
