@@ -57,3 +57,5 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que o jogador poderá fugir, se esconder ou enfrentar perigos noturnos com armas e equipamentos.
 
 - Definida a consequência da morte: retorno para casa com perda parcial dos itens carregados.
+
+- Definido que, ao morrer, o jogador perderá uma porcentagem da quantidade de cada recurso carregado; a porcentagem exata ainda será definida.
