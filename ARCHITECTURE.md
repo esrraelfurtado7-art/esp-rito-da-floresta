@@ -444,3 +444,11 @@ A comunicação entre jogador e companheira deverá combinar gestos, sons e sina
 - O acesso de uso será exclusivo do jogador; NPCs e criaturas não poderão utilizar o altar.
 - Tipos de proteção, materiais, custos e requisitos ainda pendentes.
 - Não implementado.
+
+## Requisitos de construção do altar (planejamento)
+
+- A construção deverá validar uma área de tamanho maior, previamente preparada pelo jogador.
+- Não haverá restrição por tipo de terreno: o altar poderá ser construído em qualquer terreno, desde que a área seja adequada e preparada.
+- A receita combinará materiais básicos e materiais raros.
+- Dimensões, preparação, validação espacial e receita exata ainda pendentes.
+- Não implementado.
