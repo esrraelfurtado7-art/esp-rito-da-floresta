@@ -91,3 +91,9 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Guardiões derrotados não reaparecem.
 - Durante a furtividade, barulho pode fazer o guardião perceber o jogador.
 - Métodos individuais de acalmar, regras de audição e fontes de ruído ainda serão detalhados.
+
+## 2026-12-05 — Progressão e presença dos guardiões
+
+- Acalmar um guardião permite usar o altar que ele protege.
+- Guardiões terão características próprias, sem níveis universais de dificuldade.
+- Alguns guardiões protegem altares e outros vagam pela floresta.
