@@ -395,3 +395,10 @@ A comunicação entre jogador e companheira deverá combinar gestos, sons e sina
 - A negligência poderá reduzir o vínculo gradualmente.
 - Eventos, pesos das interações, limites, taxas e efeitos de vínculo ainda pendentes.
 
+## Progressão do vínculo das plantas companheiras (planejamento)
+
+- Representar o vínculo como progresso contínuo, sem faixas ou níveis fixos.
+- Marcos de progresso poderão liberar habilidades, comportamentos especiais, mutações e possibilidades de evolução.
+- O valor máximo do vínculo deverá liberar uma habilidade exclusiva e uma transformação especial.
+- Fórmula, marcos, conteúdo dos desbloqueios e efeitos ainda pendentes.
+
