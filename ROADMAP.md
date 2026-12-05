@@ -66,3 +66,7 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Implementar venda de recursos.
 - [ ] Implementar recompensas de missões e tarefas.
 - [ ] Implementar moedas encontradas durante a exploração.
+
+- [ ] Implementar estrutura de missões principais e progressão narrativa.
+- [ ] Implementar tarefas secundárias renováveis.
+- [ ] Definir intervalo e condições de renovação das tarefas.
