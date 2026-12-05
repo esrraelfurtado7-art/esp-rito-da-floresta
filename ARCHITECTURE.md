@@ -101,3 +101,5 @@ O código deverá tratar dados ausentes ou inválidos sem travar o jogo. Não ar
 
 
 Interface do inventário: mochila visual, com os itens organizados dentro dela.
+
+A mochila será aberta pela tecla I no PC e por um botão na tela em dispositivos móveis.
