@@ -276,3 +276,9 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que o vínculo pode desbloquear habilidades e comportamentos exclusivos.
 - Definida possibilidade de recuperar o vínculo após a morte da companheira por ritual ou fragmento mágico.
 - Regras e implementação ainda pendentes.
+## 2026-12-05 — Personalidade e emoções das plantas companheiras
+
+- Definido que cada espécie terá tendências próprias, mas cada indivíduo terá personalidade única.
+- Definido que experiências, convivência, mutações e eventos mágicos poderão mudar a personalidade.
+- Definido que emoções serão expressas por animações, sons e reações ao ambiente e ao jogador.
+- Detalhes e implementação ainda pendentes.
