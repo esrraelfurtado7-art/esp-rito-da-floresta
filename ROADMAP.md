@@ -49,3 +49,5 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Implementar transição visual gradual de dia/noite, com mudanças de iluminação, cores e ambiente.
 
 - [ ] Planejar e implementar criaturas e perigos exclusivos do período noturno.
+
+- [ ] Planejar sistemas de furtividade/esconderijo, fuga e combate com equipamentos para ameaças noturnas.
