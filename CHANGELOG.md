@@ -282,3 +282,9 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que experiências, convivência, mutações e eventos mágicos poderão mudar a personalidade.
 - Definido que emoções serão expressas por animações, sons e reações ao ambiente e ao jogador.
 - Detalhes e implementação ainda pendentes.
+## 2026-12-05 — Comunicação e exploração autônoma da companheira
+
+- Definida comunicação por gestos, sons e sinais mágicos.
+- Definido que a companheira poderá perceber as emoções do jogador e reagir a elas.
+- Definido que poderá encontrar recursos, criaturas, segredos e objetos raros durante a exploração.
+- Regras de funcionamento e implementação ainda pendentes.
