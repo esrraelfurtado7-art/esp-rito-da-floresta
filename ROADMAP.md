@@ -287,3 +287,13 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 - [ ] Detalhar tipos de aprisionamento e interações de resgate.
 - [ ] Implementar rastreamento, tratamento e resgate da companheira.
 
+## Complementos planejados — saúde e resistência das companheiras
+
+- [x] Definir recuperação completa sem sequelas permanentes.
+- [x] Definir limitações de movimento durante ferimentos.
+- [x] Definir resistência melhorável por evolução, alimentação especial e mutações.
+- [ ] Detalhar ferimentos, limitações e recuperação.
+- [ ] Definir alimentos especiais e atributos de resistência.
+- [ ] Definir efeitos de evolução e mutações.
+- [ ] Implementar saúde, ferimentos temporários e resistência.
+
