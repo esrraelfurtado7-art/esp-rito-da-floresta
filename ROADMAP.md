@@ -583,3 +583,14 @@ Decisão definida:
 Pendências:
 - Definir durabilidade, velocidade de coleta e rendimento por ferramenta.
 - Implementar coleta manual, fabricação improvisada e uso das ferramentas.
+
+
+## Protótipo — coleta e ferramentas
+
+- [x] Implementar coleta manual de recursos simples.
+- [x] Implementar árvores e depósitos rochosos como fontes que exigem ferramentas.
+- [x] Implementar fabricação manual de ferramentas improvisadas.
+- [x] Implementar durabilidade e quebra inicial das ferramentas.
+- [ ] Validar controles e equilíbrio no Android.
+- [ ] Integrar peso, capacidade e penalidade por sobrepeso.
+- [ ] Adicionar salvamento local e reaparecimento de recursos.
