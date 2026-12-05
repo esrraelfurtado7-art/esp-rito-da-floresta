@@ -290,3 +290,10 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir resultados, raridade e desbloqueio das variedades híbridas.
 - [ ] Implementar catálogo de espécies com dados configuráveis.
 - [ ] Implementar sistema de cruzamento e criação de variedades.
+## Catálogo botânico e descoberta de espécies
+
+- [ ] Definir métodos e condições de descoberta de espécies: exploração, NPCs, missões, cruzamentos e locais secretos.
+- [ ] Definir biomas, habitats e espécies vegetais exclusivas de cada região.
+- [ ] Definir os campos e informações do catálogo botânico no diário mágico.
+- [ ] Implementar descoberta e registro de espécies no diário mágico.
+- [ ] Implementar consulta de nome, imagem, utilidades, propriedades, habitat, raridade e descobertas.
