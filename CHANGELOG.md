@@ -324,3 +324,10 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definida influência da alimentação na evolução, com melhoria de atributos específicos.
 - Catálogo e regras detalhadas ainda pendentes.
 
+## 2026-12-05 — Fome e descoberta de alimentos das companheiras
+
+- Definido que a companheira poderá comer mesmo sem estar com fome.
+- Definido que a falta prolongada de alimento poderá causar doença e, depois, morte.
+- Definido o diário mágico como meio de descobrir os melhores alimentos e seus efeitos.
+- Parâmetros e implementação ainda pendentes.
+
