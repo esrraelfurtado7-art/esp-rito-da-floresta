@@ -50,3 +50,6 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 
 - [x] Definir que recursos de qualidade superior poderão pesar menos por unidade.
 - [ ] Definir os pesos por qualidade e por tipo de recurso.
+
+- [x] Definir que a qualidade não altera a quantidade obtida por coleta.
+- [ ] Definir propriedades específicas afetadas pela qualidade.
