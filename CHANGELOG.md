@@ -51,3 +51,5 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definido que um dia completo no jogo terá duração de 12 minutos reais.
 
 - Definida transição gradual entre dia e noite, alterando iluminação, cores e ambiente da floresta.
+
+- Definido que a noite terá criaturas e perigos exclusivos, tornando a exploração diferente da exploração diurna.
