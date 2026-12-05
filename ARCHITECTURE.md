@@ -452,3 +452,11 @@ A comunicação entre jogador e companheira deverá combinar gestos, sons e sina
 - A receita combinará materiais básicos e materiais raros.
 - Dimensões, preparação, validação espacial e receita exata ainda pendentes.
 - Não implementado.
+
+## Preparação da área, tamanho e materiais raros do altar (planejamento)
+
+- A preparação da área terá três etapas: limpeza de obstáculos/vegetação, nivelamento do terreno e instalação de uma base de construção.
+- O jogador poderá escolher o tamanho do altar/área construída, em vez de usar uma dimensão única fixa.
+- Materiais raros poderão vir de exploração, criaturas especiais, missões e locais secretos.
+- Dimensões válidas, custos conforme tamanho, ferramentas e materiais da base ainda pendentes.
+- Não implementado.
