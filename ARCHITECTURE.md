@@ -206,3 +206,14 @@ O código deverá tratar dados ausentes ou inválidos sem travar o jogo. Não ar
 - Populações regionais poderão diminuir até desaparecer localmente; evitar tratar isso como extinção global automática.
 - Planejar limites, frequências de atualização e simulação simplificada para manter o desempenho em celulares.
 - Os parâmetros de reprodução, permanência dos corpos, migração e limites populacionais ainda serão definidos. Nada disso está implementado.
+
+
+## Simulação ecológica e corpos (planejamento)
+
+- Usar simulação híbrida por distância: entidades próximas recebem atualização individual detalhada; regiões distantes são atualizadas por cálculos agregados e simplificados.
+- A troca entre simulação detalhada e regional deve preservar estados importantes das criaturas e evitar duplicar ou perder indivíduos ao cruzar o limite de distância.
+- A simulação regional deve considerar, em intervalos adequados, população, reprodução, mortalidade, migração, disponibilidade de alimento e relações entre espécies.
+- Corpos permanecem no mundo por duração variável conforme espécie, ambiente e interação de predadores/decompositores.
+- A coleta básica de materiais dos corpos será feita por interação direta do jogador, sem exigir ferramenta obrigatória.
+- Definir limites de entidades, frequência de atualização e transições de LOD antes da implementação, priorizando desempenho em dispositivos móveis.
+- Nenhum desses sistemas está implementado atualmente.
