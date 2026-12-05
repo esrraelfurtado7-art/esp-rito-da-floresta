@@ -282,3 +282,13 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Cada espécie vegetal terá seu próprio método de reprodução; não haverá uma regra universal de produção de sementes.
 - Os estágios, efeitos e receitas dos fertilizantes, e os métodos reprodutivos de cada espécie ainda serão definidos.
 - Estas são decisões de planejamento; estágios, fertilização e reprodução vegetal ainda não foram implementados.
+
+
+## 28. Saúde das plantas e clima (planejamento)
+
+- Plantas poderão sofrer doenças naturais, pragas e infecções relacionadas ao ambiente.
+- O clima poderá afetar o cultivo por chuva, seca, frio, calor e eventos especiais, incluindo tempestades, geadas e períodos prolongados de seca.
+- O jogador poderá tratar plantas doentes com tratamentos específicos para cada problema.
+- Será possível recuperar plantas em estado crítico, quase mortas, desde que o jogador aplique o tratamento adequado.
+- Doenças, pragas, tratamentos, condições climáticas, limites de recuperação e efeitos por espécie ainda serão definidos.
+- Estes sistemas ainda não foram implementados.
