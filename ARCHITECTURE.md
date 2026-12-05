@@ -183,3 +183,15 @@ O código deverá tratar dados ausentes ou inválidos sem travar o jogo. Não ar
 - Evitar uma IA única e rígida: comportamentos e relações devem poder variar por espécie e indivíduo.
 - Planejar atualização eficiente desses comportamentos para dispositivos móveis, evitando simular decisões complexas em todos os frames.
 - Esses pontos definem a arquitetura desejada, não funcionalidades já implementadas.
+
+
+## Reações à observação, rastros e relações entre espécies
+
+- A resposta à observação deve ser configurável por espécie e personalidade individual: ignorar, desconfiar, fugir ou atacar.
+- A detecção do observador deverá considerar as características da criatura; não presumir uma reação universal.
+- Rastros terão tempo de permanência variável conforme a criatura e o ambiente.
+- Condições ambientais, como chuva, poderão acelerar a degradação ou remoção dos rastros.
+- A simulação ecológica deverá permitir predação, caça e morte entre espécies, além de disputas por alimento e território.
+- O sistema também deverá suportar relações cooperativas, como ajuda mútua e proteção entre indivíduos ou espécies.
+- Relações e comportamentos devem ser configuráveis, evitando regras fixas iguais para todas as criaturas.
+- Duração exata dos rastros, parâmetros de percepção e relações específicas ainda serão definidos. Esses recursos não estão implementados.
