@@ -653,3 +653,20 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir ferramentas básicas disponíveis antes da construção da bancada.
 - [ ] Implementar receitas e fabricação das estruturas.
 - [ ] Implementar as funções de armazenamento, fogueira, abrigo e fabricação.
+
+
+## Ferramentas básicas iniciais
+
+Decisão definida:
+- Antes de construir a bancada, o jogador poderá fabricar manualmente ferramentas improvisadas, sem estação.
+- Galhos/pequenos pedaços de madeira e pedras soltas poderão ser recolhidos diretamente do chão; folhas e grama também poderão ser coletadas sem ferramenta.
+- A machadinha improvisada permitirá obter madeira de árvores.
+- A picareta improvisada permitirá extrair pedra de depósitos rochosos.
+- Receita da machadinha improvisada: 3 madeiras, 2 pedras e 2 gramas.
+- Receita da picareta improvisada: 3 madeiras, 3 pedras e 2 gramas.
+- As ferramentas terão durabilidade e poderão quebrar; valores de durabilidade serão definidos no balanceamento.
+- A bancada continuará necessária para fabricar ferramentas melhores e equipamentos avançados.
+
+Pendências:
+- Definir durabilidade, velocidade de coleta e rendimento por ferramenta.
+- Implementar coleta manual, fabricação improvisada e uso das ferramentas.
