@@ -416,3 +416,13 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir como o diário revela informações alimentares.
 - [ ] Implementar fome, consequências e registro alimentar no diário.
 
+## Preferências e preparo de alimentos das companheiras
+
+- [x] Definir preferências alimentares por espécie e por indivíduo.
+- [x] Definir sinais de fome por animações, sons e aproximação do jogador.
+- [x] Definir preparo de alimentos especiais por receitas e ingredientes raros.
+- [ ] Definir preferências e gostos possíveis por espécie e indivíduo.
+- [ ] Definir animações e sons que comunicam fome.
+- [ ] Criar catálogo de receitas, ingredientes raros e efeitos especiais.
+- [ ] Implementar preferências alimentares, sinais de fome e preparo de alimentos.
+
