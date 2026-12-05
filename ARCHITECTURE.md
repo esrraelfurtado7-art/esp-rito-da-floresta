@@ -326,3 +326,6 @@ As mutações deverão ser determinadas por fatores ambientais, incluindo clima 
 ## Funções e comportamento de plantas companheiras (planejamento)
 
 Cada espécie companheira deverá possuir funções características, com possibilidade de compartilhar algumas habilidades com outras espécies. Reações a situações perigosas dependerão tanto da espécie quanto da personalidade individual. O jogador poderá manter apenas uma companheira ativa por vez. A arquitetura deverá permitir definir capacidades e respostas individualmente por espécie e personalidade. Regras de troca e detalhes das habilidades permanecem pendentes; sistema não implementado.
+## Vínculo mágico com plantas companheiras (planejamento)
+
+O relacionamento entre jogador e companheira deverá ser representado por níveis de vínculo, influenciados pela convivência e pelos cuidados. Esses níveis poderão liberar habilidades e comportamentos exclusivos. A morte da companheira não precisa encerrar definitivamente a possibilidade de recuperar o vínculo: deverá existir uma mecânica especial baseada em ritual ou fragmento mágico. A implementação deverá manter vínculo, desbloqueios e recuperação como sistemas configuráveis. Regras detalhadas ainda pendentes.
