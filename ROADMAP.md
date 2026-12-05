@@ -58,3 +58,6 @@ Este documento registra a direção planejada. Itens futuros não devem ser impl
 
 - [ ] Implementar baús domésticos com capacidade limitada e possibilidade de construir baús adicionais.
 - [ ] Definir capacidade por baú e custos de construção.
+
+- [ ] Implementar compra de baús adicionais com moedas do jogo.
+- [ ] Definir preço dos baús e fontes de moedas.
