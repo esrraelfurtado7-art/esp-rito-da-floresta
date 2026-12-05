@@ -75,3 +75,6 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [x] Definir armazenamento em casa com baús de capacidade limitada.
 - [x] Definir que baús adicionais poderão ser construídos para ampliar o armazenamento.
 - [ ] Definir capacidade por baú e custos de construção.
+
+- [x] Definir que baús adicionais serão comprados prontos com moedas do jogo, em vez de fabricados.
+- [ ] Definir preço dos baús e formas de obter moedas.
