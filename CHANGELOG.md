@@ -149,3 +149,13 @@ Mudanças relevantes do projeto, da mais antiga para a mais recente.
 - Definida simulação híbrida do ecossistema: detalhada perto do jogador e simplificada por região nas áreas distantes.
 - Tempos, materiais, limites e frequência de atualização ainda serão detalhados.
 - Nenhum desses sistemas foi implementado nesta etapa.
+
+
+## 2026-12-05 — Decompositores e ciclo de nutrientes
+
+- Definido que a quantidade de materiais recuperáveis de um corpo depende da espécie, não da causa da morte ou do estado de conservação.
+- Definido um sistema amplo de decompositores, com diferentes espécies e funções ecológicas.
+- Definido que corpos totalmente decompostos deixam restos, ossos e materiais coletáveis.
+- Definido que a decomposição devolve nutrientes ao solo e pode influenciar a vegetação regional.
+- Espécies, materiais, tempos e efeitos específicos ainda serão detalhados.
+- Nenhum desses sistemas foi implementado nesta etapa.
