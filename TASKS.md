@@ -636,3 +636,11 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [x] Definir identificação visual por materiais/ferramentas e botão contextual por proximidade.
 - [ ] Definir fórmula final de recuperação durante o balanceamento da construção.
 
+## Catálogo inicial de estruturas construíveis
+
+- [x] Definir categorias iniciais: básicas, exploração, cultivo e avançadas.
+- [x] Listar estruturas iniciais por categoria.
+- [ ] Definir receitas, requisitos e funções detalhadas das estruturas prioritárias.
+- [ ] Implementar estruturas básicas com funções reais.
+- [ ] Expandir o catálogo conforme os sistemas de exploração, cultivo, fabricação e magia forem implementados.
+
