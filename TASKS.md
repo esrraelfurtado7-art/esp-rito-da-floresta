@@ -241,6 +241,9 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [x] Definir preparação do solo com enxada e remoção de ervas daninhas.
 - [x] Definir cercas e proteções construíveis.
 - [x] Definir danos às plantações causados por animais.
+- [x] Definir colheita automática por interação.
+- [x] Definir ciclos de produção específicos por espécie.
+- [x] Definir fatores que influenciam a qualidade dos cultivos.
 - [ ] Definir doenças, pragas e vulnerabilidades por espécie.
 - [ ] Definir efeitos de cada condição climática e evento extremo.
 - [ ] Definir tratamentos, formas de obtenção/fabricação e problemas que resolvem.
@@ -259,3 +262,16 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Implementar preparação do solo e remoção de ervas daninhas.
 - [ ] Implementar construção e funcionamento das proteções.
 - [ ] Implementar interação de animais com plantações.
+
+
+## Colheita, produção e qualidade dos cultivos
+
+- [x] Definir colheita automática por interação com a planta.
+- [x] Definir ciclos de produção específicos para cada espécie vegetal.
+- [x] Definir qualidade influenciada por solo, clima, fertilizantes, cuidados e condições especiais.
+- [ ] Definir regras de colheita e possíveis ferramentas exigidas por espécie.
+- [ ] Definir ciclos de produção e duração para cada espécie.
+- [ ] Definir níveis de qualidade e efeitos de cada fator no resultado.
+- [ ] Implementar interação e colheita das plantas.
+- [ ] Implementar ciclos de produção específicos por espécie.
+- [ ] Implementar cálculo de qualidade dos cultivos.
