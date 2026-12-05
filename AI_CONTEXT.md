@@ -448,3 +448,11 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Preferências específicas, sinais de fome, receitas, ingredientes e efeitos ainda serão definidos.
 - Estas decisões são planejamento; preferências individuais e preparo de alimentos ainda não foram implementados.
 
+## Vínculo entre jogador e plantas companheiras (planejamento)
+
+- O vínculo será construído por alimentação regular, brincadeiras, cuidados e exploração em conjunto.
+- A companheira poderá recusar alimentos dos quais não goste, considerando suas preferências.
+- O vínculo poderá diminuir lentamente quando o jogador negligenciar a companheira.
+- Ações específicas, valores, ritmo de ganho/perda e efeitos do vínculo ainda serão definidos.
+- Estas decisões são planejamento; vínculo e recusa alimentar ainda não foram implementados.
+
