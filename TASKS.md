@@ -323,3 +323,9 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [ ] Definir funções de apoio e proteção de cada planta companheira.
 - [ ] Definir condições, características evolutivas e regras de mutação.
 - [ ] Implementar domesticação por cuidados, plantas companheiras e evolução vegetal.
+## Mutações e plantas companheiras
+
+- [ ] Definir fatores ambientais que podem provocar mutações e seus efeitos.
+- [ ] Definir doenças, envelhecimento e necessidades de cuidado das plantas companheiras.
+- [ ] Definir comportamento autônomo, defesa e reações das plantas companheiras.
+- [ ] Implementar mutações ambientais, mortalidade e comportamento autônomo.
