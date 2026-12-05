@@ -224,3 +224,13 @@ O protótipo de movimentação e mapa está implementado e o usuário confirmou 
 - Algumas espécies poderão desaparecer de determinadas regiões se as condições ecológicas se tornarem desfavoráveis.
 - Regras, tempos, limites populacionais e consequências específicas ainda serão definidos.
 - Estes sistemas são planejamento e ainda não foram implementados.
+
+
+## 22. Decomposição, coleta de corpos e simulação ecológica (planejamento)
+
+- O tempo que um corpo permanece no cenário dependerá da espécie, do ambiente e da ação de outros animais, incluindo predadores e decompositores.
+- O jogador poderá interagir diretamente com corpos e coletar materiais manualmente; ferramentas não serão obrigatórias para a coleta básica.
+- A simulação do ecossistema será híbrida: criaturas próximas ao jogador terão simulação detalhada; regiões distantes usarão cálculos simplificados por região para preservar o desempenho, especialmente em celulares.
+- A simulação distante deverá atualizar resultados ecológicos relevantes, como população, reprodução, mortes, migração, alimentação e decomposição, sem manter cada criatura distante em atualização individual por frame.
+- Tempos de decomposição, materiais específicos e limites de simulação ainda serão definidos.
+- Estas são decisões de planejamento; corpos, coleta de cadáveres e simulação ecológica ainda não foram implementados.
