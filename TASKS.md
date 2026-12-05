@@ -106,3 +106,14 @@ Não marcar uma tarefa como concluída sem verificar o resultado. Se algo não f
 - [x] Definir que guardiões permanecem ativos e não dormem.
 - [x] Definir registro de guardiões no diário por observação à distância e por rastros/vestígios.
 - [x] Definir que algumas espécies de guardiões serão exclusivas de determinadas regiões.
+
+
+- [x] Definir que o tempo de observação para catalogar uma criatura depende de sua raridade.
+- [x] Definir que rastros revelam informações da criatura, direção seguida e distância aproximada.
+- [x] Definir comportamentos ecológicos complexos, incluindo caça, busca por alimento, proteção de filhotes, disputas territoriais e interações entre espécies.
+- [ ] Definir tempos de observação por raridade e regras para interromper/retomar a observação.
+- [ ] Definir precisão, duração e desaparecimento dos rastros.
+- [ ] Projetar comportamentos e relações ecológicas por espécie/indivíduo.
+- [ ] Implementar catálogo de criaturas no diário mágico.
+- [ ] Implementar sistema de rastros com direção e distância aproximada.
+- [ ] Implementar comportamentos ecológicos das criaturas com foco em desempenho mobile.
